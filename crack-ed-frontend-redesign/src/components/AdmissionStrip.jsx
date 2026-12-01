@@ -1,6 +1,7 @@
 import React from "react";
 
 const REPEAT_COUNT = 8;
+const currentMonth = new Date().toLocaleString("en-US", { month: "long" });
 
 function scrollToApplyForm() {
   const form = document.getElementById("apply-now");
@@ -23,7 +24,7 @@ export default function AdmissionStrip() {
         <div className="admission-strip__track">
           {items.map((i) => (
             <span key={i} className="admission-strip__item" aria-hidden={i !== 0}>
-              Batch Starts in November •{" "}
+              Batch Starts in {currentMonth} •{" "}
               <button
                 type="button"
                 className="admission-strip__link"
