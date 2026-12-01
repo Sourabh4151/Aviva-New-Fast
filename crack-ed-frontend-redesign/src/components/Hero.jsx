@@ -11,9 +11,11 @@ import DownloadBrochureModal from "./DownloadBrochureModal";
 
 const INDIAN_STATES = Object.keys(stateCities).sort((a, b) => a.localeCompare(b));
 
+const currentMonth = new Date().toLocaleString("en-US", { month: "long" });
+
 const HERO_HIGHLIGHT_MESSAGES = [
   "Designed to Empower Women Candidates",
-  "Admissions Open • New Batch Starts in October",
+  `Admissions Open • New Batch Starts in ${currentMonth}`,
 ];
 
 function HeroHighlightMarquee({ size = "mobile" }) {
