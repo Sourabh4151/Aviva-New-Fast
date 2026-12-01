@@ -210,6 +210,7 @@ export default function Hero() {
           status: alreadyInSystem ? "already_registered" : "otp_sent",
         });
         if (alreadyInSystem) {
+          trackGaEvent("generate_lead");
           setStatus({ type: "success", message: json.message });
           setShowOtp(false);
         } else {
