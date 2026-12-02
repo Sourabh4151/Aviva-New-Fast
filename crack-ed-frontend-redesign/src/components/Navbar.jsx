@@ -27,22 +27,24 @@ export default function Navbar() {
   };
 
   return (
-    <header className="fixed inset-x-0 top-0 z-[100] border-t-[24px] border-solid border-[#97144d] bg-[#97144d] lg:bg-white">
-      <nav className="flex h-[72px] items-stretch bg-[#97144d] lg:bg-white">
+    <header className="fixed inset-x-0 top-0 z-[100] border-t-[24px] border-solid border-[#97144d] bg-[#97144d] min-[1100px]:bg-white">
+      <nav className="flex h-[72px] items-stretch bg-[#97144d] min-[1100px]:bg-white">
         <a
           href="#hero"
           onClick={handleLogoClick}
-          className="flex h-[72px] shrink-0 items-center bg-[#97144d] pl-4 pr-3 sm:pl-8 lg:w-[340.7px] lg:pl-[57px] lg:pr-0"
+          className="relative flex h-[72px] shrink-0 items-center bg-[#97144d] pl-4 pr-3 sm:pl-8 min-[1100px]:w-[403.9px] min-[1100px]:pl-0 min-[1100px]:pr-0"
           aria-label="Go to top"
         >
-          <span className="flex -translate-y-3 items-center">
           <img
             src={axisLogo}
             alt="Axis Bank"
-            className="h-[24px] w-auto max-w-[96px] object-contain lg:h-[30.51px] lg:w-[120px] lg:max-w-[120px]"
+            className="h-[24px] w-auto max-w-[96px] -translate-y-3 object-contain min-[1100px]:absolute min-[1100px]:left-[120px] min-[1100px]:top-[5.22px] min-[1100px]:h-[30.51px] min-[1100px]:w-[120px] min-[1100px]:max-w-[120px] min-[1100px]:translate-y-0"
           />
-          <span className="mx-2 h-[19px] w-px shrink-0 bg-white lg:mx-4 lg:h-[19.2px]" aria-hidden="true" />
-          <span className="relative block h-[28px] w-[96px] shrink-0 overflow-hidden lg:h-[36.64px] lg:w-[128px]">
+          <span
+            className="mx-2 h-[19px] w-px shrink-0 -translate-y-3 bg-white min-[1100px]:absolute min-[1100px]:left-[259.09px] min-[1100px]:top-[9.55px] min-[1100px]:mx-0 min-[1100px]:h-[19.2px] min-[1100px]:w-[0.8px] min-[1100px]:translate-y-0"
+            aria-hidden="true"
+          />
+          <span className="relative block h-[28px] w-[96px] shrink-0 -translate-y-3 overflow-hidden min-[1100px]:absolute min-[1100px]:left-[267.89px] min-[1100px]:top-[1.38px] min-[1100px]:h-[36.27px] min-[1100px]:w-[128px] min-[1100px]:translate-y-0">
             <img
               src={crackEdLogo}
               alt="Crack-ED"
@@ -50,24 +52,23 @@ export default function Navbar() {
               style={{ width: "115.08%", height: "142.67%", left: "-9.54%", top: "-28%" }}
             />
           </span>
-          </span>
         </a>
 
         <svg
-          viewBox="0 0 92 70"
+          viewBox="0 0 92 69"
           preserveAspectRatio="none"
           aria-hidden="true"
-          className="hidden h-[72px] w-[92px] shrink-0 lg:block"
+          className="hidden h-[72px] w-[92px] shrink-0 min-[1100px]:block"
         >
           <path fill="#97144d" d={SWOOSH_PATH} />
         </svg>
 
-        <div className="hidden h-[72px] min-w-0 flex-1 items-center justify-end gap-6 pr-[57px] lg:flex">
+        <div className="hidden h-[72px] min-w-0 flex-1 items-center justify-end gap-6 pr-[120px] min-[1100px]:flex">
           {LINKS.map((link) => (
             <a
               key={link.href}
               href={link.href}
-              className="whitespace-nowrap text-[14px] font-normal leading-none text-[rgba(34,31,32,0.8)] hover:text-[#97144d]"
+              className="whitespace-nowrap text-[14px] font-normal leading-[normal] text-[rgba(34,31,32,0.8)] hover:text-[#97144d]"
             >
               {link.label}
             </a>
@@ -77,7 +78,7 @@ export default function Navbar() {
         <button
           type="button"
           onClick={() => setMobileOpen((open) => !open)}
-          className="ml-auto flex h-[72px] w-14 items-center justify-center text-white lg:hidden"
+          className="ml-auto flex h-[72px] w-14 items-center justify-center text-white min-[1100px]:hidden"
           aria-expanded={mobileOpen}
           aria-label={mobileOpen ? "Close menu" : "Open menu"}
         >
@@ -92,7 +93,7 @@ export default function Navbar() {
       </nav>
 
       {mobileOpen && (
-        <div className="flex flex-col gap-3 border-t border-black/10 bg-white px-6 py-4 lg:hidden">
+        <div className="flex flex-col gap-3 border-t border-black/10 bg-white px-6 py-4 min-[1100px]:hidden">
           {LINKS.map((link) => (
             <a
               key={link.href}

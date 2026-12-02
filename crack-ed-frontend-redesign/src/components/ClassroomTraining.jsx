@@ -1,9 +1,9 @@
 import React, { useCallback, useLayoutEffect, useRef, useState } from "react";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import utthanImg from "../assets/figma/utthan.png";
-import aarohanImg from "../assets/figma/aarohan.png";
-import shikharImg from "../assets/figma/shikhar.png";
+import utthanImg from "../assets/uthaan.png";
+import aarohanImg from "../assets/aarohan.png";
+import shikharImg from "../assets/shikhar.png";
 import checkIcon from "../assets/figma/check.svg";
 import downloadIcon from "../assets/figma/download.svg";
 import DownloadBrochureModal from "./DownloadBrochureModal";
@@ -286,8 +286,9 @@ export default function ClassroomTraining() {
         <div className="mt-4 flex justify-center lg:justify-start lg:pl-10">
           <button
             type="button"
-            onClick={() => setShowBrochureModal(true)}
-            className="inline-flex items-center gap-2.5 rounded-[10px] border border-[#97144d] bg-[#fafafa] px-6 py-4 text-[14px] font-bold text-[#97144d] shadow-[0px_4px_4px_rgba(0,0,0,0.15),0px_1px_1.5px_rgba(0,0,0,0.3)]"
+            disabled
+            aria-disabled="true"
+            className="inline-flex cursor-not-allowed items-center gap-2.5 rounded-[10px] border border-[#97144d] bg-[#fafafa] px-6 py-4 text-[14px] font-bold text-[#97144d] opacity-50 shadow-[0px_4px_4px_rgba(0,0,0,0.15),0px_1px_1.5px_rgba(0,0,0,0.3)]"
           >
             Download Brochure
             <img src={downloadIcon} alt="" className="h-5 w-5" />

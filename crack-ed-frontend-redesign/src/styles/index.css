@@ -735,6 +735,16 @@ select.hero-select::-ms-expand {
   transform: translateY(0);
 }
 
+.download-brochure-btn:disabled,
+.download-brochure-btn:disabled:hover,
+.download-brochure-btn:disabled:active {
+  opacity: 0.5;
+  cursor: not-allowed;
+  background: rgba(250, 250, 250, 1);
+  box-shadow: none;
+  transform: none;
+}
+
 
 /* Brochure download modal – Figma: 556×hug, pad 24/32, gap 24, radius 16 */
 .brochure-modal-card {

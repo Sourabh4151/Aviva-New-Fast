@@ -2,7 +2,7 @@ import React, { useState, useRef, useEffect, useMemo } from "react";
 
 // Import assets so Vite bundles them and production URLs work (raw /src/assets/ paths 404 after build).
 // Use desktop.jpg or aviva_ds_hero.jpg depending on which file you have in src/assets/.
-import heroImage from "../assets/figma/hero.png";
+import heroImage from "../assets/hero.png";
 import tickSvg from "../assets/figma/hero-tick.svg";
 import downloadIcon from "../assets/figma/download.svg";
 import stateCities from "../data/indian_state_cities.json";
@@ -349,10 +349,16 @@ export default function Hero() {
               </h1>
             </div>
             <ul className="hero-bullet-list flex flex-col gap-2">
-              <li className="flex items-start gap-2.5">
-                <img src={tickSvg} alt="" className="mt-0.5 h-5 w-5 shrink-0" />
+              <li className="flex items-center gap-2.5">
+                <img src={tickSvg} alt="" className="h-5 w-5 shrink-0" />
                 <span className="font-sans text-[16px] font-normal leading-[normal] text-[#fafafa]">
-                  Join as a Virtual Relationship Manager and secure a CTC of up to ₹3.5* LPA
+                  Earn a CTC of <span className="font-semibold">minimum ₹3,35,874</span>
+                </span>
+              </li>
+              <li className="flex items-center gap-2.5">
+                <img src={tickSvg} alt="" className="h-5 w-5 shrink-0" />
+                <span className="font-sans text-[16px] font-normal leading-[normal] text-[#fafafa]">
+                  Join as a <span className="font-semibold">Virtual Relationship Manager</span>
                 </span>
               </li>
               <li className="flex items-center gap-2.5">
@@ -367,7 +373,8 @@ export default function Hero() {
             <button
               type="button"
               className="download-brochure-btn border-0"
-              onClick={() => setShowBrochureModal(true)}
+              disabled
+              aria-disabled="true"
             >
               Download Brochure
               <img src={downloadIcon} alt="" className="h-5 w-5" />

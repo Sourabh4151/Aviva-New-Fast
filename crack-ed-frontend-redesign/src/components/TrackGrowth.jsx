@@ -35,8 +35,8 @@ export default function TrackGrowth() {
     <section id="why-this-program" className="scroll-mt-28 bg-[#fafafa]">
       <div className="mx-auto flex max-w-[1280px] flex-col gap-8 px-6 py-12 sm:px-10 lg:px-[120px] lg:py-12">
         <div className="mx-auto flex max-w-[805px] flex-col items-center gap-4 text-center">
-          <div className="inline-flex items-center justify-center rounded-full border border-[#97144d] px-[30px] py-1 text-[14px] font-semibold capitalize leading-5 text-[#97144d]">
-            Why this program?
+          <div className="inline-flex items-center justify-center rounded-full border border-[#97144d] px-[30px] py-1 text-center font-sans text-[14px] font-semibold leading-[20px] tracking-normal text-[#97144d]">
+            Why This Program?
           </div>
           <h2 className="text-[22px] font-semibold leading-normal text-[#97144d] sm:text-[24px]">
             Become employed by bridging the gap between your degree &amp; banking skills
@@ -57,7 +57,9 @@ export default function TrackGrowth() {
                 </span>
               )}
               <h3 className="text-[18px] font-semibold text-[#97144d]">{item.title}</h3>
-              <p className="text-[16px] leading-normal text-[rgba(34,31,31,0.8)]">{item.description}</p>
+              <p className="w-full text-justify font-sans text-[16px] font-normal leading-[100%] tracking-normal text-[rgba(34,31,31,0.8)]">
+                {item.description}
+              </p>
             </article>
           ))}
         </div>

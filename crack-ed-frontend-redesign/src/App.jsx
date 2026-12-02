@@ -18,7 +18,6 @@ export default function App() {
   return (
     <div className="min-h-screen bg-[#fafafa] text-[#231f20]">
       <Navbar />
-      <div id="navbar-scroll-sentinel" className="h-px w-full pointer-events-none" aria-hidden="true" />
       <Hero />
       <AdmissionStrip />
       <About />
