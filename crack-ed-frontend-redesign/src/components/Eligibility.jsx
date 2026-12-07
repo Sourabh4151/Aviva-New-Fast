@@ -2,7 +2,7 @@ import React from "react";
 import checkIcon from "../assets/figma/check-sm.svg";
 
 const REQUIREMENTS = [
-  "Graduate with a minimum of 50% marks.",
+  "Graduate with a minimum of 50%\u00A0marks.",
   "Age limit 21-27 years.",
   "Proficient in English communication",
 ];
@@ -18,7 +18,7 @@ export default function Eligibility() {
           <h2 className="text-[24px] font-semibold leading-[31.2px] text-[#9d2257]">Who is this program for?</h2>
         </div>
 
-        <div className="w-full max-w-[516px] rounded-[10px] px-6 pt-6">
+        <div className="w-full max-w-[516px] rounded-[10px] pt-6 lg:px-6">
           <p className="text-[14px] uppercase leading-[21px] text-[#231f20]">Requirements</p>
           <ul className="mt-3 flex flex-col gap-2">
             {REQUIREMENTS.map((item) => (

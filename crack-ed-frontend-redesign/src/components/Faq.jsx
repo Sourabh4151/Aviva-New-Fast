@@ -10,12 +10,12 @@ const PROGRAM_FAQS = [
   {
     question: "Who is eligible to apply for the program?",
     answer:
-      "Candidates between the ages of 21 to 26 with minimum 50% in graduation or postgraduation are eligible to apply for this program. They should have strong communication skills in English and the local language. CIBIL score must be 650 and above and the candidate must be willing to join the job location offered by Axis Bank for this role.",
+      "Graduation with a minimum of 50% marks is required to be eligible to apply for this program. The age limit is 21 to 27 years. Candidates should have proficiency in English communication, and must be willing to join the job location offered by Axis Bank for this role.",
   },
   {
     question: "What is the duration and structure of the program?",
     answer:
-      "The Virtual Relationship Manager (VRM) program includes 5 weeks of virtual training, followed by New Joiners Training and On-the-Job Training. It also includes post-assessment for both the trainings.",
+      "The Virtual Relationship Manager (VRM) Program includes 5 weeks of virtual training, followed by the onboarding process at Axis Bank. Post joining, candidates must successfully complete New Joiners Training (NJT) and On-the-Job Training (OJT), which are mandatory for continuation of employment. The program also includes assessments and evaluations throughout the learning journey.",
   },
   {
     question: "How do I apply for the program?",
@@ -39,7 +39,7 @@ const PROGRAM_FAQS = [
   {
     question: "What is the program fee, and how can I pay it?",
     answer:
-      "The program fee is ₹58,410 and can be paid fully upfront or through loan assistance. Candidates will have to pay the enrollment fee of ₹2360 (non-refundable) over and above the program fee which will cover the interview preparation and assessment fees.",
+      "The program fee is ₹49,500 (+Applicable Taxes & Charges). This can be paid fully upfront or through loan assistance. Candidates will have to pay the enrollment fee of ₹2360 (non-refundable) over and above the program fee which will cover the interview preparation and assessment fees.",
   },
   {
     question: "Can I pay the fee without availing the loan facility?",
@@ -66,7 +66,7 @@ const JOB_FAQS = [
   {
     question: "What salary can I expect after joining Axis Bank?",
     answer:
-      "The exact CTC is ₹3,56,442 LPA for all the job locations across India except Hyderabad. The exact CTC for Hyderabad is ₹3,35,874 LPA.",
+      "The exact CTC is ₹3,56,442 for T1 & T2 cities (Mumbai, Noida and Bangalore) and ₹3,35,874 for T3 & T4 cities (Ahmedabad, Kolkata & Hyderabad).",
   },
   {
     question: "What is job timings?",
@@ -89,7 +89,7 @@ export default function Faq() {
     <section id="faq" className="scroll-mt-28 bg-[#fafafa]">
       <div className="mx-auto flex max-w-[1280px] flex-col gap-3 px-6 py-12 sm:px-10 lg:px-[160px] lg:py-12">
         <h2 className="text-[32px] font-semibold leading-[48px] text-[#9d2257]">FAQ’S</h2>
-        <div className="flex flex-col sm:flex-row sm:py-2">
+        <div className="flex flex-col gap-3 py-2 sm:flex-row sm:gap-0">
           {TABS.map((item) => {
             const active = item.id === tab;
             return (
