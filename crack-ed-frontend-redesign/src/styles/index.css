@@ -1069,16 +1069,15 @@ select.hero-select::-ms-expand {
     padding-top: 24px;
   }
 
-  /* Extend the same top crop through the full hero so the copy sits on the photo. */
+  /* Slight lift only. A taller box makes object-fit zoom and crop the portrait. */
   .hero-photo {
     inset: auto;
-    top: -130px;
+    top: -80px;
     left: 0;
     width: 100%;
-    height: calc(100% + 130px);
-    max-width: none;
+    height: calc(100% + 24px);
     object-fit: cover;
-    object-position: center top;
+    object-position: 30% top;
   }
 
   .hero-container .left-adjust.hero-left-adjust {
