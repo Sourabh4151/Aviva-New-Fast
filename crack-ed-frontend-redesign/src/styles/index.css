@@ -1067,36 +1067,22 @@ select.hero-select::-ms-expand {
 
   .hero-container {
     padding-top: 24px;
-    background-color: #231f20;
   }
 
-  /* Keep the portrait crop stable. Stretching the photo to the full hero
-     zooms in and the copy then lands on the face. */
+  /* Extend the same top crop through the full hero so the copy sits on the photo. */
   .hero-photo {
     inset: auto;
-    top: -36px;
+    top: -130px;
     left: 0;
     width: 100%;
-    height: 676px;
-    object-position: center center;
+    height: calc(100% + 130px);
+    max-width: none;
+    object-fit: cover;
+    object-position: center top;
   }
 
-  /* Chin sits near the middle of the 640px portrait (~320px).
-     24px container padding + 21.5rem puts the logo on the chest, clear of the face. */
   .hero-container .left-adjust.hero-left-adjust {
     margin-top: 21.5rem;
-  }
-
-  .hero-container::after {
-    content: "";
-    position: absolute;
-    left: 0;
-    right: 0;
-    top: 480px;
-    height: 160px;
-    background: linear-gradient(to bottom, rgba(35, 31, 32, 0), #231f20);
-    pointer-events: none;
-    z-index: 1;
   }
 
   .hero-container .left-adjust:not(.hero-left-adjust) {
