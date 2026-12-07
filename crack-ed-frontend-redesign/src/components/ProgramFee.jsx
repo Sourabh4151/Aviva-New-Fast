@@ -109,7 +109,7 @@ export default function ProgramFee() {
                     whiteSpace: "nowrap",
                   }}
                 >
-                  Rs 1,20,000
+                  Rs 80,000
                 </p>
 
                 <p
