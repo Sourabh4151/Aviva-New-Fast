@@ -47,7 +47,7 @@ export default function ProgramFee() {
             href={PAYMENT_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="mt-4 inline-flex items-center gap-2 rounded-[10px] bg-[#9d2257] px-6 py-4 text-[14px] font-semibold text-white shadow-[0px_2px_6px_rgba(0,0,0,0.15),0px_1px_2px_rgba(0,0,0,0.3)] transition-colors duration-200 hover:bg-[rgba(157,34,87,0.7)]"
+            className="mt-4 inline-flex items-center gap-2 rounded-[10px] bg-[#9d2257] px-6 py-4 text-[14px] font-semibold text-white shadow-[0px_2px_6px_rgba(0,0,0,0.15),0px_1px_2px_rgba(0,0,0,0.3)] transition-colors duration-200 hover:bg-[#851d4a]"
           >
             Enrol &amp; Pay Now
             <img src={payIcon} alt="" className="h-[18px] w-[18px]" />

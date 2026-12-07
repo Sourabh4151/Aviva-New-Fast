@@ -3,6 +3,7 @@ import React, { useState, useRef, useEffect, useMemo } from "react";
 // Import assets so Vite bundles them and production URLs work (raw /src/assets/ paths 404 after build).
 // Use desktop.jpg or aviva_ds_hero.jpg depending on which file you have in src/assets/.
 import heroImage from "../assets/hero.png";
+import crackEdLogo from "../assets/New_Crack-ED_logo.svg";
 import tickSvg from "../assets/figma/hero-tick.svg";
 import downloadIcon from "../assets/figma/download.svg";
 import stateCities from "../data/indian_state_cities.json";
@@ -331,16 +332,17 @@ export default function Hero() {
     status.message.includes("already in our system");
 
   return (
-    <section id="hero" className="relative bg-[#fafafa] pt-[96px] lg:bg-[#231f20] lg:-mb-[34.5px]">
+    <section id="hero" className="relative bg-[#fafafa] pt-[80.44px] lg:bg-[#231f20]">
       <div className="hero-container relative z-0 min-h-[640px] w-full overflow-hidden lg:h-[626px] lg:min-h-0">
         <img
           src={heroImage}
           alt=""
           className="hero-photo pointer-events-none absolute inset-0 h-full w-full object-cover"
         />
-        <div className="absolute left-6 top-[48px] z-10 flex w-[586px] max-w-[calc(100%-2rem)] flex-col gap-4 text-white left-adjust hero-left-adjust sm:left-10 lg:left-[120px] lg:top-[254px] lg:gap-7">
+        <div className="absolute left-6 top-[48px] z-10 flex w-[586px] max-w-[calc(100%-2rem)] flex-col gap-4 text-white left-adjust hero-left-adjust sm:left-10 lg:left-[120px] lg:top-[198px] lg:gap-7">
           <div className="flex flex-col gap-3 lg:gap-4">
             <div className="hero-logo-badge flex flex-col items-start gap-2">
+              <img src={crackEdLogo} alt="Crack-ED" className="h-[58.29px] w-[171.72px] max-w-full" />
               <div className="hero-badge inline-flex items-center justify-center rounded-full border border-[#fafafa] px-6 py-2.5 text-center font-sans text-[14px] font-semibold leading-[normal] text-[#fafafa]">
                 Axis Bank Virtual Relationship Manager Program
               </div>
