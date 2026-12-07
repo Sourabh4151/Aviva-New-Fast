@@ -94,7 +94,7 @@ function useDotPoints(containerRef, dotRefs, stageCount) {
 const POINTS = [
   { icon: njtIcon, iconClass: "h-[16px] w-[30px]", text: "Build job-ready skills through NJT & OJT" },
   { icon: roleIcon, iconClass: "h-8 w-8", text: "Start your career as an Assistant Manager in Axis Bank" },
-  { icon: ctcIcon, iconClass: "h-[33px] w-[30px]", text: "Earn a CTC of up to ₹3.5* LPA" },
+  { icon: ctcIcon, iconClass: "h-[33px] w-[30px]", text: "Earn a CTC of minimum ₹3,35,874" },
 ];
 
 export default function CareerGrowth() {

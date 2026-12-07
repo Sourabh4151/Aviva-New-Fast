@@ -339,6 +339,7 @@ export default function Hero() {
           alt=""
           className="hero-photo pointer-events-none absolute inset-0 h-full w-full object-cover"
         />
+        <div className="pointer-events-none absolute inset-0 bg-black/15" aria-hidden="true" />
         <div className="absolute left-6 top-[48px] z-10 flex w-[586px] max-w-[calc(100%-2rem)] flex-col gap-4 text-white left-adjust hero-left-adjust sm:left-10 lg:left-[120px] lg:top-[198px] lg:gap-7">
           <div className="flex flex-col gap-3 lg:gap-4">
             <div className="hero-logo-badge flex flex-col items-start gap-2">

@@ -57,7 +57,7 @@ export default function TrackGrowth() {
                 </span>
               )}
               <h3 className="text-[18px] font-semibold text-[#97144d]">{item.title}</h3>
-              <p className="w-full text-justify font-sans text-[16px] font-normal leading-[100%] tracking-normal text-[rgba(34,31,31,0.8)]">
+              <p className="w-full text-justify font-sans text-[16px] font-normal leading-[24px] tracking-normal text-[rgba(34,31,31,0.8)]">
                 {item.description}
               </p>
             </article>

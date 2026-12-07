@@ -89,16 +89,19 @@ export default function EnrollmentProcess() {
                   aria-hidden="true"
                 />
               )}
-              <span className="relative z-10 flex h-20 w-20 shrink-0 items-start justify-center lg:h-[111px] lg:w-full">
+              <span className="relative z-10 flex h-20 w-20 shrink-0 items-center justify-center">
                 <span className="flex h-20 w-20 items-center justify-center rounded-full border border-[#97144d] bg-[#fafafa]">
                   <img src={step.icon} alt="" className="h-10 w-10" />
                 </span>
-                <span className="absolute -bottom-1 -left-1 flex h-8 w-8 items-center justify-center rounded-full bg-[#97144d] text-[20px] font-medium leading-none text-[#fafafa] lg:bottom-[26px] lg:left-[calc(50%-38px)]">
+                <span className="absolute -bottom-1 -left-1 flex h-8 w-8 items-center justify-center rounded-full bg-[#97144d] text-[20px] font-medium leading-none text-[#fafafa] lg:hidden">
                   {index + 1}
                 </span>
               </span>
-              <div className="flex min-w-0 flex-1 flex-col gap-2 pt-3 lg:mt-5 lg:w-full lg:items-center lg:pt-0">
-                <h3 className="text-[16px] font-medium leading-[normal] text-[#231f20]">
+              <div className="flex min-w-0 flex-1 flex-col gap-2 pt-3 lg:mt-3 lg:w-full lg:items-center lg:pt-0">
+                <span className="hidden h-8 w-8 items-center justify-center rounded-full bg-[#97144d] font-sans text-[20px] font-medium leading-none text-[#fafafa] lg:flex">
+                  {index + 1}
+                </span>
+                <h3 className="text-[16px] font-medium leading-[100%] text-[#231f20]">
                   <span className="lg:hidden">{step.title}</span>
                   <span className="hidden lg:block">
                     {(step.desktopTitle || [step.title]).map((line) => (
