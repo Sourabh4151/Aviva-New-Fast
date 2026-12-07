@@ -1075,7 +1075,7 @@ select.hero-select::-ms-expand {
     top: -80px;
     left: 0;
     width: 100%;
-    height: calc(100% + 24px);
+    height: calc(100% + 80px);
     object-fit: cover;
     object-position: 30% top;
   }
