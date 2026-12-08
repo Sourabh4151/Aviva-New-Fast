@@ -69,35 +69,31 @@ export default function EnrollmentProcess() {
           </h2>
         </div>
 
-        <ol className="relative flex flex-col gap-6 lg:grid lg:grid-cols-6 lg:gap-4">
+        <ol className="relative flex flex-col gap-8 lg:grid lg:grid-cols-6 lg:gap-4">
           <span
-            className="pointer-events-none absolute top-[39px] hidden h-[2px] rounded-full bg-[#97144d] lg:block"
-            style={{
-              left: "calc(((100% - 80px) / 6 - 80px) / 2)",
-              right: "calc(((100% - 80px) / 6 - 80px) / 2)",
-            }}
+            className="pointer-events-none absolute -left-2 -right-2 top-[39px] hidden h-[2px] rounded-full bg-[#97144d] lg:block"
             aria-hidden="true"
           />
           {STEPS.map((step, index) => (
             <li
               key={step.title}
-              className="relative flex items-start gap-4 text-left lg:flex-col lg:items-center lg:gap-0 lg:text-center"
+              className="relative flex items-start gap-[10px] text-left lg:flex-col lg:items-center lg:gap-0 lg:text-center"
             >
-              {index < STEPS.length - 1 && (
-                <span
-                  className="absolute left-[39px] top-20 -bottom-6 w-[2px] bg-[#97144d] lg:hidden"
-                  aria-hidden="true"
-                />
-              )}
-              <span className="relative z-10 flex h-20 w-20 shrink-0 items-center justify-center">
-                <span className="flex h-20 w-20 items-center justify-center rounded-full border border-[#97144d] bg-[#fafafa]">
-                  <img src={step.icon} alt="" className="h-10 w-10" />
-                </span>
-                <span className="absolute -bottom-1 -left-1 flex h-8 w-8 items-center justify-center rounded-full bg-[#97144d] text-[20px] font-medium leading-none text-[#fafafa] lg:hidden">
-                  {index + 1}
-                </span>
+              <span className="z-10 mt-4 flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#97144d] font-sans text-[20px] font-medium leading-none text-[#fafafa] lg:hidden">
+                {index + 1}
               </span>
-              <div className="flex min-w-0 flex-1 flex-col gap-2 pt-3 lg:mt-3 lg:w-full lg:items-center lg:pt-0">
+              <span className="relative flex w-16 shrink-0 justify-center self-stretch lg:h-20 lg:w-20 lg:self-auto">
+                <span className="relative z-10 flex h-16 w-16 items-center justify-center rounded-full border border-[#97144d] bg-[#fafafa] lg:h-20 lg:w-20">
+                  <img src={step.icon} alt="" className="h-8 w-8 lg:h-10 lg:w-10" />
+                </span>
+                {index < STEPS.length - 1 && (
+                  <span
+                    className="absolute left-1/2 top-16 -bottom-8 w-[2px] -translate-x-1/2 bg-[#97144d] lg:hidden"
+                    aria-hidden="true"
+                  />
+                )}
+              </span>
+              <div className="flex min-w-0 flex-1 flex-col gap-1 pt-3 lg:mt-3 lg:w-full lg:items-center lg:gap-2 lg:pt-0">
                 <span className="hidden h-8 w-8 items-center justify-center rounded-full bg-[#97144d] font-sans text-[20px] font-medium leading-none text-[#fafafa] lg:flex">
                   {index + 1}
                 </span>
