@@ -34,11 +34,11 @@ export default function TrackGrowth() {
   return (
     <section id="why-this-program" className="scroll-mt-28 bg-[#fafafa]">
       <div className="mx-auto flex max-w-[1280px] flex-col gap-8 px-6 py-12 sm:px-10 lg:px-[120px] lg:py-12">
-        <div className="mx-auto flex max-w-[805px] flex-col items-center gap-4 text-center">
+        <div className="mx-auto flex w-full max-w-[920px] flex-col items-center gap-4 text-center">
           <div className="inline-flex items-center justify-center rounded-full border border-[#97144d] px-[30px] py-1 text-center font-sans text-[14px] font-semibold leading-[20px] tracking-normal text-[#97144d]">
             Why This Program?
           </div>
-          <h2 className="text-[22px] font-semibold leading-normal text-[#97144d] sm:text-[24px]">
+          <h2 className="w-max max-w-full text-[22px] font-semibold leading-normal text-[#97144d] sm:text-[24px] xl:whitespace-nowrap">
             Become employed by bridging the gap between your degree &amp; banking skills
           </h2>
         </div>
