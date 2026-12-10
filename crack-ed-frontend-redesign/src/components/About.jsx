@@ -14,10 +14,10 @@ export default function About() {
         </div>
         <div className="space-y-5 text-justify text-[18px] leading-[32px] text-[rgba(34,31,32,0.8)]">
           <p>
-            The Virtual Relationship Manager (VRM) Program, presented by Crack-ED in partnership with Axis Bank, is a fast-track mandate program designed to launch high-potential graduates into retail banking careers. Focused on the Priority &amp; NRI segment, this initiative combines 5 weeks of virtual instruction along with New Joiners Training (NJT) and On-the-Job Training (OJT) to build complete functional expertise.
+            The Virtual Relationship Manager (VRM) Program, presented by Crack-ED in partnership with Axis Bank, is a fast-track program designed to launch high-potential graduates into retail banking careers.
           </p>
           <p>
-            Candidates master financial products, hone high-touch relationship management skills, and step directly into Assistant Manager roles at Axis Bank upon successful completion.
+            Focused on the Priority &amp; NRI segment, this program combines 5 weeks of virtual instructor-led training, followed by mandatory clearance of New Joiners Training (NJT) and On-the-Job Training (OJT) after joining, to build comprehensive functional expertise and prepare candidates for a successful banking career.
           </p>
         </div>
       </div>
