@@ -1,9 +1,9 @@
 import React from "react";
 
 const REQUIREMENTS = [
-  "Must hold a graduate degree in any stream",
-  "Requires a minimum of 1–3 years of hands-on experience in debt collections and financial recovery roles.",
-  "Must have a basic understanding of the SARFAESI Act and standard recovery processes.",
+  "Freshers and experienced candidates are both eligible",
+  "Experienced candidates: prior experience in credit underwriting is mandatory",
+  "Freshers: good financial knowledge and a sound understanding of financial concepts",
 ];
 
 export default function Eligibility() {

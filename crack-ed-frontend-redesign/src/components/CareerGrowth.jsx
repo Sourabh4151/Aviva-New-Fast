@@ -7,23 +7,22 @@ import React, {
 } from "react";
 import careerIcon from "../assets/career.svg";
 import ctcIcon from "../assets/ctc.svg";
-import growthIcon from "../assets/growth.svg";
 
 const CAREER_STAGES = [
   {
-    title: "Collection Officer",
+    title: "Central Credit Manager",
     description:
-      "Develop skills in customer engagement, repayment resolution, and managing accounts to support portfolio health.",
+      "Underwrites affordable home loans and LAP files by analyzing financials, reports, and property details.",
   },
   {
-    title: "Senior Collection Officer",
+    title: "Senior Central Credit Manager",
     description:
-      "Manage larger portfolios, handle escalated cases, and mentor juniors to improve collections.",
+      "Manages complex affordable housing and LAP underwriting with elevated sanctioning authority while balancing risk-return metrics and mentoring junior staff.",
   },
   {
-    title: "Collection Manager",
+    title: "Credit Team Lead",
     description:
-      "Lead collection teams, drive recovery, monitor performance, and ensure targets through effective management.",
+      "Leads the central underwriting team to enforce credit policy, meet regional TAT and delinquency KPIs.",
   },
 ];
 
@@ -555,9 +554,13 @@ export default function CareerGrowth() {
 
             <div className="mt-3 sm:mt-4">
               <p className="career-growth-subtitle text-lg sm:text-xl lg:text-2xl font-medium text-white text-justify leading-tight">
-                From your first field sales role to bigger opportunities.
+              From your credit underwriting role to senior & leadership roles.
               </p>
-              <p className="career-growth-body mt-3 sm:mt-4 font-normal text-[16px] leading-[24px] text-[rgba(250,250,250,0.8)] text-justify">
+              {/* Keeps the previous column height so the roadmap does not shrink. */}
+              <p
+                className="career-growth-body invisible mt-3 sm:mt-4 font-normal text-[16px] leading-[24px] text-justify"
+                aria-hidden="true"
+              >
                 Designed as a strong entry point with a clear path to grow within the housing finance industry.
               </p>
             </div>
@@ -565,28 +568,20 @@ export default function CareerGrowth() {
             <div className="mt-3 sm:mt-4 space-y-0">
               {[
                 {
-                  text: "Start your career in housing finance",
+                  text: "Strong entry point for Housing Finance Industry",
                   icon: careerIcon,
                   textClassName:
                     "font-medium text-[18px] leading-[1] text-[rgba(250,250,250,1)]",
                 },
                 {
-                  text: "Earn a CTC of Rs 5 LPA",
+                  text: "Earn a CTC of ₹5 LPA + Incentives ",
                   icon: ctcIcon,
                   textClassName:
                     "font-medium text-[18px] leading-[27px] text-[rgba(250,250,250,1)]",
                 },
-                {
-                  text: "Grow into senior and leadership roles",
-                  icon: growthIcon,
-                  textClassName:
-                    "font-medium text-[18px] leading-[1] text-[rgba(250,250,250,1)]",
-                  alignBottomDot: true,
-                },
-              ].map(({ text, icon, textClassName, alignBottomDot }) => (
+              ].map(({ text, icon, textClassName }) => (
                 <div
                   key={text}
-                  ref={alignBottomDot ? lastFeatureRef : null}
                   className="flex items-center gap-3 sm:gap-4 py-2.5 sm:py-3 pr-3 sm:pr-4"
                 >
                   <img
@@ -600,6 +595,17 @@ export default function CareerGrowth() {
                   </p>
                 </div>
               ))}
+              {/* Same size as the removed third point so the path height stays put. */}
+              <div
+                ref={lastFeatureRef}
+                className="invisible flex items-center gap-3 sm:gap-4 py-2.5 sm:py-3 pr-3 sm:pr-4"
+                aria-hidden="true"
+              >
+                <span className="w-10 h-10 sm:w-14 sm:h-14 flex-shrink-0" />
+                <p className="career-growth-list-text font-medium text-[18px] leading-[1]">
+                  Grow into senior and leadership roles
+                </p>
+              </div>
             </div>
           </div>
 

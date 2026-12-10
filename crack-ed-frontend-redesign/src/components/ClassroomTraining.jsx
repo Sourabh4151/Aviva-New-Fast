@@ -1,9 +1,10 @@
 import React, { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import uthaanImg from "../assets/uthaan.jpg";
+import uthaanImg from "../assets/uthaan.png";
 import aarohanImg from "../assets/aarohan.png";
 import shikharImg from "../assets/shikhar.png";
+import tickSvg from "../assets/tick.svg";
 import DownloadBrochureModal from "./DownloadBrochureModal";
 
 const MODULES = [
@@ -11,24 +12,39 @@ const MODULES = [
     key: "uthaan",
     label: "Utthan",
     heading: "Building Strong Foundations",
-    description:
-      "Utthan focuses on understanding the housing finance collections ecosystem, repayment fundamentals, and customer communication basics. You’ll build confidence in field interactions, learn the essentials of portfolio health, and develop the professional discipline needed to begin customer-facing recovery work.",
+    intro: "Build a strong foundation of:",
+    points: [
+      "Housing finance industry & responsible lending",
+      "Core financial concepts & credit principles",
+      "Field insights",
+      "Professional Communication",
+    ],
     image: uthaanImg,
   },
   {
     key: "aarohan",
     label: "Aarohan",
-    heading: "Product Mastery",
-    description:
-      "Aarohan deepens your understanding of collection processes, customer behavior, and repayment resolution techniques. You’ll learn how to structure recovery conversations, handle objections professionally, document interactions accurately, and navigate real-world collection scenarios with greater confidence.",
+    heading: "Product & Process Mastery",
+    intro: "Deepen your understanding of:",
+    points: [
+      "Loan application review & documentation",
+      "Customer profile & financial assessment",
+      "Credit underwriting",
+      "Risk Evaluation Processes",
+    ],
     image: aarohanImg,
   },
   {
     key: "shikhar",
     label: "Shikhar",
-    heading: "Excel in Sales, Service & Growth",
-    description:
-      "Shikhar focuses on operational excellence and consistent field performance. You’ll learn how to manage assigned portfolios, prioritize visits, improve recovery effectiveness, coordinate with internal teams, and build the performance mindset required to grow from Collection Officer toward senior recovery and management roles.",
+    heading: "Excel In Sales, Service & Growth",
+    intro: "Learn how to perform on the job through:",
+    points: [
+      "Accurate credit risk assessment",
+      "Maintaining and protecting portfolio quality",
+      "Structured manager benchmarking",
+      "Sound Decision-Making",
+    ],
     image: shikharImg,
   },
 ];
@@ -37,8 +53,11 @@ export default function ClassroomTraining() {
   const sectionRef = useRef(null);
   const modulesRef = useRef(null);
   const imageRefs = useRef([]);
+  const railRef = useRef(null);
+  const badgeRefs = useRef([]);
   const [progress, setProgress] = useState(0);
   const [showBrochureModal, setShowBrochureModal] = useState(false);
+  const [dotCenters, setDotCenters] = useState(null);
 
   useLayoutEffect(() => {
     if (typeof window === "undefined") return;
@@ -109,13 +128,49 @@ export default function ClassroomTraining() {
     };
   }, []);
 
+  const DOT_SIZE = 16;
+
+  useLayoutEffect(() => {
+    const measure = () => {
+      const rail = railRef.current;
+      if (!rail) return;
+      const railTop = rail.getBoundingClientRect().top;
+      const centers = MODULES.map((_, index) => {
+        const badge = badgeRefs.current[index];
+        if (!badge) return null;
+        const rect = badge.getBoundingClientRect();
+        return rect.top + rect.height / 2 - railTop;
+      });
+      if (centers.some((center) => center == null)) return;
+
+      setDotCenters((prev) => {
+        if (
+          prev &&
+          prev.length === centers.length &&
+          prev.every((value, index) => Math.abs(value - centers[index]) < 0.5)
+        ) {
+          return prev;
+        }
+        return centers;
+      });
+    };
+
+    measure();
+    window.addEventListener("resize", measure);
+    const observer = new ResizeObserver(measure);
+    if (modulesRef.current) observer.observe(modulesRef.current);
+    if (railRef.current) observer.observe(railRef.current);
+
+    return () => {
+      window.removeEventListener("resize", measure);
+      observer.disconnect();
+    };
+  }, []);
+
   const progressHeight = `${progress * 100}%`;
-  // Fine-tuned dot positions so 2nd and 3rd sit slightly above their cards
-  const dotPositions = [0, 35.5, 71.8];
-  const maxDotPosition = dotPositions[dotPositions.length - 1] || 100;
-  const dotOffsets = dotPositions.map(
-    (position) => (position / maxDotPosition) * 100
-  );
+  const firstDot = dotCenters?.[0] ?? 0;
+  const lastDot = dotCenters?.[dotCenters.length - 1] ?? 0;
+  const dotSpan = Math.max(lastDot - firstDot, 1);
 
   return (
     <section
@@ -149,53 +204,57 @@ export default function ClassroomTraining() {
         {/* Modules with vertical progress marker */}
         <div className="mt-8 sm:mt-12 lg:mt-16 flex flex-col lg:flex-row gap-6 lg:gap-12">
           {/* Vertical progress bar + dots - hidden on mobile */}
-          <div className="hidden lg:block relative flex-shrink-0" style={{ width: 40 }}>
-            <div
-              className="absolute left-1/2 -translate-x-1/2"
-              style={{
-                width: 4,
-                top: 96,
-                height: `${maxDotPosition}%`,
-              }}
-            >
-              {/* Grey base line */}
+          <div
+            ref={railRef}
+            className="hidden lg:block relative flex-shrink-0"
+            style={{ width: 40 }}
+          >
+            {dotCenters && (
               <div
-                className="w-full h-full rounded-full"
-                style={{ backgroundColor: "rgba(250,250,250,0.15)" }}
-              />
-
-              {/* Yellow progress line */}
-              <div
-                className="absolute left-1/2 -translate-x-1/2 top-0 w-full rounded-full"
+                className="absolute left-1/2 -translate-x-1/2"
                 style={{
-                  height: progressHeight,
-                  backgroundColor: "rgba(58, 45, 125, 1)",
+                  width: 4,
+                  top: firstDot,
+                  height: dotSpan,
                 }}
-              />
+              >
+                {/* Grey base line */}
+                <div
+                  className="w-full h-full rounded-full"
+                  style={{ backgroundColor: "rgba(250,250,250,0.15)" }}
+                />
 
-              {/* Dots for each module */}
-              {dotPositions.map((position, index) => {
-                // Activate a dot only when the yellow line has visually
-                // reached (or passed) that dot within the container.
-                const threshold = dotOffsets[index] / 100;
-                const isActive = progress >= threshold;
-                return (
-                  <div
-                    key={MODULES[index].key}
-                    className="absolute left-1/2 -translate-x-1/2"
-                    style={{
-                      width: 16,
-                      height: 16,
-                      borderRadius: "999px",
-                      top: `calc(${dotOffsets[index]}% - 8px)`,
-                      backgroundColor: isActive
-                        ? "rgba(58, 45, 125, 1)"
-                        : "rgba(63, 63, 63, 1)",
-                    }}
-                  />
-                );
-              })}
-            </div>
+                {/* Purple progress line */}
+                <div
+                  className="absolute left-1/2 -translate-x-1/2 top-0 w-full rounded-full"
+                  style={{
+                    height: progressHeight,
+                    backgroundColor: "rgba(58, 45, 125, 1)",
+                  }}
+                />
+
+                {/* Dots aligned to each module badge */}
+                {dotCenters.map((center, index) => {
+                  const threshold = (center - firstDot) / dotSpan;
+                  const isActive = progress >= threshold;
+                  return (
+                    <div
+                      key={MODULES[index].key}
+                      className="absolute left-1/2 -translate-x-1/2"
+                      style={{
+                        width: DOT_SIZE,
+                        height: DOT_SIZE,
+                        borderRadius: "999px",
+                        top: center - firstDot - DOT_SIZE / 2,
+                        backgroundColor: isActive
+                          ? "rgba(58, 45, 125, 1)"
+                          : "rgba(63, 63, 63, 1)",
+                      }}
+                    />
+                  );
+                })}
+              </div>
+            )}
           </div>
 
           {/* Module rows */}
@@ -208,6 +267,9 @@ export default function ClassroomTraining() {
                 <div className="flex flex-col lg:flex-row gap-6 lg:gap-10 items-stretch">
                   <div className="order-2 lg:order-1 flex-1 rounded-[10px] bg-black/20 px-4 sm:px-6 lg:px-8 py-6 lg:py-8 max-w-full lg:max-w-[512px]">
                     <div
+                      ref={(el) => {
+                        badgeRefs.current[index] = el;
+                      }}
                       className="inline-flex items-center justify-center mb-4 text-sm font-medium tracking-normal"
                       style={{
                         borderRadius: 100,
@@ -254,12 +316,36 @@ export default function ClassroomTraining() {
                         fontSize: 16,
                         lineHeight: "24px",
                         letterSpacing: "0%",
-                        textAlign: "justify",
+                        textAlign: "left",
                         color: "rgba(250, 250, 250, 0.8)",
                       }}
                     >
-                      {module.description}
+                      {module.intro}
                     </p>
+                    <ul className="mt-3 flex flex-col gap-2.5">
+                      {module.points.map((point) => (
+                        <li key={point} className="flex items-start gap-2.5">
+                          <img
+                            src={tickSvg}
+                            alt=""
+                            aria-hidden="true"
+                            className="mt-0.5 h-5 w-5 shrink-0"
+                          />
+                          <span
+                            style={{
+                              fontFamily: "Montserrat, ui-sans-serif, system-ui, sans-serif",
+                              fontWeight: 400,
+                              fontSize: 16,
+                              lineHeight: "24px",
+                              letterSpacing: "0%",
+                              color: "rgba(250, 250, 250, 0.8)",
+                            }}
+                          >
+                            {point}
+                          </span>
+                        </li>
+                      ))}
+                    </ul>
                   </div>
 
                   <div

@@ -369,7 +369,7 @@ export default function Hero() {
           <div className="absolute left-0 right-0 bottom-0 h-8 bg-black pointer-events-none" />
           <div className="hero-container relative">
             {/* Frame 307: 16px logo → block • Frame 301: 32px bullets+title block ↔ CTA • 16px title ↔ bullets (half former 32) • 8px pill→title • list 12px */}
-            <div className="hero-left-adjust absolute left-[120px] top-[130px] lg:top-[180px] flex w-[586px] max-w-[calc(100%-2rem)] min-w-0 flex-col items-start gap-[16px] text-white left-adjust">
+            <div className="hero-left-adjust absolute left-[120px] top-[130px] lg:top-[290px] flex w-[586px] max-w-[calc(100%-2rem)] min-w-0 flex-col items-start gap-[16px] text-white left-adjust">
               <div className="hero-logo-badge flex h-[58px] w-[174px] max-w-full shrink-0 self-start items-center justify-center rounded-sm bg-white">
                 <img
                   src={heroLogo}
@@ -392,8 +392,7 @@ export default function Hero() {
                       className="hero-title w-full text-[40px] font-semibold leading-[100%] tracking-[0em] sm:text-[40px] md:text-[40px] lg:text-[48px]"
                       style={{ fontFamily: "Montserrat, sans-serif" }}
                     >
-                      <span className="lg:block">Turn Conversations </span>{" "}
-                      <span className="lg:block">into Resolutions</span>
+                      <span className="lg:block">Central Credit Manager</span>
                     </h1>
                   </div>
                   <ul className="hero-bullet-list hero-frame-23 flex w-full flex-col gap-[12px] text-gray-200">
@@ -405,7 +404,7 @@ export default function Hero() {
                         className="text-[16px] font-normal leading-[1.55] tracking-[0em] text-[rgba(250,250,250,1)] max-lg:leading-[1.52]"
                         style={{ fontFamily: "Poppins, sans-serif" }}
                       >
-                        Join as a Collection Officer and secure a CTC of Rs 5 LPA
+                        Secure a CTC of ₹5 LPA + Incentives
                       </span>
                     </li>
                     <li className="flex items-start gap-2 sm:gap-3">
@@ -416,7 +415,7 @@ export default function Hero() {
                         className="text-[16px] font-normal leading-[1.55] tracking-[0em] text-[rgba(250,250,250,1)] max-lg:leading-[1.52]"
                         style={{ fontFamily: "Poppins, sans-serif" }}
                       >
-                        A dedicated 15-days path to help you transition into your new role with confidence.
+                        1-month online training program
                       </span>
                     </li>
                   </ul>

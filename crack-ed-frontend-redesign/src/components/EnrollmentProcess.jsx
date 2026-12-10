@@ -30,7 +30,7 @@ const STEPS = [
     number: "05",
     title: "Onboarding",
     description:
-      "Complete role-specific training and onboarding before beginning your career with HHFL.",
+      "Complete the 1-month online training and onboarding before beginning your on-roll career with HHFL.",
   },
 ];
 

@@ -104,7 +104,7 @@ export default function TrainingJourney() {
               whiteSpace: isMobile ? "normal" : "nowrap",
             }}
           >
-            Train. Get placed. Grow your career.
+            Structured learning that prepares you for real workplace responsibilities.
           </p>
         </div>
 
@@ -173,7 +173,7 @@ export default function TrainingJourney() {
                     marginTop: CARD_GAP,
                   }}
                 >
-                  Build strong role fundamentals through structured, instructor-led sessions focused on real-world scenarios.
+                  1 month of structured classroom training to build practical banking and credit knowledge.
                 </p>
               </div>
 
@@ -203,7 +203,7 @@ export default function TrainingJourney() {
                         : DURATION_VALUE_COLOR_INACTIVE,
                     }}
                   >
-                    15 Days
+                    1 Month
                   </div>
                 </div>
                 <div>
@@ -311,7 +311,7 @@ export default function TrainingJourney() {
                     marginTop: CARD_GAP,
                   }}
                 >
-                 You will be placed as a Collection Officer upon successful completion of your classroom training.
+                 Transition into an on-roll career as a Central Credit Manager with Hero Housing Finance upon successful selection and completion of training.
                 </p>
               </div>
 

@@ -8,9 +8,14 @@ export default function About() {
           About The Program
         </div>
 
-        <p className="about-body mt-4 sm:mt-6 text-[16px] leading-[27px] sm:text-[18px] sm:leading-[32px] font-normal text-white/80 sm:text-white text-justify">
-        India's housing finance industry continues to grow as more families gain access to home loans and mortgage solutions, creating a strong demand for professionals who can support both business growth and portfolio quality. Within this sector, Hero Housing Finance Limited stands out as a trusted and fast-growing organization backed by the legacy of the Hero Group and committed to expanding access to housing finance across the country. The Collection Officer role plays a critical part in this mission by working directly with customers to address overdue payments, understand repayment challenges, and help them find practical solutions while maintaining healthy loan portfolios. The Housing Finance Pragati Program – Collection Officer is designed to prepare you for this responsibility through structured, job-focused training that builds practical collection and recovery skills, customer engagement capabilities, industry knowledge, and the confidence needed to perform effectively from day one.
-        </p>
+        <div className="mt-4 sm:mt-6 flex flex-col gap-4 sm:gap-6">
+          <p className="about-body text-[16px] leading-[27px] sm:text-[18px] sm:leading-[32px] font-normal text-white/80 sm:text-white text-justify">
+            The Hero Housing Finance Pragati Program, delivered in partnership with Crack-ED, is a specialized career-accelerator built to transform aspiring finance professionals and experienced underwriters into high-performing Central Credit Managers.
+          </p>
+          <p className="about-body text-[16px] leading-[27px] sm:text-[18px] sm:leading-[32px] font-normal text-white/80 sm:text-white text-justify">
+            As a CCM, you’ll assess credit risk, evaluate customer profiles, protect portfolio quality, and enable responsible lending decisions that drive business growth. Through a structured one-month online training program, you’ll develop the knowledge and capabilities required to maintain credit quality and make sound financial decisions.
+          </p>
+        </div>
       </div>
     </section>
   );

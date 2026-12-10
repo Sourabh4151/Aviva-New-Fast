@@ -902,9 +902,9 @@ button.download-brochure-btn:disabled:active {
     max-width: 100%;
   }
 
-  /* Push hero content lower on mobile */
+  /* Push hero content lower on smaller screens so the portrait stays clear */
   .hero-container .left-adjust.hero-left-adjust {
-    margin-top: 1rem;
+    margin-top: 15rem;
   }
 
   /* Center Download Brochure button on mobile */
@@ -1049,7 +1049,7 @@ button.download-brochure-btn:disabled:active {
   }
 
   .hero-container .left-adjust.hero-left-adjust {
-    margin-top: 3.5rem;
+    margin-top: 12rem;
   }
 
   .hero-container .left-adjust:not(.hero-left-adjust) {
