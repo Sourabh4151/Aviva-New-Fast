@@ -406,6 +406,19 @@ export default function CareerGrowth() {
         }
       }
 
+      const contentRight = getMaxRightEdge(fittedLayout);
+      const shiftX = Math.max(0, Math.round((rightLimit - contentRight) / 2));
+      if (shiftX > 1) {
+        fittedLayout = withMaxWidths(
+          fittedLayout.map((item) => ({
+            top: item.top,
+            marginLeft: item.marginLeft + shiftX,
+          })),
+          width
+        );
+        applyLayoutToDom(fittedLayout);
+      }
+
       const contentHeight =
         Math.max(
           ...fittedLayout.map((item, index) => item.top + heights[index])
@@ -541,8 +554,8 @@ export default function CareerGrowth() {
           filter: "blur(100px)",
         }}
       />
-      <div className="relative z-10 px-4 sm:px-6 md:px-8 py-section lg:pl-[120px] lg:pr-0 lg:pt-[110px] lg:pb-[110px]">
-        <div className="career-growth-card w-full flex flex-col lg:flex-row gap-8 lg:gap-12 rounded-[16px] bg-[rgba(10,49,82,0.2)]/0">
+      <div className="relative z-10 mx-auto w-full max-w-[1180px] px-4 sm:px-6 md:px-8 py-section lg:px-8 lg:pt-[110px] lg:pb-[110px]">
+        <div className="career-growth-card mx-auto flex w-full flex-col lg:flex-row lg:items-start lg:justify-center gap-8 lg:gap-12 rounded-[16px] bg-[rgba(10,49,82,0.2)]/0">
           {/* Left content */}
           <div className="w-full lg:w-[430px] flex-shrink-0">
             <div

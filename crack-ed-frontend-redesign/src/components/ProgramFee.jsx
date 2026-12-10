@@ -191,7 +191,7 @@ export default function ProgramFee() {
               </div>
 
               <a
-                href="https://smartpay.easebuzz.in/234234/hhfl_co"
+                href="https://smartpay.easebuzz.in/234234/hhf_ccm"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="program-fee-pay-btn inline-flex items-center justify-center self-center lg:self-start"

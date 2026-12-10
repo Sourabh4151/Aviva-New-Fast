@@ -197,7 +197,7 @@ export default function ClassroomTraining() {
               color: "rgba(250, 250, 250, 1)",
             }}
           >
-            Three progressive modules guiding you toward professional readiness.
+            Three progressive modules guiding you towards professional readiness.
           </p>
         </div>
 
@@ -262,7 +262,7 @@ export default function ClassroomTraining() {
             {MODULES.map((module, index) => (
               <div
                 key={module.key}
-                className={index === 0 ? "" : "mt-12 sm:mt-16 lg:mt-[192px]"}
+                className={index === 0 ? "" : "mt-[40px]"}
               >
                 <div className="flex flex-col lg:flex-row gap-6 lg:gap-10 items-stretch">
                   <div className="order-2 lg:order-1 flex-1 rounded-[10px] bg-black/20 px-4 sm:px-6 lg:px-8 py-6 lg:py-8 max-w-full lg:max-w-[512px]">
