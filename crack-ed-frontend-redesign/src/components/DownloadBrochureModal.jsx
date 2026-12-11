@@ -6,11 +6,6 @@ const BROCHURE_ITEMS = [
     href: encodeURI("/HHFPP (RM) online.pdf"),
     filename: "HHFPP (RM) online.pdf",
   },
-  {
-    slug: "hero-rm-offline",
-    href: encodeURI("/HHFPP (RM) offline.pdf"),
-    filename: "HHFPP (RM) offline.pdf",
-  },
 ];
 const BROCHURE_CATALOG_ORIGIN = (
   import.meta.env.VITE_BROCHURE_CATALOG_URL || "https://crack-ed.com"
@@ -173,7 +168,7 @@ export default function DownloadBrochureModal({ isOpen, onClose }) {
           setStep("verified");
           setStatusMessage(
             json.message ||
-              "Your mobile number is already verified. Your brochures are ready for download."
+              "Your mobile number is already verified. Your brochure is ready for download."
           );
         } else {
           setStep("otp");
@@ -352,7 +347,7 @@ export default function DownloadBrochureModal({ isOpen, onClose }) {
             {step === "verified" && (
               <p className="brochure-modal-helper">
                 {statusMessage ||
-                  "Your mobile number is already verified. Your brochures are ready for download."}
+                  "Your mobile number is already verified. Your brochure is ready for download."}
               </p>
             )}
 

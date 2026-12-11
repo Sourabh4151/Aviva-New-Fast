@@ -50,7 +50,6 @@ const DURATION_VALUE_COLOR_ACTIVE = "rgba(250,250,250,1)";
 /** Classroom training modes shown under MODE / DURATION / STIPEND */
 const CLASSROOM_MODES = [
   { mode: "Online", duration: "4 weeks", stipend: "NA" },
-  { mode: "Online + Offline", duration: "2 weeks+ 2 weeks", stipend: "₹10,000 per month" },
 ];
 
 const RETENTION_LINES = [
@@ -186,7 +185,7 @@ export default function TrainingJourney() {
                     marginTop: CARD_GAP,
                   }}
                 >
-                Build strong role fundamentals through structured, instructor-led sessions focused on practical knowledge and real-world scenarios through fully online or hybrid mode.
+                Build strong role fundamentals through structured, instructor-led sessions focused on practical knowledge and real-world scenarios through fully online mode.
                 </p>
               </div>
 
