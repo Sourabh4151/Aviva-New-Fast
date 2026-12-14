@@ -1,4 +1,51 @@
 import React from "react";
+import { ADMISSIONS_CLOSED } from "../config/admissions";
+
+const PAYMENT_URL = "https://smartpay.easebuzz.in/234234/asix_mrl";
+
+const payButtonBaseStyle = {
+  display: "inline-flex",
+  alignItems: "center",
+  justifyContent: "center",
+  width: "fit-content",
+  height: 50,
+  padding: "16px 24px",
+  gap: 10,
+  borderRadius: 10,
+  fontFamily:
+    "Montserrat, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
+  fontWeight: 600,
+  fontSize: "14px",
+  lineHeight: "100%",
+  letterSpacing: "0%",
+  color: "rgba(255, 255, 255, 1)",
+  textDecoration: "none",
+  whiteSpace: "nowrap",
+};
+
+function PayButtonIcon() {
+  return (
+    <svg
+      width="18"
+      height="14"
+      viewBox="0 0 18 14"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+      aria-hidden="true"
+    >
+      <rect
+        x="0.75"
+        y="0.75"
+        width="16.5"
+        height="12.5"
+        rx="2.25"
+        stroke="white"
+        strokeWidth="1.5"
+      />
+      <rect x="0.75" y="3.5" width="16.5" height="2.5" fill="white" />
+    </svg>
+  );
+}
 
 export default function ProgramFee() {
   return (
@@ -190,55 +237,34 @@ export default function ProgramFee() {
                 </div>
               </div>
 
-              <a
-                href="https://smartpay.easebuzz.in/234234/asix_mrl"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="program-fee-pay-btn self-center lg:self-start"
-                style={{
-                  display: "inline-flex",
-                  alignItems: "center",
-                  justifyContent: "center",
-                  width: "fit-content",
-                  height: 50,
-                  padding: "16px 24px",
-                  gap: 10,
-                  borderRadius: 10,
-                  background:
-                    "linear-gradient(180deg, rgba(99, 198, 244, 1) 0%, rgba(3, 149, 218, 1) 100%)",
-                  boxShadow: "inset 0 1px 50px 0 rgba(3, 149, 218, 0.3)",
-                  fontFamily:
-                    "Montserrat, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
-                  fontWeight: 600,
-                  fontSize: "14px",
-                  lineHeight: "100%",
-                  letterSpacing: "0%",
-                  color: "rgba(255, 255, 255, 1)",
-                  textDecoration: "none",
-                  whiteSpace: "nowrap",
-                }}
-              >
-                Enrol &amp; Pay Now
-                <svg
-                  width="18"
-                  height="14"
-                  viewBox="0 0 18 14"
-                  fill="none"
-                  xmlns="http://www.w3.org/2000/svg"
-                  aria-hidden="true"
+              {ADMISSIONS_CLOSED ? (
+                <button
+                  type="button"
+                  disabled
+                  aria-disabled="true"
+                  className="program-fee-pay-btn program-fee-pay-btn--disabled self-center lg:self-start"
+                  style={payButtonBaseStyle}
                 >
-                  <rect
-                    x="0.75"
-                    y="0.75"
-                    width="16.5"
-                    height="12.5"
-                    rx="2.25"
-                    stroke="white"
-                    strokeWidth="1.5"
-                  />
-                  <rect x="0.75" y="3.5" width="16.5" height="2.5" fill="white" />
-                </svg>
-              </a>
+                  Enrol &amp; Pay Now
+                  <PayButtonIcon />
+                </button>
+              ) : (
+                <a
+                  href={PAYMENT_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="program-fee-pay-btn self-center lg:self-start"
+                  style={{
+                    ...payButtonBaseStyle,
+                    background:
+                      "linear-gradient(180deg, rgba(99, 198, 244, 1) 0%, rgba(3, 149, 218, 1) 100%)",
+                    boxShadow: "inset 0 1px 50px 0 rgba(3, 149, 218, 0.3)",
+                  }}
+                >
+                  Enrol &amp; Pay Now
+                  <PayButtonIcon />
+                </a>
+              )}
               </div>
             </div>
           </div>

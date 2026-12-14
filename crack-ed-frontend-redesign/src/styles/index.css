@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Poppins:wght@400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;500&family=Montserrat:wght@400;500;600;700&family=Poppins:wght@400&display=swap');
 
 @tailwind base;
 @tailwind components;
@@ -676,8 +676,9 @@ select.hero-select::-ms-expand {
 
 /* Hero "Download Brochure" button (193×49, radius 10px) */
 .download-brochure-btn {
+  box-sizing: border-box;
   width: 193px;
-  height: 49px;
+  min-height: 49px;
   border-radius: 10px;
   padding: 16px 24px;
   background: rgba(235, 235, 235, 1);
@@ -686,11 +687,14 @@ select.hero-select::-ms-expand {
   font-weight: 600;
   font-size: 14px;
   line-height: 100%;
+  white-space: nowrap;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   text-decoration: none;
   gap: 10px;
+  flex-shrink: 0;
+  border: 1px solid transparent;
   transition: background 150ms ease, box-shadow 150ms ease, transform 150ms ease;
   cursor: pointer;
 }
@@ -719,24 +723,42 @@ select.hero-select::-ms-expand {
   transform: translateY(1px);
 }
 
-/* Disabled / unavailable — Figma: 193×49, radius 10, padding 16/24, gap 10 */
+.program-fee-pay-btn--disabled,
+button.program-fee-pay-btn:disabled {
+  box-sizing: border-box;
+  cursor: not-allowed;
+  background: rgba(188, 188, 188, 0.2);
+  border: 1px solid rgba(250, 250, 250, 0.2);
+  box-shadow: none;
+}
+
+.program-fee-pay-btn--disabled:hover,
+.program-fee-pay-btn--disabled:active,
+button.program-fee-pay-btn:disabled:hover,
+button.program-fee-pay-btn:disabled:active {
+  opacity: 1;
+  transform: none;
+}
+
+/* Disabled / unavailable — Figma: 193×49, radius 10, pad 16/24, gap 10, fill rgba(188,188,188,0.2), border 1px */
 .download-brochure-btn.download-brochure-btn--unavailable,
 button.download-brochure-btn:disabled {
   width: 193px;
-  height: 49px;
+  min-height: 49px;
   border-radius: 10px;
   padding: 16px 24px;
   gap: 10px;
-  background: rgba(217, 217, 217, 1);
-  color: #8b8b8b;
+  background: rgba(188, 188, 188, 0.2);
+  color: rgba(250, 250, 250, 1);
   font-family: 'Montserrat', ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
   font-weight: 600;
   font-size: 14px;
   line-height: 100%;
   letter-spacing: 0;
+  white-space: nowrap;
   opacity: 1;
   cursor: not-allowed;
-  border: none;
+  border: 1px solid rgba(250, 250, 250, 0.2);
   box-shadow: none;
 }
 
@@ -744,10 +766,15 @@ button.download-brochure-btn:disabled {
 .download-brochure-btn.download-brochure-btn--unavailable:active,
 button.download-brochure-btn:disabled:hover,
 button.download-brochure-btn:disabled:active {
-  background: rgba(217, 217, 217, 1);
-  color: #8b8b8b;
+  background: rgba(188, 188, 188, 0.2);
+  color: rgba(250, 250, 250, 1);
+  border-color: rgba(250, 250, 250, 0.2);
   box-shadow: none;
   transform: none;
+}
+
+.download-brochure-btn.download-brochure-btn--unavailable {
+  white-space: nowrap;
 }
 
 
@@ -923,12 +950,24 @@ button.download-brochure-btn:disabled:active {
     max-width: 400px;
     margin: 0 auto;
   }
+
 }
 
 @media (max-width: 640px) {
   .hero-form-card {
     margin-top: 0;
     padding: 1rem 1.25rem !important;
+  }
+
+  .hero-form-card.hero-form-card--admissions-closed {
+    padding: 2.5rem 2rem !important;
+  }
+}
+
+@media (min-width: 1025px) {
+  .hero-form-card.hero-form-card--admissions-closed {
+    top: 50% !important;
+    transform: translateY(-50%);
   }
 }
 

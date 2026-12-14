@@ -1,6 +1,7 @@
 import React, { useState, useRef, useEffect, useMemo } from "react";
 import stateCities from "../data/indian_state_cities.json";
 import DownloadBrochureModal from "./DownloadBrochureModal";
+import { ADMISSIONS_CLOSED, EXPLORE_PROGRAMS_URL } from "../config/admissions";
 
 // Import assets so Vite bundles them and production URLs work (raw /src/assets/ paths 404 after build).
 // Use desktop.jpg or aviva_ds_hero.jpg depending on which file you have in src/assets/.
@@ -345,7 +346,12 @@ export default function Hero() {
     status.message.includes("already in our system");
 
   return (
-    <section id="hero" className="relative max-lg:flex max-lg:flex-col max-lg:gap-16 max-lg:bg-black">
+    <section
+      id="hero"
+      className={`relative max-lg:flex max-lg:flex-col max-lg:gap-16 max-lg:bg-black${
+        ADMISSIONS_CLOSED ? " hero--admissions-closed" : ""
+      }`}
+    >
       {/* Hero background: fixed height on desktop; on mobile grows with content so CTA does not overlap the form. */}
       <div
         className="w-full max-lg:min-h-0 max-lg:h-auto min-h-[520px] sm:min-h-[600px] lg:h-[690px] bg-cover bg-no-repeat relative max-lg:bg-[30%_center] lg:bg-center"
@@ -421,7 +427,9 @@ export default function Hero() {
                 <div className="register-btn-wrap max-lg:mb-6 lg:mb-0">
                   <button
                     type="button"
-                    onClick={() => setShowBrochureModal(true)}
+                    onClick={() => !ADMISSIONS_CLOSED && setShowBrochureModal(true)}
+                    disabled={ADMISSIONS_CLOSED}
+                    aria-disabled={ADMISSIONS_CLOSED}
                     className="download-brochure-btn"
                   >
                     Download Brochure
@@ -435,12 +443,40 @@ export default function Hero() {
 
       {/* Request a Callback form: on mobile it sits below the hero (its own space); on desktop it overlays the hero on the right. z-30 ensures it stays above the hero gradient overlay (z-10) and navbar strip (z-20). */}
       <aside
-        className={`hero-form-card max-lg:relative max-lg:mx-4 max-lg:mt-0 max-lg:max-w-[calc(100%-2rem)] lg:absolute lg:right-[120px] lg:top-[70px] lg:mt-0 lg:w-[415px] lg:z-30 w-full p-4 sm:p-6 lg:p-[24px_32px_28px_32px] rounded-2xl border border-[rgba(250,250,250,0.15)] flex flex-col justify-between min-h-0 ${alreadyInSystem || hasValidationError ? "lg:min-h-[580px]" : "lg:min-h-[524px]"
-          }`}
+        className={`hero-form-card w-full rounded-xl border border-[rgba(250,250,250,0.15)] flex flex-col min-h-0 ${
+          ADMISSIONS_CLOSED
+            ? "hero-form-card--admissions-closed max-lg:relative max-lg:mx-4 max-lg:mt-0 max-lg:max-w-[calc(100%-2rem)] lg:absolute lg:right-[120px] lg:top-1/2 lg:z-30 lg:w-[399px] lg:-translate-y-1/2 p-10 px-8 gap-6 justify-center items-center"
+            : `max-lg:relative max-lg:mx-4 max-lg:mt-0 max-lg:max-w-[calc(100%-2rem)] lg:absolute lg:right-[120px] lg:top-[70px] lg:mt-0 lg:z-30 lg:w-[415px] p-4 sm:p-6 lg:p-[24px_32px_28px_32px] rounded-2xl justify-between ${
+                alreadyInSystem || hasValidationError ? "lg:min-h-[580px]" : "lg:min-h-[524px]"
+              }`
+        }`}
         style={{
-          backgroundColor: "rgba(0, 15, 22, 1)",
+          backgroundColor: ADMISSIONS_CLOSED ? "rgba(1, 16, 22, 1)" : "rgba(0, 15, 22, 1)",
         }}
       >
+        {ADMISSIONS_CLOSED ? (
+          <>
+            <div className="flex w-full max-w-[335px] flex-col items-center gap-4 text-center">
+              <h3 className="hero-form-title mb-0 w-full text-center">Admissions Closed!</h3>
+              <p
+                className="w-full text-[14px] font-normal leading-[21px] text-[rgba(250,250,250,0.6)]"
+                style={{ fontFamily: "Lato, sans-serif" }}
+              >
+                This program is no longer accepting applications. Explore other programs that may be a great fit you.
+              </p>
+            </div>
+            <a
+              href={EXPLORE_PROGRAMS_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="otp-btn shadow-[0_12px_30px_rgba(0,0,0,0.45)] no-underline"
+              style={{ fontFamily: "Lato, sans-serif" }}
+            >
+              Explore Other Programs
+            </a>
+          </>
+        ) : (
+          <>
         <div>
           <h3 className="hero-form-title text-[18px] font-semibold mb-1">Apply Now!</h3>
           <p className="hero-form-subtitle text-sm text-[rgba(250,250,250,0.6)] mb-3">Talk to our counsellors to know more</p>
@@ -814,6 +850,8 @@ export default function Hero() {
                 : "Get OTP"}
           </button>
         </div>
+          </>
+        )}
       </aside>
 
       {showPopup && (

@@ -5,6 +5,7 @@ import uthaanImg from "../assets/uthaan.png";
 import aarohanImg from "../assets/aarohan.png";
 import shikharImg from "../assets/shikhar.png";
 import DownloadBrochureModal from "./DownloadBrochureModal";
+import { ADMISSIONS_CLOSED } from "../config/admissions";
 
 const MODULES = [
   {
@@ -280,7 +281,9 @@ export default function ClassroomTraining() {
                   <div className="mt-6 sm:mt-8 flex justify-center sm:justify-start">
                     <button
                       type="button"
-                      onClick={() => setShowBrochureModal(true)}
+                      onClick={() => !ADMISSIONS_CLOSED && setShowBrochureModal(true)}
+                      disabled={ADMISSIONS_CLOSED}
+                      aria-disabled={ADMISSIONS_CLOSED}
                       className="download-brochure-btn"
                     >
                       Download Brochure
