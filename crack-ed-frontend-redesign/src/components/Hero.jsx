@@ -401,7 +401,7 @@ export default function Hero() {
                         className="hero-subtitle text-[16px] max-lg:text-[14px] font-normal leading-[1.55] tracking-[0em] max-lg:leading-[1.52]"
                         style={{ fontFamily: "Poppins, sans-serif" }}
                       >
-                      Join as a Relationship Manager - Mortgage Sales and secure a CTC of up to of ₹3.6 LPA*
+                      Join as a Relationship Manager - Mortgage Sales and secure a CTC of ₹3.6 LPA*
                       </span>
                     </li>
                     <li className="flex items-start gap-2 sm:gap-3">
