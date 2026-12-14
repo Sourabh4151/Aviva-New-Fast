@@ -49,7 +49,7 @@ const DURATION_VALUE_COLOR_ACTIVE = "rgba(250,250,250,1)";
 
 /** Classroom training modes shown under MODE / DURATION / STIPEND */
 const CLASSROOM_MODES = [
-  { mode: "Online", duration: "4 weeks", stipend: "NA" },
+  { mode: "Online", duration: "15 Days", stipend: "₹7,500/-" },
 ];
 
 const RETENTION_LINES = [

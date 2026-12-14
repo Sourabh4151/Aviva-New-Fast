@@ -24,7 +24,7 @@ const STEPS = [
     number: "04",
     title: "Classroom Training",
     description:
-      "Complete one month of intensive classroom training.",
+      "Complete 15 days of online classroom training (9 AM- 3 PM, online).",
   },
   {
     number: "05",

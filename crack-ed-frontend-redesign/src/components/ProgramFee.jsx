@@ -102,48 +102,21 @@ export default function ProgramFee() {
                   PROGRAM FEE
                 </p>
 
-                <div
-                  className="program-fee-row flex items-center w-full"
+                <p
+                  className="program-fee-amount w-full"
                   style={{
-                    width: "100%",
-                    boxSizing: "border-box",
-                    borderRadius: 4,
-                    padding: "4px 20px",
-                    gap: 10,
-                    background: "rgba(12, 9, 25, 1)",
+                    fontFamily:
+                      "Montserrat, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
+                    fontWeight: 500,
+                    fontSize: "32px",
+                    lineHeight: "44px",
+                    letterSpacing: "0%",
+                    color: "rgba(250, 250, 250, 1)",
+                    margin: 0,
                   }}
                 >
-                  <span
-                    className="program-fee-amount"
-                    style={{
-                      fontFamily:
-                        "Montserrat, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
-                      fontWeight: 500,
-                      fontSize: "32px",
-                      lineHeight: "44px",
-                      letterSpacing: "0%",
-                      color: "rgba(250, 250, 250, 1)",
-                      whiteSpace: "nowrap",
-                    }}
-                  >
-                    ₹80,000
-                  </span>
-                  <span
-                    className="program-fee-mode"
-                    style={{
-                      fontFamily:
-                        "Montserrat, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
-                      fontWeight: 500,
-                      fontSize: "20px",
-                      lineHeight: "44px",
-                      letterSpacing: "0%",
-                      color: "rgba(250, 250, 250, 1)",
-                      whiteSpace: "nowrap",
-                    }}
-                  >
-                    (online mode)
-                  </span>
-                </div>
+                  ₹80,000
+                </p>
               </div>
 
               <div className="flex flex-col" style={{ gap: "10px" }}>
