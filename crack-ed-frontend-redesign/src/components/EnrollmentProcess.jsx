@@ -78,7 +78,7 @@ export default function EnrollmentProcess() {
         </div>
 
         <div className="mt-8 flex flex-col gap-8 lg:mt-10 lg:flex-row lg:items-stretch lg:gap-10">
-          <div className="enrollment-image-mobile relative overflow-hidden rounded-[12px] lg:w-[min(520px,46%)] lg:shrink-0">
+          <div className="enrollment-image-mobile relative overflow-hidden max-lg:rounded-none lg:rounded-[12px] lg:w-[min(520px,46%)] lg:shrink-0">
             <img
               src={enrollmentImage}
               alt="Candidate completing the enrolment process"
