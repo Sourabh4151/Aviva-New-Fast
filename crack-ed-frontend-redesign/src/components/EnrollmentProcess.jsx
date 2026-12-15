@@ -7,32 +7,33 @@ const fontFamily =
 const STEPS = [
   {
     number: "01",
-    title: "Registration",
-    description: "Begin your application by registering for the program.",
+    title: "Online Application",
+    description:
+      "Start your journey by applying online for the GoldPro Career Program and appear for Crack-ED internal screening interview.",
   },
   {
     number: "02",
-    title: "Counselling & Online Interview",
+    title: "Counselling & Internal Screening",
     description:
       "Attend counselling and complete an online interview with Crack-ED to assess eligibility and program fit.",
   },
   {
     number: "03",
-    title: "Bank Interview",
+    title: "FreechargeBiz Interview",
     description:
-      "Appear for the Bank interview as part of the final selection process.",
+      "Appear for a face-to-face interview with the FreechargeBiz business team. You may be asked to visit the branch.",
   },
   {
     number: "04",
-    title: "Selection & Fee Submission",
+    title: "Enrolment & Training",
     description:
-      "Receive selection confirmation and complete fee payment to secure admission.",
+      "Receive your selection email from FreechargeBiz within 48 hours. Complete the enrolment formalities, pay the program fee, and join your 21-days online training program.",
   },
   {
     number: "05",
-    title: "Training & Joining",
+    title: "Assessment & Joining",
     description:
-      "Complete the classroom training and step into your full-time role.",
+      "Successfully complete the training program and step into your full-time, on-roll role at FreechargeBiz.",
   },
 ];
 
@@ -51,6 +52,7 @@ export default function EnrollmentProcess() {
       className="relative scroll-mt-24 overflow-hidden bg-[#FAFAFA] text-[#1E1E1E]"
     >
       <div className="relative z-10 mx-auto px-section py-12 lg:px-[120px] lg:py-[60px]">
+        <div className="mx-auto w-full max-w-[1040px]">
         <div className="flex flex-col items-start gap-[10px] text-left">
           <div
             className="inline-flex items-center justify-center rounded-full border"
@@ -75,12 +77,12 @@ export default function EnrollmentProcess() {
           </p>
         </div>
 
-        <div className="mt-8 flex flex-col gap-8 lg:mt-10 lg:flex-row lg:items-start lg:gap-10">
-          <div className="enrollment-image-mobile overflow-hidden rounded-[12px] lg:w-[min(520px,46%)] lg:shrink-0">
+        <div className="mt-8 flex flex-col gap-8 lg:mt-10 lg:flex-row lg:items-stretch lg:gap-10">
+          <div className="enrollment-image-mobile relative overflow-hidden rounded-[12px] lg:w-[min(520px,46%)] lg:shrink-0">
             <img
               src={enrollmentImage}
               alt="Candidate completing the enrolment process"
-              className="h-[320px] w-full object-cover object-center sm:h-[420px] lg:h-[430px]"
+              className="h-[320px] w-full object-cover object-center sm:h-[420px] lg:absolute lg:inset-0 lg:h-full"
             />
           </div>
 
@@ -136,6 +138,7 @@ export default function EnrollmentProcess() {
               );
             })}
           </div>
+        </div>
         </div>
       </div>
     </section>

@@ -95,7 +95,7 @@ export default function TrackGrowth() {
           }}
         >
           {ITEMS.map((item) => {
-            const active = isMobile ? item.key === "alignment" : activeCard === item.key;
+            const active = !isMobile && activeCard === item.key;
             return (
               <div
                 key={item.key}

@@ -180,7 +180,7 @@ export default function ClassroomTraining() {
     >
       <div className="relative z-10 mx-auto px-section py-section lg:px-[120px] lg:pt-[110px] lg:pb-[110px] lg:pr-0">
         {/* Heading block */}
-        <div className="max-w-xl">
+        <div>
           <div className="classroom-pill inline-flex items-center justify-center">
             Classroom Training
           </div>
@@ -259,7 +259,7 @@ export default function ClassroomTraining() {
             {MODULES.map((module, index) => (
               <div
                 key={module.key}
-                className={index === 0 ? "" : "mt-6 sm:mt-8 lg:mt-[96px]"}
+                className={index === 0 ? "" : "mt-6 sm:mt-8 lg:mt-[60px]"}
               >
                 <div className="flex flex-col lg:flex-row gap-6 lg:gap-10 items-stretch">
                   <div className="order-2 lg:order-1 flex-1 px-4 sm:px-6 lg:px-0 py-6 lg:py-8 max-w-full lg:max-w-[512px]">

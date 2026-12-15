@@ -22,7 +22,7 @@ export default function ProgramFee() {
       }}
     >
       <div className="relative z-10 mx-auto px-section py-12 lg:px-[120px] lg:py-[60px]">
-        <div className="flex flex-col items-start justify-between gap-8 lg:flex-row lg:items-center lg:gap-12">
+        <div className="mx-auto flex w-full max-w-[1040px] flex-col items-start justify-between gap-8 lg:flex-row lg:items-center lg:gap-12">
           <div className="flex w-full min-w-0 flex-1 flex-col items-start gap-[10px] text-left lg:max-w-[520px]">
             <div
               className="program-fee-pill inline-flex items-center justify-center rounded-full border"
@@ -48,13 +48,13 @@ export default function ProgramFee() {
 
             <div className="mt-2 flex flex-col gap-3">
               <p
-                className="program-fee-note text-[12px] font-normal leading-[18px]"
+                className="program-fee-note text-[12px] font-normal leading-[20px]"
                 style={{ fontFamily: poppins, color: "rgba(30, 30, 30, 0.8)" }}
               >
                 * Flexible EMI and Education Loan Financing Options available
               </p>
               <p
-                className="program-fee-note text-[12px] font-normal leading-[18px]"
+                className="program-fee-note text-[12px] font-normal leading-[20px]"
                 style={{ fontFamily: poppins, color: "rgba(30, 30, 30, 0.8)" }}
               >
                 * Candidates who clear initial screening are required to pay a{" "}
@@ -86,7 +86,7 @@ export default function ProgramFee() {
                     fontSize: 12,
                     lineHeight: "21px",
                     letterSpacing: "0.04em",
-                    color: "#1E1E1E",
+                    color: "#97144D",
                     textTransform: "uppercase",
                   }}
                 >

@@ -214,7 +214,7 @@ body::-webkit-scrollbar {
     font-family: 'Poppins', ui-sans-serif, system-ui, sans-serif;
     font-weight: 500;
     font-size: 12px;
-    line-height: 100%;
+    line-height: 20px;
     letter-spacing: 0%;
     color: rgba(30, 30, 30, 0.7);
   }
@@ -250,7 +250,7 @@ body::-webkit-scrollbar {
     line-height: 21px;
     letter-spacing: 0%;
     text-transform: uppercase;
-    color: #1e1e1e;
+    color: #97144d;
     text-align: left;
   }
 
@@ -913,6 +913,14 @@ button.download-brochure-btn:disabled:active {
   .hero-photo {
     background-size: auto 130% !important;
     background-position: 10% 85% !important;
+  }
+}
+
+/* Keep the face at the same height in the hero at 100% and 90% zoom.
+   90% zoom is a wider viewport, so a fixed % would slide the crop. */
+@media (min-width: 1280px) {
+  .hero-photo {
+    background-position: center max(120px - 16.912vw, 690px - 56.25vw);
   }
 }
 

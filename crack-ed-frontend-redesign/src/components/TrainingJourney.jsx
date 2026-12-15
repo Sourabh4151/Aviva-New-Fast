@@ -28,7 +28,7 @@ const metaValue = {
   fontWeight: 500,
   fontSize: 14,
   lineHeight: "22px",
-  color: INK,
+  color: MUTED,
 };
 
 export default function TrainingJourney() {
@@ -47,7 +47,7 @@ export default function TrainingJourney() {
     return () => window.removeEventListener("resize", checkIsMobile);
   }, []);
 
-  const classroomActive = isMobile || activeCard === "classroom";
+  const classroomActive = !isMobile && activeCard === "classroom";
   const placementActive = !isMobile && activeCard === "placement";
 
   const cardStyle = (active) => ({

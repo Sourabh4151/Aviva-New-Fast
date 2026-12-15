@@ -75,7 +75,7 @@ export default function Eligibility() {
                   fontSize: 12,
                   lineHeight: "21px",
                   letterSpacing: "0.04em",
-                  color: INK,
+                  color: "#97144D",
                   textTransform: "uppercase",
                 }}
               >

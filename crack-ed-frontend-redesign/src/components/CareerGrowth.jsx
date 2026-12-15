@@ -82,10 +82,12 @@ function CareerStageRow({
               columnGap: TEXT_GAP_PX,
               rowGap: TITLE_DESC_GAP_PX,
               maxWidth: layout?.maxWidth,
-              gridTemplateColumns: "auto minmax(0, 1fr)",
+              justifyContent: "start",
+              gridTemplateColumns: "auto minmax(0, 303px)",
             }
           : {
-              gridTemplateColumns: "auto 1fr",
+              gridTemplateColumns: "auto minmax(0, 303px)",
+              justifyContent: "start",
               columnGap: TEXT_GAP_PX,
               rowGap: TITLE_DESC_GAP_PX,
             }
@@ -539,8 +541,8 @@ export default function CareerGrowth() {
           filter: "blur(100px)",
         }}
       />
-      <div className="relative z-10 px-4 sm:px-6 md:px-8 py-section lg:pl-[120px] lg:pr-0 lg:pt-[110px] lg:pb-[110px]">
-        <div className="career-growth-card w-full flex flex-col lg:flex-row gap-8 lg:gap-12 rounded-[16px] bg-[rgba(10,49,82,0.2)]/0">
+      <div className="relative z-10 mx-auto px-section py-section lg:px-[120px] lg:pt-[110px] lg:pb-[110px]">
+        <div className="career-growth-card mx-auto flex w-full max-w-[1040px] flex-col gap-8 rounded-[16px] bg-[rgba(10,49,82,0.2)]/0 lg:flex-row lg:gap-12">
           {/* Left content */}
           <div className="w-full lg:w-[430px] flex-shrink-0">
             <div

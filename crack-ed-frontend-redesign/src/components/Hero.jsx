@@ -345,10 +345,10 @@ export default function Hero() {
     status.message.includes("already in our system");
 
   return (
-    <section id="hero" className="relative max-lg:flex max-lg:flex-col max-lg:gap-16 max-lg:bg-[#FAFAFA]">
+    <section id="hero" className="relative max-lg:flex max-lg:flex-col max-lg:gap-16 max-lg:bg-[#FAFAFA] max-lg:pb-8">
       {/* Hero background: fixed height on desktop; on mobile grows with content so CTA does not overlap the form. */}
       <div
-        className="hero-photo w-full max-lg:min-h-0 max-lg:h-auto min-h-[520px] sm:min-h-[600px] lg:h-[690px] bg-cover bg-no-repeat relative lg:bg-[center_130%]"
+        className="hero-photo w-full max-lg:min-h-0 max-lg:h-auto min-h-[520px] sm:min-h-[600px] lg:h-[690px] bg-cover bg-no-repeat relative"
         style={{ backgroundImage: `url(${heroImage})` }}
         role="img"
         aria-label="GoldPro Career Program"
