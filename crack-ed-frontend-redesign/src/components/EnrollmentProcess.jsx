@@ -30,19 +30,13 @@ const STEPS = [
     number: "05",
     title: "Final Interview",
     description:
-      "Participate in the final selection round with the hiring team of Mahindra Finance.",
+      "Participate in the final selection round with the hiring team.",
   },
   {
     number: "06",
-    title: "Onboarding",
+    title: "Onboarding & Training",
     description:
-      "Receive your offer, complete formalities, and get ready to begin your journey.",
-  },
-  {
-    number: "07",
-    title: "Online Classes Start",
-    description:
-      "Kick off your training with structured online sessions designed for role readiness.",
+      "Receive your offer, complete formalities, and begin your learning journey with online classes.",
   },
 ];
 
@@ -61,6 +55,7 @@ export default function EnrollmentProcess() {
       className="relative bg-black text-white scroll-mt-24 overflow-hidden"
     >
       <div className="relative z-10 mx-auto px-section py-section lg:px-[120px] lg:py-20">
+        <div className="mx-auto w-full max-w-[1040px]">
         {/* Top: Badge + Heading */}
         <div className="flex flex-col items-start text-left">
           <div
@@ -91,7 +86,7 @@ export default function EnrollmentProcess() {
           {/* Left: Image card */}
           <div className="flex-1 flex justify-start min-w-0">
             <div
-              className="overflow-hidden bg-black w-full max-w-none lg:max-w-[582px] h-[400px] sm:h-[540px] lg:h-[775px] p-0 sm:p-0 lg:p-6 lg:rounded-[10px] enrollment-image-mobile"
+              className="overflow-hidden bg-black w-full max-w-none lg:max-w-[582px] h-[400px] sm:h-[540px] lg:h-[665px] p-0 sm:p-0 lg:p-6 lg:rounded-[10px] enrollment-image-mobile"
             >
               <img
                 src={enrollmentImage}
@@ -168,6 +163,7 @@ export default function EnrollmentProcess() {
               ))}
             </div>
           </div>
+        </div>
         </div>
       </div>
     </section>

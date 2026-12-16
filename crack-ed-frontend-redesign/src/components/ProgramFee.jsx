@@ -52,7 +52,7 @@ export default function ProgramFee() {
                   color: "rgba(250, 250, 250, 0.7)",
                 }}
               >
-                *Financing options available
+                *Flexible EMI & Financing options available.
               </p>
             </div>
           </div>
