@@ -3,7 +3,7 @@ import React from "react";
 const REQUIREMENTS = [
   "Freshers and experienced candidates are both eligible",
   "Experienced candidates: prior experience in credit underwriting is mandatory",
-  "Freshers: good financial knowledge and a sound understanding of financial concepts",
+  "Freshers: Good financial knowledge; degree is finance is an additional bonus",
 ];
 
 export default function Eligibility() {
