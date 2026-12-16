@@ -183,7 +183,7 @@ export default function ClassroomTraining() {
           </div>
 
           <p className="classroom-subtitle mt-3 sm:mt-4">
-            Three progressive modules guiding you toward professional readiness.
+            Three progressive modules guiding you towards professional readiness.
           </p>
         </div>
 
