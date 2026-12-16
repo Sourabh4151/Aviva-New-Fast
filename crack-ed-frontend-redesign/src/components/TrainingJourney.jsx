@@ -204,7 +204,7 @@ export default function TrainingJourney() {
                         : DURATION_VALUE_COLOR_INACTIVE,
                     }}
                   >
-                    45 Days
+                    5 weeks
                   </div>
                 </div>
                 <div>
@@ -348,7 +348,7 @@ export default function TrainingJourney() {
                         : DURATION_VALUE_COLOR_INACTIVE,
                     }}
                   >
-                    2 Months
+                    8 weeks
                   </div>
                 </div>
                 <div>

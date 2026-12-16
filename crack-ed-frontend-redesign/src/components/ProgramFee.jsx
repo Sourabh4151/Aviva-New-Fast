@@ -40,15 +40,29 @@ export default function ProgramFee() {
                 An investment in your skills, preparation, and career progression.
               </p>
 
-              <p
-                className="text-xs text-white/70 program-fee-note"
-                style={{
-                  fontFamily:
-                    "Poppins, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
-                }}
-              >
-                *Financing options available
-              </p>
+              <div className="flex flex-col" style={{ gap: 4, maxWidth: 498 }}>
+                {[
+                  "*Flexible EMI and education financing partners available.",
+                  "* Candidates who clear initial screening are required to pay a non-refundable enrolment fee of ₹2,360 to proceed further in the selection process.",
+                ].map((note) => (
+                  <p
+                    key={note}
+                    className="program-fee-note"
+                    style={{
+                      fontFamily:
+                        "Poppins, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
+                      fontWeight: 400,
+                      fontSize: "12px",
+                      lineHeight: "18px",
+                      letterSpacing: "0%",
+                      color: "rgba(175, 175, 175, 1)",
+                      margin: 0,
+                    }}
+                  >
+                    {note}
+                  </p>
+                ))}
+              </div>
             </div>
           </div>
 
@@ -78,8 +92,8 @@ export default function ProgramFee() {
                 flexDirection: "column",
               }}
               >
-              {/* PROGRAM FEE + amount */}
-              <div className="flex flex-col" style={{ gap: "0px" }}>
+              {/* PROGRAM FEE + amount — 316 fill × 92 hug, gap 4 */}
+              <div className="flex flex-col w-full" style={{ gap: 4 }}>
                 <p
                   className="program-fee-card-label"
                   style={{
@@ -91,6 +105,7 @@ export default function ProgramFee() {
                     letterSpacing: "0%",
                     color: "rgba(250, 250, 250, 0.8)",
                     textTransform: "uppercase",
+                    margin: 0,
                   }}
                 >
                   PROGRAM FEE
@@ -107,6 +122,7 @@ export default function ProgramFee() {
                     letterSpacing: "0%",
                     color: "rgba(250, 250, 250, 1)",
                     whiteSpace: "nowrap",
+                    margin: 0,
                   }}
                 >
                   Rs 80,000
@@ -119,16 +135,18 @@ export default function ProgramFee() {
                       "Poppins, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
                     fontWeight: 400,
                     fontSize: "10px",
-                    lineHeight: "100%",
+                    lineHeight: "15px",
                     letterSpacing: "0%",
                     color: "rgba(250, 250, 250, 1)",
+                    margin: 0,
                   }}
                 >
                   *Inclusive of all Applicable Taxes
                 </p>
               </div>
 
-              <div className="flex flex-col" style={{ gap: "10px" }}>
+              {/* Includes — 316 fill × 66 hug, gap 10 */}
+              <div className="flex flex-col w-full" style={{ gap: 10 }}>
                 <p
                   className="program-fee-includes"
                   style={{
@@ -136,30 +154,27 @@ export default function ProgramFee() {
                       "Poppins, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
                     fontWeight: 400,
                     fontSize: "12px",
-                    lineHeight: "100%",
+                    lineHeight: "14px",
+                    letterSpacing: "0%",
                     color: "rgba(250, 250, 250, 1)",
+                    margin: 0,
                   }}
                 >
                   The program fee includes:
                 </p>
 
-                <div
-                  className="flex flex-col"
-                  style={{
-                    gap: "10px",
-                  }}
-                >
-                  {[
-                    "Comprehensive training & placement support",
-                    "All learning materials and resources",
-                  ].map((item) => (
-                    <div
-                      key={item}
-                      className="flex items-start"
-                      style={{
-                        gap: 10,
-                      }}
-                    >
+                {[
+                  "Comprehensive training & placement support",
+                  "All learning materials and resources",
+                ].map((item) => (
+                  <div
+                    key={item}
+                    className="flex items-center"
+                    style={{
+                      gap: 10,
+                      height: 16,
+                    }}
+                  >
                       <div
                         className="flex items-center justify-center"
                         style={{
@@ -196,7 +211,6 @@ export default function ProgramFee() {
                       </p>
                     </div>
                   ))}
-                </div>
               </div>
 
               <a

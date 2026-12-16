@@ -1,5 +1,5 @@
 import React from "react";
-import certificateImage from "../assets/Certificate.jpg";
+import certificateImage from "../assets/Certificate.jpeg";
 
 const fontFamily =
   "Montserrat, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif";
