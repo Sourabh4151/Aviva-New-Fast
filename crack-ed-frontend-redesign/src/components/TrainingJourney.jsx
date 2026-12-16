@@ -3,8 +3,11 @@ import card1 from "../assets/card1.svg";
 import card2 from "../assets/card2.svg";
 import card1gold from "../assets/card1gold.svg";
 import card2gold from "../assets/card2gold.svg";
+import card3 from "../assets/card3.svg";
+import card3gold from "../assets/card3gold.svg";
 import classroomMobile from "../assets/classroom_mobile.svg";
 import ojtMobile from "../assets/ojt_mobile.svg";
+import retentionMobile from "../assets/retention_mobile.svg";
 
 const FONT_MONTSERRAT =
   "Montserrat, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif";
@@ -20,11 +23,11 @@ const LINE_ACTIVE_HEIGHT = 2;
 const LINE_ACTIVE_WIDTH = 304;
 const LINE_ACTIVE_COLOR = "rgba(228, 19, 37, 1)";
 
-/** DURATION/STIPEND label: 16px, 600, 21px line height, uppercase. Initial 0.3, on hover 0.6 */
+/** Meta label: Montserrat 600, 12px, 21px line height, uppercase. Initial 0.3, on hover 0.6 */
 const DURATION_LABEL = {
   fontFamily: FONT_MONTSERRAT,
   fontWeight: 600,
-  fontSize: 16,
+  fontSize: 12,
   lineHeight: "21px",
   letterSpacing: "0em",
   textTransform: "uppercase",
@@ -33,7 +36,7 @@ const DURATION_LABEL = {
 const DURATION_LABEL_COLOR_INACTIVE = "rgba(250,250,250,0.3)";
 const DURATION_LABEL_COLOR_ACTIVE = "rgba(250,250,250,0.6)";
 
-/** DURATION/STIPEND value: 16px, 500, 24px line height. Initial 0.5, on hover 1 */
+/** Meta value: Montserrat 500, 16px, 24px line height. Initial 0.65, on hover 1 */
 const DURATION_VALUE = {
   fontFamily: FONT_MONTSERRAT,
   fontWeight: 500,
@@ -42,13 +45,14 @@ const DURATION_VALUE = {
   letterSpacing: "0em",
   textAlign: "justify",
 };
-const DURATION_VALUE_COLOR_INACTIVE = "rgba(250,250,250,0.5)";
+const DURATION_VALUE_COLOR_INACTIVE = "rgba(250,250,250,0.65)";
 const DURATION_VALUE_COLOR_ACTIVE = "rgba(250,250,250,1)";
 
 export default function TrainingJourney() {
   const [activeCard, setActiveCard] = useState("classroom");
   const classroomActive = activeCard === "classroom";
   const ojtActive = activeCard === "ojt";
+  const retentionActive = activeCard === "retention";
 
   const [isMobile, setIsMobile] = useState(false);
 
@@ -66,7 +70,7 @@ export default function TrainingJourney() {
 
   const classroomVisualActive = isMobile ? true : classroomActive;
   const ojtVisualActive = isMobile ? true : ojtActive;
-  const placementVisualActive = false;
+  const retentionVisualActive = isMobile ? true : retentionActive;
 
   return (
     <section
@@ -203,7 +207,7 @@ export default function TrainingJourney() {
                         : DURATION_VALUE_COLOR_INACTIVE,
                     }}
                   >
-                    21 Days (Online)
+                    21 days (online)
                   </div>
                 </div>
               </div>
@@ -343,21 +347,156 @@ export default function TrainingJourney() {
             </div>
           </article>
 
+          {/* Retention Bonus card */}
+          <article
+            className="flex-1 min-w-0 max-w-full lg:max-w-[512px] flex flex-col"
+            style={{
+              backgroundColor: retentionVisualActive
+                ? isMobile
+                  ? "rgba(13, 11, 0, 1)"
+                  : CARD_ACTIVE_BG
+                : "transparent",
+              borderRadius: CARD_RADIUS,
+              minHeight: isMobile ? "auto" : CARD_MIN_HEIGHT,
+              ...CARD_PADDING,
+              gap: CARD_GAP,
+            }}
+            onMouseEnter={!isMobile ? () => setActiveCard("retention") : undefined}
+          >
+            <div className="w-full flex flex-col flex-1" style={{ gap: CARD_GAP }}>
+              <div>
+                <img
+                  src={retentionMobile}
+                  alt=""
+                  className="w-16 h-16 sm:hidden"
+                  aria-hidden="true"
+                />
+                <img
+                  src={retentionActive ? card3gold : card3}
+                  alt=""
+                  className="hidden sm:block w-12 h-12 sm:w-16 sm:h-16"
+                  aria-hidden="true"
+                />
+              </div>
+
+              <div>
+                <h3
+                  style={{
+                    fontFamily: FONT_MONTSERRAT,
+                    fontWeight: 600,
+                    fontSize: 18,
+                    lineHeight: "27px",
+                    letterSpacing: "0em",
+                    textAlign: isMobile ? "left" : "justify",
+                    color: retentionVisualActive ? "rgba(250,250,250,1)" : "rgba(250,250,250,0.5)",
+                  }}
+                >
+                  Retention Bonus
+                </h3>
+                <p
+                  style={{
+                    fontFamily: FONT_MONTSERRAT,
+                    fontWeight: 400,
+                    fontSize: 14,
+                    lineHeight: "21px",
+                    letterSpacing: "0em",
+                    textAlign: isMobile ? "left" : "justify",
+                    color: retentionVisualActive
+                      ? "rgba(250,250,250,0.8)"
+                      : "rgba(250,250,250,0.5)",
+                    marginTop: CARD_GAP,
+                  }}
+                >
+                  For top performers*
+                </p>
+              </div>
+
+              <div
+                className="flex flex-wrap gap-x-8 gap-y-2"
+                style={{ marginTop: 6 }}
+              >
+                <div>
+                  <div
+                    style={{
+                      ...DURATION_LABEL,
+                      textAlign: isMobile ? "left" : "justify",
+                      color: retentionVisualActive
+                        ? DURATION_LABEL_COLOR_ACTIVE
+                        : DURATION_LABEL_COLOR_INACTIVE,
+                    }}
+                  >
+                    Bonus amount
+                  </div>
+                  <div
+                    style={{
+                      ...DURATION_VALUE,
+                      textAlign: isMobile ? "left" : "justify",
+                      color: retentionVisualActive
+                        ? DURATION_VALUE_COLOR_ACTIVE
+                        : DURATION_VALUE_COLOR_INACTIVE,
+                    }}
+                  >
+                    ₹30,000
+                  </div>
+                </div>
+                <div>
+                  <div
+                    style={{
+                      ...DURATION_LABEL,
+                      textAlign: isMobile ? "left" : "justify",
+                      color: retentionVisualActive
+                        ? DURATION_LABEL_COLOR_ACTIVE
+                        : DURATION_LABEL_COLOR_INACTIVE,
+                    }}
+                  >
+                    Duration
+                  </div>
+                  <div
+                    style={{
+                      ...DURATION_VALUE,
+                      textAlign: isMobile ? "left" : "justify",
+                      color: retentionVisualActive
+                        ? DURATION_VALUE_COLOR_ACTIVE
+                        : DURATION_VALUE_COLOR_INACTIVE,
+                    }}
+                  >
+                    After 12 months
+                  </div>
+                </div>
+              </div>
+
+              <div className="hidden sm:block" style={{ flex: 1, minHeight: 0 }} aria-hidden="true" />
+
+              <div className="h-[2px] w-full bg-white sm:hidden" />
+              <div
+                className="hidden sm:block"
+                style={{
+                  height: retentionActive ? LINE_ACTIVE_HEIGHT : 1,
+                  width: "100%",
+                  maxWidth: "100%",
+                  backgroundColor: retentionActive
+                    ? LINE_ACTIVE_COLOR
+                    : "rgba(250,250,250,0.25)",
+                }}
+              />
+            </div>
+          </article>
+
         </div>
 
         <div className="mt-4 max-w-[1040px] mx-auto">
           <p
             style={{
-              maxWidth: 370,
+              maxWidth: 530,
               fontFamily: FONT_MONTSERRAT,
               fontWeight: 500,
               fontSize: 11,
               lineHeight: "24px",
               letterSpacing: "0em",
-              color: "rgba(250, 250, 250, 0.5)",
+              color: "rgba(250, 250, 250, 0.6)",
             }}
           >
-            * Candidate will be subjected to review and performance appraisal
+            * Candidate will be subjected to review and performance appraisal. **Terms & Conditions Apply.
           </p>
         </div>
       </div>

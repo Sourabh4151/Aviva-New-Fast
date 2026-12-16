@@ -384,7 +384,7 @@ export default function Hero() {
                         className="hero-subtitle text-[16px] max-lg:text-[14px] font-normal leading-[1.55] tracking-[0em] max-lg:leading-[1.52]"
                         style={{ fontFamily: "Poppins, sans-serif" }}
                       >
-                        Join as a Sales Executive at Kotak Prime
+                        Join as a Sales Executive (2-Wheeler Finance) at Kotak Prime
                       </span>
                     </li>
                     <li className="flex items-start gap-2 sm:gap-3">
@@ -395,7 +395,7 @@ export default function Hero() {
                         className="text-[16px] font-normal leading-[1.55] tracking-[0em] text-[rgba(250,250,250,1)] max-lg:leading-[1.52]"
                         style={{ fontFamily: "Poppins, sans-serif" }}
                       >
-                        Secure a CTC of up to ₹3.5 LPA + Incentives
+                        Secure a CTC of up to ₹3.5* LPA + Incentives
                       </span>
                     </li>
                     <li className="flex items-start gap-2 sm:gap-3">
@@ -436,6 +436,12 @@ export default function Hero() {
                     Download Brochure
                   </button>
                 </div>
+                <p
+                  className="max-w-[481px] text-[14px] font-normal leading-[100%] tracking-[0em] text-[rgba(250,250,250,1)] lg:absolute lg:left-0 lg:top-[441px]"
+                  style={{ fontFamily: "Poppins, sans-serif" }}
+                >
+                  *CTC for Delhi is ₹3.5 LPA, for other cities it is ₹3 LPA
+                </p>
               </div>
             </div>
           </div>

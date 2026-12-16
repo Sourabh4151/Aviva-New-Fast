@@ -4,6 +4,7 @@ const REQUIREMENTS = [
   "Candidates must be a graduate in any stream.",
   "Candidate should be below 30 years of age at the time of application.",
   "Should be comfortable working in a sales-driven role within dealership environments.",
+  "Candidates should be willing to relocate if required.",
 ];
 
 export default function Eligibility() {
