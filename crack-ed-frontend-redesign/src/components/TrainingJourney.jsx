@@ -407,7 +407,7 @@ export default function TrainingJourney() {
                     marginTop: CARD_GAP,
                   }}
                 >
-                  For top performers*
+                  For top performers**
                 </p>
               </div>
 
