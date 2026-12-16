@@ -49,6 +49,7 @@ export default function EnrollmentProcess() {
       className="relative bg-black text-white scroll-mt-24 overflow-hidden"
     >
       <div className="relative z-10 mx-auto px-section py-section lg:px-[120px] lg:py-20">
+        <div className="mx-auto w-full max-w-[1040px]">
         {/* Top: Badge + Heading */}
         <div className="flex flex-col items-start text-left">
           <div
@@ -156,6 +157,7 @@ export default function EnrollmentProcess() {
               ))}
             </div>
           </div>
+        </div>
         </div>
       </div>
     </section>
