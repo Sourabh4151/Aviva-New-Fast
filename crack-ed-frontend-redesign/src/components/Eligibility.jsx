@@ -2,6 +2,7 @@ import React from "react";
 
 const REQUIREMENTS = [
   "Must hold a graduate degree in any stream",
+  "Age up to 35 Years",
   "Minimum 2–3 years of experience in Credit & Operations",
 ];
 

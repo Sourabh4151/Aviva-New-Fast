@@ -60,7 +60,7 @@ export default function ProgramFee() {
 
           {/* Right: fee card with side/bottom glow */}
           <div className="flex-1 flex justify-center lg:justify-end w-full lg:w-auto">
-            <div className="relative w-full max-w-[364px]">
+            <div className="relative w-full max-w-[430px]">
               {/* Glow around card – matches Figma layer color */}
               <div
                 className="pointer-events-none absolute -left-4 -right-4 -top-2 -bottom-10 sm:-left-6 sm:-right-6 sm:-top-4 sm:-bottom-12"
@@ -75,7 +75,7 @@ export default function ProgramFee() {
               <div
                 className="relative flex flex-col shadow-2xl program-fee-card"
                 style={{
-                  width: 364,
+                  width: 430,
                   maxWidth: "100%",
                   borderRadius: 10,
                   padding: 24,
@@ -103,19 +103,32 @@ export default function ProgramFee() {
                 </p>
 
                 <p
-                  className="program-fee-amount"
+                  className="program-fee-amount flex flex-wrap items-baseline gap-x-2"
                   style={{
                     fontFamily:
                       "Montserrat, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
                     fontWeight: 500,
                     fontSize: "32px",
-                    lineHeight: "48px",
+                    lineHeight: "32px",
                     letterSpacing: "0%",
                     color: "rgba(250, 250, 250, 1)",
-                    whiteSpace: "nowrap",
                   }}
                 >
-                  Rs 2,00,000
+                  <span className="whitespace-nowrap">Rs 2,00,000</span>
+                  <span
+                    className="whitespace-nowrap"
+                    style={{
+                      fontFamily:
+                        "Montserrat, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
+                      fontWeight: 500,
+                      fontSize: "16px",
+                      lineHeight: "32px",
+                      letterSpacing: "0%",
+                      color: "rgba(250, 250, 250, 1)",
+                    }}
+                  >
+                    (Inclusive of all Taxes)
+                  </span>
                 </p>
               </div>
 
