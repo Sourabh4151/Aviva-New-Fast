@@ -22,7 +22,23 @@ export default function Footer() {
     <footer className="bg-[rgba(5,5,5,1)]">
       <div className="mx-auto w-full max-w-[1280px] px-6 py-8 lg:px-[120px] lg:py-[48px]">
         <div className="hidden w-full border-t border-[rgba(250,250,250,0.1)] lg:block" />
-        <div className="flex flex-col gap-3 pt-0 lg:flex-row lg:items-center lg:justify-between lg:pt-6">
+        <p
+          className="w-full max-w-[1040px] pt-6 text-justify text-[12px] font-semibold leading-[24px] tracking-[0em] text-[rgba(250,250,245,1)]"
+          style={{ fontFamily: "Montserrat, sans-serif" }}
+        >
+          <span className="text-white">Disclaimer:</span> The information provided in this job training
+          and promotion is intended for general informational purposes only.
+          Employment opportunities are subject to candidate qualifications,
+          experience, background verification, and the Kotak Mahindra Prime
+          Limited (KMPL)&apos;s hiring policies. Neither publication of this
+          advertisement nor submission of an application constitutes a guarantee
+          of employment with KMPL. Final hiring decisions are made solely by the
+          KMPL based on its evaluation process, eligibility requirements, and
+          business needs. The KMPL reserves the sole right to amend, postpone,
+          or cancel the training and / or recruitment process at any time
+          without prior notice. T&amp;C apply.
+        </p>
+        <div className="flex flex-col gap-3 pt-4 lg:flex-row lg:items-center lg:justify-between lg:pt-4">
           <nav className="order-1 flex flex-col items-start gap-2 lg:order-2 lg:flex-row lg:items-center lg:gap-x-8 lg:gap-y-2">
             {links.map((link) => (
               <a
