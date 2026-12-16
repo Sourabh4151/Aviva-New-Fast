@@ -3,7 +3,7 @@ import React from "react";
 const REQUIREMENTS = [
   "Must hold a graduate degree in any stream",
   "Should be 30 years of age or younger",
-  "Must be comfortable working in a field sales role that involves daily travel.",
+  "Must be comfortable working in a field sales role ",
 ];
 
 export default function Eligibility() {
