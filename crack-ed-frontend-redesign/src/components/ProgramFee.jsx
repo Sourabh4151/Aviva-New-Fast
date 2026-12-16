@@ -40,15 +40,22 @@ export default function ProgramFee() {
                 An investment in your skills, preparation, and career progression.
               </p>
 
-              <p className="program-fee-note">
-                *Flexible EMI and education financing partners available. Candidates
-                who clear initial screening are required to pay a{" "}
-                <span className="program-fee-note-emphasis">non-refundable</span>{" "}
-                enrolment fee of ₹2,360 to proceed further in the selection process.
-                *Boarding and lodging are not included in the program fees.
-                Candidates are required to make their own arrangements for
-                accommodation and meals at their own expense.
-              </p>
+              <div className="flex flex-col gap-2">
+                <p className="program-fee-note">
+                  *Flexible EMI and education financing partners available.
+                </p>
+                <p className="program-fee-note">
+                  Candidates who clear initial screening are required to pay a{" "}
+                  <span className="program-fee-note-emphasis">non-refundable</span>{" "}
+                  enrolment fee of ₹2,360 to proceed further in the selection
+                  process.
+                </p>
+                <p className="program-fee-note">
+                  *Boarding and lodging are not included in the program fees.
+                  Candidates are required to make their own arrangements for
+                  accommodation and meals at their own expense.
+                </p>
+              </div>
             </div>
           </div>
 
