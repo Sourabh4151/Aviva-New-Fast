@@ -24,32 +24,10 @@ export default function HaveQuestionsBanner() {
             }}
           >
             <div className="flex flex-col items-center max-w-[542px] w-full gap-[9px]">
-              <p
-                className="text-center w-full"
-                style={{
-                  fontFamily:
-                    "Montserrat, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
-                  fontWeight: 500,
-                  fontSize: "24px",
-                  lineHeight: "27px",
-                  letterSpacing: "0%",
-                  color: "rgba(250, 250, 250, 1)",
-                }}
-              >
+              <p className="have-questions-title text-center w-full">
                 Have Questions?
               </p>
-              <p
-                className="text-center w-full"
-                style={{
-                  fontFamily:
-                    "Poppins, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
-                  fontWeight: 400,
-                  fontSize: "14px",
-                  lineHeight: "21px",
-                  letterSpacing: "0%",
-                  color: "rgba(250, 250, 250, 0.6)",
-                }}
-              >
+              <p className="have-questions-subtitle text-center w-full">
                 Request a callback and talk to our counsellors to know more
               </p>
             </div>
@@ -74,18 +52,7 @@ export default function HaveQuestionsBanner() {
             </button>
           </div>
 
-          <p
-            className="w-full max-w-[949px] text-left self-start mt-6"
-            style={{
-              fontFamily:
-                "Montserrat, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
-              fontWeight: 400,
-              fontSize: "12px",
-              lineHeight: "100%",
-              letterSpacing: "0%",
-              color: "rgba(255, 255, 255, 1)",
-            }}
-          >
+          <p className="have-questions-ai-disclaimer w-full max-w-[949px] text-left self-start mt-6">
             *All the images are AI-generated. Any resemblance to any
             person, living or deceased, is purely coincidental and fictitious.
           </p>
