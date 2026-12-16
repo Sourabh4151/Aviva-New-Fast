@@ -40,21 +40,14 @@ export default function ProgramFee() {
                 An investment in your skills, preparation, and career progression.
               </p>
 
-              <p
-                className="program-fee-note"
-                style={{
-                  fontFamily:
-                    "Poppins, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
-                  fontWeight: 500,
-                  fontSize: "12px",
-                  lineHeight: "150%",
-                  letterSpacing: "0%",
-                  color: "rgba(250, 250, 250, 0.7)",
-                }}
-              >
-                *Flexible EMI and education financing partners available.
-                <br />
-                *Boarding and lodging are not included in the program fees. Candidates are required to make their own arrangements for accommodation and meals at their own expense.
+              <p className="program-fee-note">
+                *Flexible EMI and education financing partners available. Candidates
+                who clear initial screening are required to pay a{" "}
+                <span className="program-fee-note-emphasis">non-refundable</span>{" "}
+                enrolment fee of ₹2,360 to proceed further in the selection process.
+                *Boarding and lodging are not included in the program fees.
+                Candidates are required to make their own arrangements for
+                accommodation and meals at their own expense.
               </p>
             </div>
           </div>

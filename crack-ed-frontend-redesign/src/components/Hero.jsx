@@ -422,7 +422,7 @@ export default function Hero() {
                         className="text-[16px] font-normal leading-[1.55] tracking-[0em] text-[rgba(250,250,250,1)] max-lg:leading-[1.52]"
                         style={{ fontFamily: "Poppins, sans-serif" }}
                       >
-                        Secure a CTC of ₹3 LPA (Fixed) + Performance Linked Pay* 
+                        Secure a CTC of ₹3.5 LPA (Fixed) + Performance Linked Pay*
                       </span>
                     </li>
                     <li className="flex items-start gap-2 sm:gap-3">

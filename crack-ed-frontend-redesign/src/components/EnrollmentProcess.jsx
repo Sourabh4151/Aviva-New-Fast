@@ -28,15 +28,9 @@ const STEPS = [
   },
   {
     number: "05",
-    title: "Classroom Training",
+    title: "Classroom Training & Onboarding",
     description:
-      "Complete one month of intensive offline classroom training at the designated training location.",
-  },
-  {
-    number: "06",
-    title: "Onboarding",
-    description:
-      "Transition into a full-time role as a Gold Loan Relationship Officer upon successful completion of the training.",
+      "Complete one month of intensive offline classroom training at the designated training location & transition into a full-time role as a Gold Loan Relationship Officer upon successful completion of the training.",
   },
 ];
 
@@ -50,8 +44,12 @@ export default function EnrollmentProcess() {
   };
 
   return (
-    <section className="relative bg-black text-white overflow-hidden">
+    <section
+      id="enrollment-process"
+      className="relative bg-black text-white scroll-mt-24 overflow-hidden"
+    >
       <div className="relative z-10 mx-auto px-section py-section lg:px-[120px] lg:py-20">
+        <div className="mx-auto w-full max-w-[1040px]">
         {/* Top: Badge + Heading */}
         <div className="flex flex-col items-start text-left">
           <div
@@ -82,7 +80,7 @@ export default function EnrollmentProcess() {
           {/* Left: Image card */}
           <div className="flex-1 flex justify-start min-w-0">
             <div
-              className="overflow-hidden bg-black w-full max-w-none lg:max-w-[582px] h-[400px] sm:h-[540px] lg:h-[685px] p-0 sm:p-0 lg:p-6 lg:rounded-[10px] enrollment-image-mobile"
+              className="overflow-hidden bg-black w-full max-w-none lg:max-w-[582px] h-[400px] sm:h-[540px] lg:h-[620px] p-0 sm:p-0 lg:p-6 lg:rounded-[10px] enrollment-image-mobile"
             >
               <img
                 src={enrollmentImage}
@@ -95,13 +93,10 @@ export default function EnrollmentProcess() {
           {/* Right: Steps */}
           <div className="flex-1 flex flex-col justify-center min-w-0">
             <div className="flex flex-col gap-6 sm:gap-8 max-w-full lg:max-w-[426px]">
-              {STEPS.map((step, index) => (
+              {STEPS.map((step) => (
                 <div
                   key={step.number}
-                  id={index === 0 ? "enrollment-process" : undefined}
-                  className={`flex flex-row items-stretch gap-3 sm:gap-4${
-                    index === 0 ? " scroll-mt-28 md:scroll-mt-24" : ""
-                  }`}
+                  className="flex flex-row items-stretch gap-3 sm:gap-4"
                   onMouseEnter={() => handleHoverChange(step.number)}
                   onMouseLeave={() => handleHoverChange(null)}
                 >
@@ -162,6 +157,7 @@ export default function EnrollmentProcess() {
               ))}
             </div>
           </div>
+        </div>
         </div>
       </div>
     </section>
