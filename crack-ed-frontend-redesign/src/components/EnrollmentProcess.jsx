@@ -37,6 +37,7 @@ export default function EnrollmentProcess() {
       className="relative bg-black text-white scroll-mt-24 overflow-hidden"
     >
       <div className="relative z-10 mx-auto px-section py-section lg:px-[120px] lg:py-12">
+        <div className="mx-auto w-full max-w-[1040px]">
         {/* Top: Badge + Heading */}
         <div className="flex flex-col items-start text-left">
           <div
@@ -63,7 +64,7 @@ export default function EnrollmentProcess() {
         </div>
 
         {/* Bottom: Image + Steps */}
-        <div className="mt-6 sm:mt-8 flex flex-col lg:flex-row gap-6 lg:gap-8 lg:items-start">
+        <div className="mt-6 sm:mt-8 flex flex-col lg:flex-row gap-6 lg:gap-8">
           {/* Left: Image card */}
           <div className="flex-1 flex justify-start min-w-0">
           <div
@@ -143,6 +144,7 @@ export default function EnrollmentProcess() {
               ))}
             </div>
           </div>
+        </div>
         </div>
       </div>
     </section>

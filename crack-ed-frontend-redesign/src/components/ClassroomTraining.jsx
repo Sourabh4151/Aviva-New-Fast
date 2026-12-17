@@ -37,7 +37,10 @@ export default function ClassroomTraining() {
   const sectionRef = useRef(null);
   const modulesRef = useRef(null);
   const imageRefs = useRef([]);
+  const railRef = useRef(null);
+  const badgeRefs = useRef([]);
   const [progress, setProgress] = useState(0);
+  const [dotCenters, setDotCenters] = useState([]);
   const [showBrochureModal, setShowBrochureModal] = useState(false);
 
   useLayoutEffect(() => {
@@ -109,13 +112,58 @@ export default function ClassroomTraining() {
     };
   }, []);
 
+  // Place rail dots on the vertical center of each module badge so the
+  // connector stays aligned after the 40px module gap.
+  useLayoutEffect(() => {
+    if (typeof window === "undefined") return;
+
+    const measure = () => {
+      const rail = railRef.current;
+      if (!rail) return;
+
+      const railRect = rail.getBoundingClientRect();
+      if (railRect.height === 0) return;
+
+      const centers = MODULES.map((_, index) => {
+        const badge = badgeRefs.current[index];
+        if (!badge) return null;
+        const badgeRect = badge.getBoundingClientRect();
+        return badgeRect.top + badgeRect.height / 2 - railRect.top;
+      });
+
+      if (centers.some((center) => center == null)) return;
+
+      setDotCenters((prev) => {
+        if (
+          prev.length === centers.length &&
+          prev.every((value, index) => Math.abs(value - centers[index]) < 0.5)
+        ) {
+          return prev;
+        }
+        return centers;
+      });
+    };
+
+    measure();
+
+    const observed = [railRef.current, modulesRef.current].filter(Boolean);
+    const observer =
+      typeof ResizeObserver !== "undefined"
+        ? new ResizeObserver(() => measure())
+        : null;
+    observed.forEach((node) => observer?.observe(node));
+    window.addEventListener("resize", measure);
+
+    return () => {
+      observer?.disconnect();
+      window.removeEventListener("resize", measure);
+    };
+  }, []);
+
+  const firstDot = dotCenters[0] ?? 0;
+  const lastDot = dotCenters[dotCenters.length - 1] ?? firstDot;
+  const lineSpan = Math.max(lastDot - firstDot, 0);
   const progressHeight = `${progress * 100}%`;
-  // Fine-tuned dot positions so 2nd and 3rd sit slightly above their cards
-  const dotPositions = [0, 35.5, 71.8];
-  const maxDotPosition = dotPositions[dotPositions.length - 1] || 100;
-  const dotOffsets = dotPositions.map(
-    (position) => (position / maxDotPosition) * 100
-  );
 
   return (
     <section
@@ -151,53 +199,57 @@ export default function ClassroomTraining() {
         {/* Modules with vertical progress marker */}
         <div className="mt-8 sm:mt-12 lg:mt-16 flex flex-col lg:flex-row gap-6 lg:gap-12">
           {/* Vertical progress bar + dots - hidden on mobile */}
-          <div className="hidden lg:block relative flex-shrink-0" style={{ width: 40 }}>
-            <div
-              className="absolute left-1/2 -translate-x-1/2"
-              style={{
-                width: 4,
-                top: 96,
-                height: `${maxDotPosition}%`,
-              }}
-            >
-              {/* Grey base line */}
+          <div
+            ref={railRef}
+            className="hidden lg:block relative flex-shrink-0 self-stretch"
+            style={{ width: 40 }}
+          >
+            {dotCenters.length > 1 && (
               <div
-                className="w-full h-full rounded-full"
-                style={{ backgroundColor: "rgba(250,250,250,0.15)" }}
-              />
-
-              {/* Yellow progress line */}
-              <div
-                className="absolute left-1/2 -translate-x-1/2 top-0 w-full rounded-full"
+                className="absolute left-1/2 -translate-x-1/2"
                 style={{
-                  height: progressHeight,
-                  backgroundColor: "rgba(0, 72, 128, 1)",
+                  width: 4,
+                  top: firstDot,
+                  height: lineSpan,
                 }}
-              />
+              >
+                {/* Grey base line */}
+                <div
+                  className="w-full h-full rounded-full"
+                  style={{ backgroundColor: "rgba(250,250,250,0.15)" }}
+                />
 
-              {/* Dots for each module */}
-              {dotPositions.map((position, index) => {
-                // Activate a dot only when the yellow line has visually
-                // reached (or passed) that dot within the container.
-                const threshold = dotOffsets[index] / 100;
-                const isActive = progress >= threshold;
-                return (
-                  <div
-                    key={MODULES[index].key}
-                    className="absolute left-1/2 -translate-x-1/2"
-                    style={{
-                      width: 16,
-                      height: 16,
-                      borderRadius: "999px",
-                      top: `calc(${dotOffsets[index]}% - 8px)`,
-                      backgroundColor: isActive
-                        ? "rgba(0, 72, 128, 1)"
-                        : "rgba(63, 63, 63, 1)",
-                    }}
-                  />
-                );
-              })}
-            </div>
+                {/* Progress line */}
+                <div
+                  className="absolute left-1/2 -translate-x-1/2 top-0 w-full rounded-full"
+                  style={{
+                    height: progressHeight,
+                    backgroundColor: "rgba(0, 72, 128, 1)",
+                  }}
+                />
+
+                {/* Dots for each module, centered on that module's badge */}
+                {dotCenters.map((center, index) => {
+                  const threshold = lineSpan === 0 ? 0 : (center - firstDot) / lineSpan;
+                  const isActive = progress >= threshold;
+                  return (
+                    <div
+                      key={MODULES[index].key}
+                      className="absolute left-1/2 -translate-x-1/2"
+                      style={{
+                        width: 16,
+                        height: 16,
+                        borderRadius: "999px",
+                        top: center - firstDot - 8,
+                        backgroundColor: isActive
+                          ? "rgba(0, 72, 128, 1)"
+                          : "rgba(63, 63, 63, 1)",
+                      }}
+                    />
+                  );
+                })}
+              </div>
+            )}
           </div>
 
           {/* Module rows */}
@@ -205,11 +257,14 @@ export default function ClassroomTraining() {
             {MODULES.map((module, index) => (
               <div
                 key={module.key}
-                className={index === 0 ? "" : "mt-12 sm:mt-16 lg:mt-[192px]"}
+                className={index === 0 ? "" : "mt-[40px]"}
               >
                 <div className="flex flex-col lg:flex-row gap-6 lg:gap-10 items-stretch">
                   <div className="order-2 lg:order-1 flex-1 rounded-[10px] bg-black/20 px-4 sm:px-6 lg:px-8 py-6 lg:py-8 max-w-full lg:max-w-[512px]">
                     <div
+                      ref={(el) => {
+                        badgeRefs.current[index] = el;
+                      }}
                       className="inline-flex items-center justify-center mb-4 text-sm font-medium tracking-normal"
                       style={{
                         borderRadius: 100,
