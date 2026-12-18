@@ -6,29 +6,65 @@ import card2hover from "../assets/card2hover.svg";
 
 const FONT =
   "Montserrat, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif";
+const POPPINS = "Poppins, sans-serif";
 
 const ORANGE = "#FF681F";
 const PEACH = "#FFF0E8";
-const INK = "#1E1E1E";
-const MUTED = "#5C5C5C";
+const TEXT = "rgba(36, 36, 36, 0.8)";
+const TEXT_SOFT = "rgba(36, 36, 36, 0.6)";
+const PINK = "rgba(212, 69, 131, 1)";
 const LABEL = "#8A817A";
 
-const metaLabel = {
+const metaLabel = (active) => ({
   fontFamily: FONT,
   fontWeight: 600,
   fontSize: 12,
-  lineHeight: "18px",
-  letterSpacing: "0.04em",
+  lineHeight: "21px",
+  letterSpacing: 0,
   textTransform: "uppercase",
-  color: LABEL,
-};
+  textAlign: "justify",
+  color: active ? PINK : TEXT_SOFT,
+  transition: "color 200ms ease",
+});
 
 const metaValue = {
   fontFamily: FONT,
-  fontWeight: 500,
+  fontWeight: 400,
   fontSize: 14,
-  lineHeight: "22px",
-  color: MUTED,
+  lineHeight: "21px",
+  letterSpacing: 0,
+  color: TEXT,
+};
+
+const cardTitle = (active) => ({
+  fontFamily: FONT,
+  fontWeight: 600,
+  fontSize: 18,
+  lineHeight: "27px",
+  letterSpacing: 0,
+  textAlign: "justify",
+  color: active ? ORANGE : TEXT,
+  transition: "color 200ms ease",
+});
+
+const cardBody = {
+  fontFamily: FONT,
+  fontWeight: 400,
+  fontSize: 14,
+  lineHeight: "21px",
+  letterSpacing: 0,
+  textAlign: "justify",
+  color: TEXT,
+};
+
+const retentionValue = {
+  fontFamily: FONT,
+  fontWeight: 400,
+  fontSize: 16,
+  lineHeight: "24px",
+  letterSpacing: 0,
+  textAlign: "justify",
+  color: TEXT,
 };
 
 export default function TrainingJourney() {
@@ -53,44 +89,36 @@ export default function TrainingJourney() {
   const cardStyle = (active) => ({
     backgroundColor: active ? PEACH : "#FFFFFF",
     border: `1px solid ${active ? ORANGE : "rgba(255, 104, 31, 0.35)"}`,
-    padding: 24,
+    padding: 20,
     gap: 16,
     transition: "background-color 200ms ease, border-color 200ms ease",
   });
 
   return (
-    <section id="training" className="bg-[#FAFAFA] text-[#1E1E1E] scroll-mt-24">
-      <div className="mx-auto px-section py-section lg:px-[120px] lg:pt-[60px] lg:pb-[60px]">
+    <section
+      id="training"
+      className="scroll-mt-24 text-[#1E1E1E]"
+      style={{ backgroundColor: "rgba(246, 246, 246, 1)" }}
+    >
+      <div className="mx-auto flex w-full flex-col gap-4 px-section py-section lg:px-[120px] lg:py-[60px]">
         <div className="text-center">
           <div
-            className="inline-flex items-center justify-center rounded-full border border-[rgba(255,104,31,1)] px-4 py-1 sm:px-[30px]"
-            style={{
-              fontFamily: FONT,
-              fontWeight: 500,
-              fontSize: 14,
-              lineHeight: "27px",
-              color: ORANGE,
-            }}
+            className="inline-flex h-[35px] items-center justify-center gap-[10px] rounded-[100px] bg-[rgba(255,104,31,1)] px-[30px] py-1 text-center text-[14px] font-medium leading-[27px] tracking-normal text-white"
+            style={{ fontFamily: POPPINS }}
           >
             Training Journey
           </div>
 
           <p
-            className="mx-auto mt-4 max-w-[1040px] text-center"
-            style={{
-              fontFamily: FONT,
-              fontWeight: 500,
-              fontSize: 24,
-              lineHeight: "31.2px",
-              color: ORANGE,
-            }}
+            className="mx-auto mt-4 w-full max-w-[1040px] text-center text-[24px] font-semibold leading-[31.2px] tracking-normal text-[rgba(35,31,32,1)]"
+            style={{ fontFamily: FONT }}
           >
             Structured learning that prepares you for real workplace responsibilities.
           </p>
         </div>
 
         <div
-          className="mx-auto mt-6 flex max-w-[1040px] flex-col gap-4 lg:flex-row"
+          className="mx-auto flex w-full max-w-[1040px] flex-col gap-5 lg:flex-row"
           onMouseLeave={!isMobile ? () => setActiveCard("classroom") : undefined}
         >
           <article
@@ -105,47 +133,24 @@ export default function TrainingJourney() {
               aria-hidden="true"
             />
             <div>
-              <h3
-                style={{
-                  fontFamily: FONT,
-                  fontWeight: 600,
-                  fontSize: 18,
-                  lineHeight: "27px",
-                  color: classroomActive ? ORANGE : INK,
-                  transition: "color 200ms ease",
-                }}
-              >
-                Classroom Training
-              </h3>
-              <p
-                className="mt-2"
-                style={{
-                  fontFamily: FONT,
-                  fontWeight: 400,
-                  fontSize: 14,
-                  lineHeight: "22px",
-                  color: MUTED,
-                }}
-              >
-                21 days of structured online training to build gold loan product knowledge, sales skills and industry readiness.
+              <h3 style={cardTitle(classroomActive)}>Classroom Training</h3>
+              <p className="mt-2" style={cardBody}>
+                Build strong role fundamentals through structured, instructor-led sessions focused on practical knowledge and real-world scenarios.
               </p>
             </div>
-            <div className="mt-auto flex gap-16 pt-2">
+            <div className="mt-auto grid grid-cols-2 gap-2 pt-2">
               <div>
-                <div style={metaLabel}>Duration</div>
-                <div style={metaValue}>21 Days</div>
+                <div style={metaLabel(classroomActive)}>Duration</div>
+                <div style={metaValue}>One Month</div>
               </div>
               <div>
-                <div style={metaLabel}>Mode</div>
+                <div style={metaLabel(classroomActive)}>Mode</div>
                 <div style={metaValue}>Online</div>
               </div>
             </div>
             <div
-              className="h-[2px] w-full"
-              style={{
-                backgroundColor: classroomActive ? ORANGE : "rgba(255, 104, 31, 0.25)",
-                transition: "background-color 200ms ease",
-              }}
+              className="h-0 w-full border-b-2 border-solid"
+              style={{ borderColor: PINK }}
             />
           </article>
 
@@ -161,51 +166,22 @@ export default function TrainingJourney() {
               aria-hidden="true"
             />
             <div>
-              <h3
-                style={{
-                  fontFamily: FONT,
-                  fontWeight: 600,
-                  fontSize: 18,
-                  lineHeight: "27px",
-                  color: placementActive ? ORANGE : INK,
-                  transition: "color 200ms ease",
-                }}
-              >
-                Placement
-              </h3>
-              <p
-                className="mt-2"
-                style={{
-                  fontFamily: FONT,
-                  fontWeight: 400,
-                  fontSize: 14,
-                  lineHeight: "22px",
-                  color: MUTED,
-                }}
-              >
-                Complete the training and transition into SM role, applying your learning to real-world sales operations.
+              <h3 style={cardTitle(placementActive)}>Placement</h3>
+              <p className="mt-2" style={cardBody}>
+                Apply your learning on the job while handling customers, understanding their needs, recommending suitable financial solutions, and driving business outcomes.
               </p>
             </div>
-            <div className="mt-auto grid grid-cols-[auto_1fr] gap-x-8 gap-y-2 pt-2">
-              <div style={metaLabel}>Retention Bonus</div>
-              <div style={metaLabel}>Duration</div>
-              <div style={metaValue}>₹35,000</div>
-              <div style={metaValue}>After completion of 1 year</div>
-              <div style={metaValue}>₹35,000</div>
-              <div style={metaValue}>After completion of 2 years</div>
+            <div className="mt-auto pt-2">
+              <div style={metaLabel(placementActive)}>Retention Bonus</div>
+              <div style={retentionValue}>
+                ₹35,000 after completion of 1st and 2nd year* on the job.
+              </div>
             </div>
-            <div
-              className="h-[2px] w-full"
-              style={{
-                backgroundColor: placementActive ? ORANGE : "rgba(255, 104, 31, 0.25)",
-                transition: "background-color 200ms ease",
-              }}
-            />
           </article>
         </div>
 
         <p
-          className="mx-auto mt-4 max-w-[1040px]"
+          className="mx-auto w-full max-w-[1040px]"
           style={{
             fontFamily: FONT,
             fontWeight: 400,

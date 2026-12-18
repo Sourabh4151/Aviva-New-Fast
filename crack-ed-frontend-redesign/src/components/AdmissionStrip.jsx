@@ -1,7 +1,7 @@
 import React from "react";
 
 const currentMonth = new Date().toLocaleString("en-US", { month: "long" });
-const MESSAGE = `Admissions Open • New Batch Starts in ${currentMonth}`;
+const MESSAGE = `New Batch Starts in ${currentMonth}`;
 const REPEAT_COUNT = 8;
 
 export default function AdmissionStrip() {

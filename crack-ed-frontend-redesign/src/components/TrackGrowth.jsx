@@ -8,31 +8,36 @@ import reviewActiveIcon from "../assets/track-review-active.svg";
 
 const FONT =
   "Montserrat, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif";
+const POPPINS = "Poppins, sans-serif";
 
-const ORANGE = "#FF681F";
-const PEACH = "#FFF0E8";
-const INK = "#1E1E1E";
-const MUTED = "#5C5C5C";
+const ORANGE = "rgba(255, 104, 31, 1)";
+const PEACH = "rgba(255, 240, 232, 1)";
+const TITLE_IDLE = "rgba(36, 36, 36, 0.8)";
+const BODY = "rgba(35, 31, 32, 0.8)";
+const CARD_IDLE = "#F6F6F6";
 
 const ITEMS = [
   {
     key: "alignment",
     title: "Role Alignment Reviews",
-    description: "Guided check-ins at key stages of the program.",
+    description:
+      "Understand how your skills match real workplace expectations through guided check-ins at key stages of the program.",
     icon: alignmentIdleIcon,
     iconActive: alignmentIcon,
   },
   {
     key: "progress",
     title: "Module Progress Checks",
-    description: "Short, structured feedback & reviews after each module.",
+    description:
+      "Short, structured reviews after each module to help you strengthen your understanding and stay on track.",
     icon: progressIcon,
     iconActive: progressActiveIcon,
   },
   {
     key: "review",
     title: "Final Readiness Review",
-    description: "A comprehensive evaluation of your assessment.",
+    description:
+      "A comprehensive evaluation that brings everything together to confirm you are prepared to step confidently into the role.",
     icon: reviewIcon,
     iconActive: reviewActiveIcon,
   },
@@ -58,38 +63,27 @@ export default function TrackGrowth() {
       className="relative bg-[#FAFAFA] text-[#1E1E1E] scroll-mt-24 overflow-hidden"
     >
       <div className="relative z-10 mx-auto px-section py-section lg:px-[120px] lg:py-20">
-        <div className="mx-auto flex max-w-4xl flex-col items-center text-center">
+        <div className="mx-auto flex w-full max-w-[1040px] flex-col items-center gap-4 text-center">
           <div
-            className="inline-flex items-center justify-center rounded-full border"
+            className="inline-flex h-[35px] items-center justify-center gap-[10px] rounded-[100px] px-[30px] py-1 text-center text-[14px] font-medium leading-[27px] tracking-normal text-white"
             style={{
-              fontFamily: FONT,
-              fontWeight: 500,
-              fontSize: 14,
-              lineHeight: "27px",
-              color: ORANGE,
-              borderColor: ORANGE,
-              padding: "4px 24px",
+              fontFamily: POPPINS,
+              backgroundColor: ORANGE,
             }}
           >
             Track Your Growth
           </div>
 
           <p
-            className="mt-4 sm:mt-5"
-            style={{
-              fontFamily: FONT,
-              fontWeight: 500,
-              fontSize: 24,
-              lineHeight: "36px",
-              color: ORANGE,
-            }}
+            className="w-full text-center text-[24px] font-semibold leading-[31.2px] tracking-normal text-[rgba(35,31,32,1)]"
+            style={{ fontFamily: FONT }}
           >
             Continuous feedback to help you grow into the role with confidence.
           </p>
         </div>
 
         <div
-          className="mx-auto mt-8 flex max-w-[1040px] flex-col items-stretch justify-center gap-4 sm:mt-12 lg:flex-row lg:gap-6"
+          className="mx-auto mt-4 flex w-full max-w-[1040px] flex-col items-stretch justify-center gap-4 lg:flex-row lg:gap-5"
           onMouseLeave={() => {
             if (!isMobile) setActiveCard("alignment");
           }}
@@ -107,30 +101,30 @@ export default function TrackGrowth() {
                 <div
                   className="flex h-full flex-col"
                   style={{
-                    backgroundColor: active ? PEACH : "#FFFFFF",
-                    border: `1px solid ${active ? ORANGE : "rgba(255, 104, 31, 0.45)"}`,
-                    borderRadius: 12,
-                    padding: 20,
-                    gap: 12,
-                    transition: "background-color 200ms ease, border-color 200ms ease",
+                    backgroundColor: active ? PEACH : CARD_IDLE,
+                    borderRadius: 10,
+                    padding: "24px 16px",
+                    transition: "background-color 200ms ease",
                   }}
                 >
-                  <img
-                    src={active ? item.iconActive : item.icon}
-                    alt=""
-                    width={56}
-                    height={56}
-                    className="h-14 w-14"
-                  />
-                  <div className="flex flex-col gap-1.5">
+                  <div className="flex flex-col" style={{ gap: 16 }}>
+                    <img
+                      src={active ? item.iconActive : item.icon}
+                      alt=""
+                      width={56}
+                      height={56}
+                      className="h-14 w-14"
+                    />
                     <h3
                       style={{
                         fontFamily: FONT,
                         fontWeight: 600,
-                        fontSize: 16,
-                        lineHeight: "24px",
-                        color: active ? ORANGE : INK,
-                        textAlign: "left",
+                        fontSize: 18,
+                        lineHeight: "27px",
+                        letterSpacing: 0,
+                        color: active ? ORANGE : TITLE_IDLE,
+                        textAlign: "justify",
+                        transition: "color 200ms ease",
                       }}
                     >
                       {item.title}
@@ -141,8 +135,9 @@ export default function TrackGrowth() {
                         fontWeight: 400,
                         fontSize: 14,
                         lineHeight: "21px",
-                        color: MUTED,
-                        textAlign: "left",
+                        letterSpacing: 0,
+                        color: BODY,
+                        textAlign: "justify",
                       }}
                     >
                       {item.description}

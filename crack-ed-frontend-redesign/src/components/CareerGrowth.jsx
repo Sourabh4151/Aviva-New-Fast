@@ -7,22 +7,28 @@ import React, {
 } from "react";
 import careerIcon from "../assets/bank.svg";
 import ctcIcon from "../assets/rupees.svg";
+import growthIcon from "../assets/bull.svg";
 
 const CAREER_STAGES = [
   {
-    title: "Sales Manager",
+    title: "Gold Loan Relationship Executive",
     description:
-      "Drive gold loan sales, acquire customers and achieve assigned business targets.",
+      "Generate leads and build customer relationships to sell banking products.",
   },
   {
-    title: "Senior Sales Manager",
+    title: "Relationship Associate",
     description:
-      "Lead sales initiatives, strengthen sourcing channels and drive business growth.",
+      "Lead customer acquisition, drive sales, and manage key client relationships.",
   },
   {
-    title: "Area Manager",
+    title: "Assistant Manager",
     description:
-      "Oversee sales performance across branches, manage teams & achieve business targets.",
+      "Drive business growth while mentoring and supporting branch operations.",
+  },
+  {
+    title: "Manager",
+    description:
+      "Lead teams, enhance performance, and deliver exceptional customer service.",
   },
 ];
 
@@ -544,32 +550,43 @@ export default function CareerGrowth() {
       <div className="relative z-10 mx-auto px-section py-section lg:px-[120px] lg:pt-[110px] lg:pb-[110px]">
         <div className="career-growth-card mx-auto flex w-full max-w-[1040px] flex-col gap-8 rounded-[16px] bg-[rgba(10,49,82,0.2)]/0 lg:flex-row lg:gap-12">
           {/* Left content */}
-          <div className="w-full lg:w-[430px] flex-shrink-0">
+          <div className="w-full lg:w-[460px] flex-shrink-0">
             <div
               ref={careerGrowthTagRef}
-              className="career-growth-tag inline-flex items-center justify-center text-xs sm:text-sm font-medium tracking-normal rounded-full border border-[rgba(255,104,31,1)] py-1 px-4 sm:px-[30px] text-[rgba(255,104,31,1)]"
+              className="career-growth-tag inline-flex h-[35px] items-center justify-center gap-[10px] rounded-[100px] bg-[rgba(255,104,31,1)] px-[30px] py-1 text-center text-[14px] font-medium leading-[27px] tracking-normal text-white"
+              style={{ fontFamily: "Poppins, sans-serif" }}
             >
               Career Growth
             </div>
 
             <div className="mt-3 sm:mt-4">
-              <p className="career-growth-subtitle text-lg sm:text-xl lg:text-2xl font-medium text-[rgba(255,104,31,1)] text-left leading-tight">
-              From your banking role to bigger opportunities.
+              <p
+                className="career-growth-subtitle w-full text-justify text-[24px] font-semibold leading-[31.2px] tracking-normal text-[rgba(35,31,32,1)]"
+                style={{ fontFamily: "Montserrat, sans-serif" }}
+              >
+                From your first banking role to bigger opportunities.
               </p>
-              <p className="career-growth-body mt-3 sm:mt-4 font-normal text-[16px] leading-[24px] text-[#3D3D3D] text-left">
-              Designed as a strong entry point in banking with a clear path to grow in customer relationships, lending, and financial services.
+              <p
+                className="career-growth-body mt-3 w-full text-justify text-[16px] font-normal leading-[24px] tracking-normal text-[rgba(35,31,32,1)] sm:mt-4"
+                style={{ fontFamily: "Montserrat, sans-serif" }}
+              >
+                Designed as a strong entry point in banking with a clear path to grow in customer relationships, lending, and financial services.
               </p>
             </div>
 
             <div className="mt-3 sm:mt-4 space-y-0">
               {[
                 {
-                  text: "Kickstart your career in lending",
+                  text: "Kickstart your career in banking services",
                   icon: careerIcon,
                 },
                 {
-                  text: "Earn a CTC of ₹4 LPA + Incentives",
+                  text: "Earn a CTC of ₹3 LPA + Incentives",
                   icon: ctcIcon,
+                },
+                {
+                  text: "Grow into senior and leadership roles",
+                  icon: growthIcon,
                   alignBottomDot: true,
                 },
               ].map(({ text, icon, alignBottomDot }) => (
@@ -586,7 +603,10 @@ export default function CareerGrowth() {
                       aria-hidden="true"
                     />
                   </span>
-                  <p className="career-growth-list-text font-medium text-[16px] sm:text-[18px] leading-[27px] text-[#1E1E1E]">
+                  <p
+                    className="career-growth-list-text text-[18px] font-normal leading-[100%] tracking-normal text-[rgba(35,31,32,1)]"
+                    style={{ fontFamily: "Montserrat, sans-serif" }}
+                  >
                     {text}
                   </p>
                 </div>

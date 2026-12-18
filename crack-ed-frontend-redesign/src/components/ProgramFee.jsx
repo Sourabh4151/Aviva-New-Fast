@@ -4,6 +4,8 @@ const montserrat =
   "Montserrat, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif";
 const poppins =
   "Poppins, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif";
+const anekLatin =
+  "'Anek Latin', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif";
 
 const INCLUDES = [
   "Comprehensive training & placement support",
@@ -15,66 +17,47 @@ export default function ProgramFee() {
     <section
       id="program-fee"
       className="relative scroll-mt-24 overflow-hidden text-[#1E1E1E]"
-      style={{
-        backgroundColor: "#FAFAFA",
-        backgroundImage:
-          "linear-gradient(180deg, rgba(151, 20, 77, 0) 0%, rgba(151, 20, 77, 0.1) 100%)",
-      }}
+      style={{ backgroundColor: "rgba(250, 250, 250, 1)" }}
     >
       <div className="relative z-10 mx-auto px-section py-12 lg:px-[120px] lg:py-[60px]">
-        <div className="mx-auto flex w-full max-w-[1040px] flex-col items-start justify-between gap-8 lg:flex-row lg:items-center lg:gap-12">
-          <div className="flex w-full min-w-0 flex-1 flex-col items-start gap-[10px] text-left lg:max-w-[520px]">
+        <div className="mx-auto flex w-full max-w-[1040px] flex-col items-start gap-8 lg:flex-row lg:items-center lg:gap-10">
+          <div className="flex w-full min-w-0 flex-col items-start gap-4 lg:w-[530px] lg:max-w-[530px]">
             <div
-              className="program-fee-pill inline-flex items-center justify-center rounded-full border"
-              style={{
-                fontFamily: montserrat,
-                fontWeight: 500,
-                fontSize: 14,
-                lineHeight: "27px",
-                color: "#FF681F",
-                borderColor: "#FF681F",
-                padding: "4px 24px",
-              }}
+              className="program-fee-pill inline-flex h-[35px] items-center justify-center gap-[10px] rounded-[100px] bg-[rgba(255,104,31,1)] px-[30px] py-1 text-center text-[14px] font-medium leading-[27px] tracking-normal text-white"
+              style={{ fontFamily: poppins }}
             >
               Program Fee
             </div>
 
             <p
-              className="program-fee-heading text-[24px] font-medium leading-[31.2px]"
-              style={{ fontFamily: montserrat, color: "#FF681F" }}
+              className="program-fee-heading w-full text-justify text-[24px] font-semibold leading-[31.2px] tracking-normal text-[rgba(35,31,32,1)]"
+              style={{ fontFamily: montserrat }}
             >
               An Investment in your Career.
             </p>
 
-            <div className="mt-2 flex flex-col gap-3">
-              <p
-                className="program-fee-note text-[12px] font-normal leading-[20px]"
-                style={{ fontFamily: poppins, color: "rgba(30, 30, 30, 0.8)" }}
-              >
-                * Flexible EMI and Education Loan Financing Options available
-              </p>
-              <p
-                className="program-fee-note text-[12px] font-normal leading-[20px]"
-                style={{ fontFamily: poppins, color: "rgba(30, 30, 30, 0.8)" }}
-              >
-                * Candidates who clear initial screening are required to pay a{" "}
-                <strong style={{ fontWeight: 600, color: "#1E1E1E" }}>
-                  non-refundable enrolment fee of ₹2,360
-                </strong>{" "}
-                to proceed further in the selection process.
-              </p>
-            </div>
+            <p
+              className="program-fee-note w-full text-[12px] font-normal leading-[20px] tracking-normal text-[rgba(35,31,32,0.8)]"
+              style={{ fontFamily: poppins }}
+            >
+              * Flexible EMI and Education Loan Financing Options available
+              <br />
+              * Candidates who clear initial screening are required to pay a{" "}
+              <span style={{ fontWeight: 600 }}>
+                non-refundable enrolment fee of ₹2,360
+              </span>{" "}
+              to proceed further in the selection process.
+            </p>
           </div>
 
-          <div className="flex w-full justify-center lg:w-auto lg:justify-end">
+          <div className="flex w-full justify-center lg:w-[470px] lg:shrink-0 lg:justify-end">
             <div
-              className="program-fee-card relative flex w-full max-w-[420px] flex-col"
+              className="program-fee-card relative flex w-full flex-col lg:w-[470px]"
               style={{
-                borderRadius: 12,
+                borderRadius: 10,
                 padding: 24,
-                gap: 16,
-                background: "#FFFFFF",
-                boxShadow: "0 8px 24px rgba(30, 30, 30, 0.06)",
+                gap: 10,
+                backgroundColor: "rgba(254, 240, 245, 1)",
               }}
             >
               <div className="flex flex-col" style={{ gap: 4 }}>
@@ -83,34 +66,39 @@ export default function ProgramFee() {
                   style={{
                     fontFamily: montserrat,
                     fontWeight: 600,
-                    fontSize: 12,
+                    fontSize: 14,
                     lineHeight: "21px",
-                    letterSpacing: "0.04em",
-                    color: "#97144D",
+                    letterSpacing: 0,
+                    color: "rgba(151, 20, 77, 1)",
                     textTransform: "uppercase",
+                    textAlign: "justify",
                   }}
                 >
                   Program Fees
                 </p>
 
                 <p
-                  className="program-fee-amount flex flex-wrap items-baseline gap-2"
+                  className="program-fee-amount flex items-baseline"
                   style={{
+                    height: 48,
+                    gap: 8,
                     fontFamily: montserrat,
-                    fontWeight: 500,
+                    fontWeight: 600,
                     fontSize: 32,
                     lineHeight: "48px",
-                    color: "#1E1E1E",
-                    whiteSpace: "normal",
+                    letterSpacing: 0,
+                    color: "rgba(35, 31, 32, 1)",
                   }}
                 >
-                  ₹1,50,000
+                  <span style={{ fontSize: 32, lineHeight: "48px", fontWeight: 600 }}>
+                    ₹70,000
+                  </span>
                   <span
                     style={{
-                      fontSize: 14,
-                      lineHeight: "21px",
-                      fontWeight: 400,
-                      color: "#1E1E1E",
+                      fontSize: 18,
+                      lineHeight: "48px",
+                      fontWeight: 600,
+                      color: "rgba(35, 31, 32, 1)",
                     }}
                   >
                     (Inclusive of all taxes)
@@ -120,13 +108,14 @@ export default function ProgramFee() {
 
               <div className="flex flex-col" style={{ gap: 10 }}>
                 <p
-                  className="program-fee-includes"
+                  className="program-fee-includes flex items-center"
                   style={{
                     fontFamily: poppins,
                     fontWeight: 400,
                     fontSize: 14,
-                    lineHeight: "21px",
-                    color: "#1E1E1E",
+                    lineHeight: "100%",
+                    height: 21,
+                    color: "rgba(35, 31, 32, 0.8)",
                   }}
                 >
                   The program fees includes:
@@ -157,13 +146,14 @@ export default function ProgramFee() {
                         </svg>
                       </span>
                       <p
-                        className="program-fee-list-text"
+                        className="program-fee-list-text flex min-w-0 flex-1 items-center"
                         style={{
                           fontFamily: poppins,
                           fontWeight: 400,
                           fontSize: 14,
-                          lineHeight: "21px",
-                          color: "#1E1E1E",
+                          lineHeight: "100%",
+                          height: 21,
+                          color: "rgba(35, 31, 32, 0.8)",
                         }}
                       >
                         {item}
@@ -182,16 +172,19 @@ export default function ProgramFee() {
                   display: "inline-flex",
                   alignItems: "center",
                   justifyContent: "center",
+                  boxSizing: "border-box",
                   width: "fit-content",
-                  height: 48,
-                  padding: "12px 20px",
-                  gap: 10,
-                  borderRadius: 8,
-                  fontFamily: montserrat,
+                  height: 50,
+                  padding: "16px 24px",
+                  gap: 8,
+                  borderRadius: 10,
+                  border: "1px solid rgba(255, 166, 117, 1)",
+                  fontFamily: anekLatin,
                   fontWeight: 600,
                   fontSize: 14,
                   lineHeight: "100%",
-                  color: "#FFFFFF",
+                  letterSpacing: 0,
+                  color: "rgba(250, 250, 250, 1)",
                   textDecoration: "none",
                   whiteSpace: "nowrap",
                 }}
@@ -211,10 +204,10 @@ export default function ProgramFee() {
                     width="16.5"
                     height="12.5"
                     rx="2.25"
-                    stroke="white"
+                    stroke="rgba(250, 250, 250, 1)"
                     strokeWidth="1.5"
                   />
-                  <rect x="0.75" y="3.5" width="16.5" height="2.5" fill="white" />
+                  <rect x="0.75" y="3.5" width="16.5" height="2.5" fill="rgba(250, 250, 250, 1)" />
                 </svg>
               </a>
             </div>

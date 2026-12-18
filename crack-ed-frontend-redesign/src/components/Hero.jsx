@@ -7,11 +7,12 @@ import DownloadBrochureModal from "./DownloadBrochureModal";
 // import heroImage from "../assets/desktop.jpg";
 import heroImage from "../assets/desk.png";
 import tickSvg from "../assets/tick.svg";
+import freechargeLogo from "../assets/Freecharge-logo.svg";
 
 const INDIAN_STATES = Object.keys(stateCities).sort((a, b) => a.localeCompare(b));
 
 const FORM_FIELD_BORDER =
-  "border border-[#C9BEB6] outline-none focus:outline-none focus:ring-0 focus:border-[#8A817A]";
+  "border border-[#E4E4E4] bg-white outline-none focus:outline-none focus:ring-0 focus:border-[#FF681F]";
 
 export default function Hero() {
   const [form, setForm] = useState({ name: "", email: "", state: "", city: "", mobile: "" });
@@ -51,9 +52,6 @@ export default function Hero() {
   const [isVerifyingOtp, setIsVerifyingOtp] = useState(false);
 
   const otpValue = otpDigits.join("");
-
-  const hasValidationError =
-    Object.values(errors).some((val) => Boolean(val)) || Boolean(otpError);
 
   function friendlyBackendError(err) {
     const msg = (err && typeof err === "object" && "message" in err ? err.message : "") || "";
@@ -362,51 +360,57 @@ export default function Hero() {
           }}
         >
           <div className="hero-container relative max-lg:pb-6">
-            {/* Frame 301: 32px bullets+title block ↔ CTA • 16px title ↔ bullets (half former 32) • 8px pill→title • list 12px */}
-            <div className="hero-left-adjust absolute left-[120px] top-[300px] flex w-[586px] max-w-[calc(100%-2rem)] min-w-0 flex-col items-start gap-[12px] text-white left-adjust">
-              <div className="hero-frame-301 flex w-full min-w-0 flex-col items-start gap-[32px]">
-                <div className="flex w-full min-w-0 flex-col items-start gap-[16px]">
-                  <div className="flex w-full min-w-0 flex-col items-start gap-[8px]">
-                    <div
-                      className="hero-badge inline-flex items-center justify-center self-start whitespace-nowrap rounded-full border border-white px-4 py-2 text-center text-[14px] font-semibold leading-[100%] tracking-[0em] text-white max-lg:h-[37px] max-lg:w-auto max-lg:gap-[10px] max-lg:rounded-[100px] max-lg:px-[24px] max-lg:py-[10px]"
-                      style={{ fontFamily: "Montserrat, sans-serif" }}
-                    >
-                      GoldPro Career Program
-                    </div>
-                    <h1
-                      className="hero-title w-full text-[40px] font-semibold leading-[100%] tracking-[0em] sm:text-[40px] md:text-[40px] lg:text-[48px]"
-                      style={{ fontFamily: "Montserrat, sans-serif" }}
-                    >
-                      <span className="lg:block">Accelerate your career</span>{" "}
-                      <span className="lg:block">in Gold Loan Banking</span>
-                    </h1>
+            {/* Heading: 586×220, gap 8. Logo+badge group is 225×114, gap 16. 32px before the brochure CTA. */}
+            <div className="hero-left-adjust absolute left-[120px] top-[248px] flex w-[586px] max-w-[calc(100%-2rem)] min-w-0 flex-col items-start gap-[32px] text-white left-adjust">
+              <div className="flex w-full min-w-0 flex-col items-start gap-[12px]">
+              <div className="hero-frame-301 flex w-full min-w-0 flex-col items-start gap-[8px]">
+                <div className="flex flex-col items-start gap-[16px]">
+                  <img
+                    src={freechargeLogo}
+                    alt="Freecharge Biz by Axis Bank"
+                    className="h-[51.61px] w-[160px] shrink-0 object-contain object-left"
+                  />
+                  <div
+                    className="hero-badge inline-flex w-auto items-center justify-center self-start whitespace-nowrap rounded-[100px] border border-[#FF681F] bg-[#FFF0E8] px-[24px] py-[15px] text-center text-[14px] font-semibold leading-[100%] tracking-[0em] text-[#97144D]"
+                    style={{ fontFamily: "Montserrat, sans-serif" }}
+                  >
+                    GoldPro Career Program
                   </div>
-                  <ul className="hero-bullet-list hero-frame-23 flex w-full flex-col gap-[12px] text-gray-200">
-                    <li className="flex items-start gap-2 sm:gap-3">
-                      <span className="hero-tick">
-                        <img src={tickSvg} alt="tick" className="hero-tick-icon" />
-                      </span>
-                      <span
-                        className="hero-subtitle text-[16px] max-lg:text-[14px] font-normal leading-[1.55] tracking-[0em] max-lg:leading-[1.52]"
-                        style={{ fontFamily: "Poppins, sans-serif" }}
-                      >
-                        Join as a Gold Loan Sales Manager with a CTC of ₹4 LPA + Incentive
-                      </span>
-                    </li>
-                    <li className="flex items-start gap-2 sm:gap-3">
-                      <span className="hero-tick">
-                        <img src={tickSvg} alt="tick" className="hero-tick-icon" />
-                      </span>
-                      <span
-                        className="text-[16px] font-normal leading-[1.55] tracking-[0em] text-[rgba(250,250,250,1)] max-lg:leading-[1.52]"
-                        style={{ fontFamily: "Poppins, sans-serif" }}
-                      >
-                        21-days online program
-                      </span>
-                    </li>
-                  </ul>
                 </div>
-                <div className="register-btn-wrap max-lg:mb-6 lg:mb-0">
+                <h1
+                  className="hero-title w-full text-[40px] font-semibold leading-[100%] tracking-[0em] text-[rgba(250,250,250,1)] lg:flex lg:h-[98px] lg:flex-col lg:justify-center"
+                  style={{ fontFamily: "Montserrat, sans-serif" }}
+                >
+                  <span className="lg:block">Start your career in Gold</span>{" "}
+                  <span className="lg:block">Loan Banking</span>
+                </h1>
+              </div>
+                <ul className="hero-bullet-list hero-frame-23 flex w-full flex-col gap-[12px] text-[rgba(250,250,250,1)]">
+                  <li className="flex items-start gap-2 sm:gap-3">
+                    <span className="hero-tick">
+                      <img src={tickSvg} alt="" className="hero-tick-icon" />
+                    </span>
+                    <span
+                      className="hero-subtitle text-[16px] max-lg:text-[14px] font-normal leading-[1.55] tracking-[0em] max-lg:leading-[1.52]"
+                      style={{ fontFamily: "Poppins, sans-serif" }}
+                    >
+                      Join as a Gold Loan Relationship Executive with a CTC of ₹3 LPA + Incentive
+                    </span>
+                  </li>
+                  <li className="flex items-start gap-2 sm:gap-3">
+                    <span className="hero-tick">
+                      <img src={tickSvg} alt="" className="hero-tick-icon" />
+                    </span>
+                    <span
+                      className="text-[16px] font-normal leading-[1.55] tracking-[0em] text-[rgba(250,250,250,1)] max-lg:leading-[1.52]"
+                      style={{ fontFamily: "Poppins, sans-serif" }}
+                    >
+                      One month online program
+                    </span>
+                  </li>
+                </ul>
+              </div>
+              <div className="register-btn-wrap max-lg:mb-6 lg:mb-0">
                   <button
                     type="button"
                     className="download-brochure-btn"
@@ -416,7 +420,6 @@ export default function Hero() {
                     Download Brochure
                   </button>
                 </div>
-              </div>
             </div>
           </div>
         </div>
@@ -424,23 +427,33 @@ export default function Hero() {
 
       {/* Request a Callback form: on mobile it sits below the hero (its own space); on desktop it overlays the hero on the right. z-30 ensures it stays above the hero gradient overlay (z-10) and navbar strip (z-20). */}
       <aside
-        className={`hero-form-card max-lg:relative max-lg:mx-4 max-lg:mt-0 max-lg:max-w-[calc(100%-2rem)] lg:absolute lg:right-[120px] lg:top-[70px] lg:mt-0 lg:w-[415px] lg:z-30 w-full p-4 sm:p-6 lg:p-[24px_32px_28px_32px] rounded-2xl border border-[#E4D5CC] flex flex-col justify-between min-h-0 text-[#1E1E1E] ${alreadyInSystem || hasValidationError ? "lg:min-h-[580px]" : "lg:min-h-[524px]"
-          }`}
+        className="hero-form-card max-lg:relative max-lg:mx-4 max-lg:mt-0 max-lg:max-w-[calc(100%-2rem)] lg:absolute lg:right-[120px] lg:top-[91px] lg:z-30 w-full max-w-[373px] rounded-[16px] p-[24px] flex flex-col gap-[24px] text-[#1E1E1E] shadow-[0_16px_40px_rgba(0,0,0,0.16)]"
         style={{
-          backgroundColor: "#FFF0E8",
+          backgroundColor: "rgba(250, 250, 250, 1)",
         }}
       >
         <div>
-          <h3 className="hero-form-title text-[18px] font-semibold mb-1">Apply Now!</h3>
-          <p className="hero-form-subtitle text-sm text-[#6B6560] mb-3">GoldPro Career Program</p>
-          <form
+          <h3
+            className="hero-form-title text-[18px] font-semibold leading-[28px] tracking-[0em] text-[#FF681F]"
+            style={{ fontFamily: "Montserrat, sans-serif" }}
+          >
+            Apply Now
+          </h3>
+          <p
+            className="hero-form-subtitle mt-[2px] text-[14px] font-normal leading-[21px] text-[#6B6560]"
+            style={{ fontFamily: "Montserrat, sans-serif" }}
+          >
+            GoldPro Career Program
+          </p>
+        </div>
+        <form
             data-clarity-mask="true"
             onSubmit={(e) => {
               e.preventDefault();
               if (showOtp) verifyOtp(e);
               else handleSubmit(e);
             }}
-            className="space-y-[13px]"
+            className="flex flex-col gap-[13px]"
           >
             {status?.message && !alreadyInSystem && status.type !== "info" && (
               <div
@@ -490,7 +503,7 @@ export default function Hero() {
               onChange={handleChange}
               required
               placeholder="Full Name"
-              className="callback-input w-full px-4 h-[50px] rounded-[10px] bg-transparent border border-[#C9BEB6] outline-none focus:outline-none focus:ring-0 focus:border-[#8A817A]"
+              className="callback-input w-full px-4 h-[50px] rounded-[10px] bg-white border border-[#E4E4E4] outline-none focus:outline-none focus:ring-0 focus:border-[#FF681F]"
             />
             {errors.name && (
               <p className="mt-1 text-[12px] text-red-400">
@@ -503,7 +516,7 @@ export default function Hero() {
               onChange={handleChange}
               required
               placeholder="Email"
-              className="w-full px-4 h-[50px] rounded-[10px] bg-transparent border border-[#C9BEB6] outline-none focus:outline-none focus:ring-0 focus:border-[#8A817A] callback-input"
+              className="w-full px-4 h-[50px] rounded-[10px] bg-white border border-[#E4E4E4] outline-none focus:outline-none focus:ring-0 focus:border-[#FF681F] callback-input"
             />
             {errors.email && (
               <p className="mt-1 text-[12px] text-red-400">
@@ -511,7 +524,7 @@ export default function Hero() {
               </p>
             )}
             <div ref={stateRef} className="relative">
-              <div className={`custom-select w-full px-4 h-[50px] rounded-[10px] bg-transparent ${FORM_FIELD_BORDER} font-normal text-[14px] flex items-center justify-between gap-2 cursor-text`}>
+              <div className={`custom-select w-full px-4 h-[50px] rounded-[10px] ${FORM_FIELD_BORDER} font-normal text-[14px] flex items-center justify-between gap-2 cursor-text`}>
                 <input
                   ref={stateInputRef}
                   type="text"
@@ -566,7 +579,7 @@ export default function Hero() {
               </div>
 
               {stateOpen && (
-                <ul role="listbox" className="custom-options absolute z-50 mt-2 max-h-56 w-full overflow-auto rounded border border-[rgba(255,255,255,0.06)] bg-black/95 py-2">
+                <ul role="listbox" className="custom-options absolute z-50 mt-2 max-h-56 w-full overflow-auto rounded-[10px] border border-[#E4E4E4] bg-white py-2 shadow-[0_12px_32px_rgba(0,0,0,0.12)]">
                   {filteredStates.length > 0 ? (
                     filteredStates.map((s) => (
                       <li
@@ -577,13 +590,13 @@ export default function Hero() {
                           e.preventDefault();
                           selectState(s);
                         }}
-                        className="px-4 py-2 text-[14px] text-white hover:bg-blue-600 hover:text-white cursor-pointer"
+                        className="px-4 py-2 text-[14px] text-[#1E1E1E] hover:bg-[#FFF0E8] cursor-pointer"
                       >
                         {s}
                       </li>
                     ))
                   ) : (
-                    <li className="px-4 py-2 text-[14px] text-[rgba(250,250,250,0.5)]">
+                    <li className="px-4 py-2 text-[14px] text-[#6B6560]">
                       No states found
                     </li>
                   )}
@@ -599,7 +612,7 @@ export default function Hero() {
               <div
                 onMouseEnter={() => setCityHover(true)}
                 onMouseLeave={() => setCityHover(false)}
-                className={`custom-select w-full px-4 h-[50px] rounded-[10px] bg-transparent ${FORM_FIELD_BORDER} font-normal text-[14px] flex items-center justify-between gap-2 ${form.state ? "cursor-text" : "cursor-not-allowed opacity-60"
+                className={`custom-select w-full px-4 h-[50px] rounded-[10px] ${FORM_FIELD_BORDER} font-normal text-[14px] flex items-center justify-between gap-2 ${form.state ? "cursor-text" : "cursor-not-allowed opacity-60"
                   }`}
               >
                 {form.state ? (
@@ -664,7 +677,7 @@ export default function Hero() {
               </div>
 
               {cityOpen && form.state && (
-                <ul role="listbox" className="custom-options absolute z-50 mt-2 max-h-56 w-full overflow-auto rounded border border-[rgba(255,255,255,0.06)] bg-black/95 py-2">
+                <ul role="listbox" className="custom-options absolute z-50 mt-2 max-h-56 w-full overflow-auto rounded-[10px] border border-[#E4E4E4] bg-white py-2 shadow-[0_12px_32px_rgba(0,0,0,0.12)]">
                   {filteredCities.length > 0 ? (
                     filteredCities.map((c) => (
                       <li
@@ -675,13 +688,13 @@ export default function Hero() {
                           e.preventDefault();
                           selectCity(c);
                         }}
-                        className="px-4 py-2 text-[14px] text-white hover:bg-blue-600 hover:text-white cursor-pointer"
+                        className="px-4 py-2 text-[14px] text-[#1E1E1E] hover:bg-[#FFF0E8] cursor-pointer"
                       >
                         {c}
                       </li>
                     ))
                   ) : (
-                    <li className="px-4 py-2 text-[14px] text-[rgba(250,250,250,0.5)]">
+                    <li className="px-4 py-2 text-[14px] text-[#6B6560]">
                       No cities found
                     </li>
                   )}
@@ -701,7 +714,7 @@ export default function Hero() {
                   onChange={handleChange}
                   required
                   placeholder="Mobile Number"
-                  className="w-full px-4 h-[50px] rounded-[10px] bg-transparent border border-[#C9BEB6] outline-none focus:outline-none focus:ring-0 focus:border-[#8A817A] callback-input"
+                  className="w-full px-4 h-[50px] rounded-[10px] bg-white border border-[#E4E4E4] outline-none focus:outline-none focus:ring-0 focus:border-[#FF681F] callback-input"
                 />
                 {errors.mobile && (
                   <p className="mt-1 text-[12px] text-red-400">
@@ -772,7 +785,7 @@ export default function Hero() {
                           }
                         }
                       }}
-                      className="w-12 h-12 rounded-[10px] bg-transparent border border-[#C9BEB6] outline-none focus:outline-none focus:ring-0 focus:border-[#8A817A] text-center text-[18px] text-[#1E1E1E] callback-input"
+                      className="w-12 h-12 rounded-[10px] bg-white border border-[#E4E4E4] outline-none focus:outline-none focus:ring-0 focus:border-[#FF681F] text-center text-[18px] text-[#1E1E1E] callback-input"
                       aria-label={`OTP digit ${i + 1}`}
                     />
                   ))}
@@ -785,13 +798,12 @@ export default function Hero() {
               </>
             )}
           </form>
-        </div>
 
-        <div className={`flex flex-col items-center pt-4 ${alreadyInSystem ? "pb-6" : "pb-1"}`}>
+        <div className="flex flex-col items-center">
           <button
             type="button"
             onClick={(e) => (showOtp ? verifyOtp(e) : handleSubmit(e))}
-            className="otp-btn shadow-[0_12px_30px_rgba(0,0,0,0.45)] disabled:cursor-not-allowed disabled:opacity-70"
+            className="otp-btn disabled:cursor-not-allowed disabled:opacity-70"
             disabled={isSendingOtp || isVerifyingOtp}
           >
             {showOtp

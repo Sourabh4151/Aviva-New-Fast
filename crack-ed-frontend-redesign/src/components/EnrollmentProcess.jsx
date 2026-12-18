@@ -1,39 +1,40 @@
 import React from "react";
 import enrollmentImage from "../assets/enrollment.png";
 
-const fontFamily =
+const FONT =
   "Montserrat, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif";
+const POPPINS = "Poppins, sans-serif";
 
 const STEPS = [
   {
     number: "01",
-    title: "Online Application",
+    title: "Online Application & Internal Screening",
     description:
-      "Start your journey by applying online for the GoldPro Career Program and appear for Crack-ED internal screening interview.",
+      "Start your journey by applying online for the Axis Gold Loan Program and appear for Crack-ED internal screening interview.",
   },
   {
     number: "02",
-    title: "Counselling & Internal Screening",
+    title: "Business Interview",
     description:
-      "Attend counselling and complete an online interview with Crack-ED to assess eligibility and program fit.",
+      "Shortlisted candidates appear for in-person interview with business team to qualify for the program.",
   },
   {
     number: "03",
-    title: "FreechargeBiz Interview",
+    title: "LOI & Enrolment",
     description:
-      "Appear for a face-to-face interview with the FreechargeBiz business team. You may be asked to visit the branch.",
+      "Selected candidates receive their provisional offer letter and proceed to enroll for the program and pay fees.",
   },
   {
     number: "04",
-    title: "Enrolment & Training",
+    title: "Classroom Training",
     description:
-      "Receive your selection email from FreechargeBiz within 48 hours. Complete the enrolment formalities, pay the program fee, and join your 21-days online training program.",
+      "Selected candidates undergo one month of intensive, instructor-led online classroom training.",
   },
   {
     number: "05",
-    title: "Assessment & Joining",
+    title: "Onboarding",
     description:
-      "Successfully complete the training program and step into your full-time, on-roll role at FreechargeBiz.",
+      "After successful completion of the program, candidates officially join FreechargeBiz as a full-time employee.",
   },
 ];
 
@@ -52,32 +53,24 @@ export default function EnrollmentProcess() {
       className="relative scroll-mt-24 overflow-hidden bg-[#FAFAFA] text-[#1E1E1E]"
     >
       <div className="relative z-10 mx-auto px-section py-12 lg:px-[120px] lg:py-[60px]">
-        <div className="mx-auto w-full max-w-[1040px]">
-        <div className="flex flex-col items-start gap-[10px] text-left">
+        <div className="mx-auto flex w-full max-w-[1040px] flex-col gap-10">
+        <div className="flex w-full flex-col items-start gap-4">
           <div
-            className="inline-flex items-center justify-center rounded-full border"
-            style={{
-              fontFamily,
-              fontWeight: 500,
-              fontSize: 14,
-              lineHeight: "27px",
-              color: "#FF681F",
-              borderColor: "#FF681F",
-              padding: "4px 24px",
-            }}
+            className="inline-flex h-[35px] items-center justify-center gap-[10px] rounded-[100px] bg-[rgba(255,104,31,1)] px-[30px] py-1 text-center text-[14px] font-medium leading-[27px] tracking-normal text-white"
+            style={{ fontFamily: POPPINS }}
           >
             Candidate's Journey
           </div>
 
           <p
-            className="text-[24px] font-medium leading-[31.2px] tracking-normal"
-            style={{ fontFamily, color: "#FF681F", textAlign: "left" }}
+            className="w-full text-justify text-[24px] font-semibold leading-[31.2px] tracking-normal text-[rgba(35,31,32,1)]"
+            style={{ fontFamily: FONT }}
           >
             Your step by step path to enrolment.
           </p>
         </div>
 
-        <div className="mt-8 flex flex-col gap-8 lg:mt-10 lg:flex-row lg:items-stretch lg:gap-10">
+        <div className="flex flex-col gap-8 lg:flex-row lg:items-stretch lg:gap-10">
           <div className="enrollment-image-mobile relative overflow-hidden max-lg:rounded-none lg:rounded-[12px] lg:w-[min(520px,46%)] lg:shrink-0">
             <img
               src={enrollmentImage}
@@ -115,7 +108,7 @@ export default function EnrollmentProcess() {
                     <h3
                       className="text-[18px] font-semibold leading-[27px] tracking-normal"
                       style={{
-                        fontFamily,
+                        fontFamily: FONT,
                         color: isHovered ? accentColor : restingColor,
                         textAlign: "justify",
                       }}

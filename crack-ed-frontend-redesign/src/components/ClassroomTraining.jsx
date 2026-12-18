@@ -11,12 +11,11 @@ const MODULES = [
     key: "uthaan",
     label: "Utthan",
     heading: "Phase 1: Foundational Excellence",
-    intro: "Build a strong foundation of:",
+    intro: "Build a strong foundation for your career:",
     points: [
-      "Gold loan industry",
-      "Sales & Lending",
-      "Customer Engagement",
-      "Professional Communication",
+      "Enhance workplace skills, communication, discipline, and professionalism.",
+      "Learn gold loan basics, rural customer needs, and lending fundamentals.",
+      "Boost confidence in customer interactions and field banking.",
     ],
     image: uthaanImg,
   },
@@ -26,10 +25,9 @@ const MODULES = [
     heading: "Phase 2: Product & Process Mastery",
     intro: "Deepen your understanding of:",
     points: [
-      "Gold Loan Products & Processes",
-      "Customer Needs & Onboarding",
-      "Relationship-based Selling",
-      "KYC, AML & RBI Compliance",
+      "Gold loans: products, eligibility, documents, and lending steps.",
+      "Customer engagement, relationship management, and responsible lending.",
+      "Learn customer verification, loan disbursement, and repayment.",
     ],
     image: aarohanImg,
   },
@@ -39,10 +37,9 @@ const MODULES = [
     heading: "Phase 3: Excel In Sales, Service & Growth",
     intro: "Learn how to perform on the job:",
     points: [
-      "Channel & Pipeline Development",
-      "Driving Gold Loan Disbursements",
-      "Portfolio Quality & Renewal Management",
-      "Superior Customer Service & Retention",
+      "Apply learning in real field scenarios and customer interactions.",
+      "Practice sourcing customers, forming groups, processing loans, and following up on repayments.",
+      "Enhance territory management, target achievement, and customer relations.",
     ],
     image: shikharImg,
   },
@@ -173,28 +170,28 @@ export default function ClassroomTraining() {
       id="classroom-training"
       ref={sectionRef}
       className="relative text-[#1E1E1E] scroll-mt-24 overflow-hidden"
-      style={{
-        background:
-          "linear-gradient(180deg, rgba(151, 20, 77, 0.1) 0%, rgba(151, 20, 77, 0) 100%), #FAFAFA",
-      }}
+      style={{ backgroundColor: "rgba(255, 240, 232, 1)" }}
     >
-      <div className="relative z-10 mx-auto px-section py-section lg:px-[120px] lg:pt-[110px] lg:pb-[110px] lg:pr-0">
+      <div className="relative z-10 mx-auto px-section py-section lg:pb-[60px] lg:pl-[100px] lg:pr-[80px] lg:pt-[60px]">
         {/* Heading block */}
         <div>
-          <div className="classroom-pill inline-flex items-center justify-center">
+          <div
+            className="classroom-pill inline-flex h-[35px] items-center justify-center gap-[10px] rounded-[100px] bg-[rgba(255,104,31,1)] px-[30px] py-1 text-center text-[14px] font-medium leading-[27px] tracking-normal text-white"
+            style={{ fontFamily: "Poppins, sans-serif" }}
+          >
             Classroom Training
           </div>
 
           <p
-            className="classroom-subtitle mt-3 sm:mt-4"
+            className="classroom-subtitle mt-3 w-full sm:mt-4"
             style={{
               fontFamily: "Montserrat, ui-sans-serif, system-ui, sans-serif",
-              fontWeight: 500,
+              fontWeight: 600,
               fontSize: 24,
               lineHeight: "31.2px",
-              letterSpacing: "0%",
+              letterSpacing: 0,
               textAlign: "left",
-              color: "#FF681F",
+              color: "rgba(35, 31, 32, 1)",
             }}
           >
             Three progressive modules guiding you towards professional readiness.
@@ -246,8 +243,11 @@ export default function ClassroomTraining() {
                     width: 16,
                     height: 16,
                     top: center - 8,
-                    backgroundColor: isActive ? "#FF681F" : "rgba(255, 226, 209, 1)",
-                    border: "2px solid #FF681F",
+                    boxSizing: "border-box",
+                    backgroundColor: isActive
+                      ? "rgba(151, 20, 77, 1)"
+                      : "rgba(255, 240, 232, 1)",
+                    border: "1px solid rgba(151, 20, 77, 1)",
                   }}
                 />
               );
@@ -262,7 +262,7 @@ export default function ClassroomTraining() {
                 className={index === 0 ? "" : "mt-6 sm:mt-8 lg:mt-[60px]"}
               >
                 <div className="flex flex-col lg:flex-row gap-6 lg:gap-10 items-stretch">
-                  <div className="order-2 lg:order-1 flex-1 px-4 sm:px-6 lg:px-0 py-6 lg:py-8 max-w-full lg:max-w-[512px]">
+                  <div className="order-2 lg:order-1 w-full px-4 py-6 sm:px-6 lg:w-[467px] lg:max-w-[467px] lg:flex-none lg:px-0 lg:py-8">
                     <div
                       ref={(el) => {
                         badgeRefs.current[index] = el;
@@ -270,16 +270,14 @@ export default function ClassroomTraining() {
                       className="mb-4 inline-flex items-center justify-center"
                       style={{
                         borderRadius: 100,
-                        border: "1px solid rgba(255, 166, 117, 1)",
-                        backgroundColor: "rgba(255, 226, 209, 1)",
-                        padding: "4px 30px",
-                        gap: 10,
+                        backgroundColor: "rgba(151, 20, 77, 1)",
+                        padding: "4px 16px",
                         fontFamily: "Poppins, ui-sans-serif, system-ui, sans-serif",
                         fontWeight: 600,
                         fontSize: 14,
                         lineHeight: "27px",
-                        letterSpacing: "0%",
-                        color: "rgba(255, 104, 31, 1)",
+                        letterSpacing: 0,
+                        color: "rgba(255, 255, 255, 0.8)",
                         textAlign: "center",
                         textTransform: "capitalize",
                       }}
@@ -293,11 +291,11 @@ export default function ClassroomTraining() {
                         fontFamily: "Montserrat, ui-sans-serif, system-ui, sans-serif",
                         fontWeight: 600,
                         fontSize: 18,
-                        lineHeight: "27px",
-                        letterSpacing: "0%",
-                        textAlign: "left",
+                        lineHeight: "100%",
+                        letterSpacing: 0,
+                        textAlign: "justify",
                         textTransform: "none",
-                        color: "#97144D",
+                        color: "rgba(255, 104, 31, 1)",
                       }}
                     >
                       {module.heading}
@@ -309,10 +307,10 @@ export default function ClassroomTraining() {
                         fontFamily: "Montserrat, ui-sans-serif, system-ui, sans-serif",
                         fontWeight: 400,
                         fontSize: 16,
-                        lineHeight: "24px",
-                        letterSpacing: "0%",
-                        textAlign: "left",
-                        color: "#3D3D3D",
+                        lineHeight: "100%",
+                        letterSpacing: 0,
+                        textAlign: "justify",
+                        color: "rgba(35, 31, 32, 0.8)",
                       }}
                     >
                       {module.intro}
@@ -321,13 +319,14 @@ export default function ClassroomTraining() {
                       {module.points.map((point) => (
                         <li
                           key={point}
-                          className="flex items-start gap-2"
+                          className="flex items-start gap-[10px]"
                           style={{
-                            fontFamily: "Montserrat, ui-sans-serif, system-ui, sans-serif",
-                            fontWeight: 500,
-                            fontSize: 15,
-                            lineHeight: "22px",
-                            color: "#1E1E1E",
+                            fontFamily: "Poppins, ui-sans-serif, system-ui, sans-serif",
+                            fontWeight: 400,
+                            fontSize: 14,
+                            lineHeight: "100%",
+                            letterSpacing: 0,
+                            color: "rgba(35, 31, 32, 0.8)",
                           }}
                         >
                           <span
@@ -346,7 +345,7 @@ export default function ClassroomTraining() {
                   </div>
 
                   <div
-                    className="order-1 lg:order-2 classroom-image-mobile overflow-hidden ml-0 lg:ml-auto w-full lg:w-[504px] lg:flex-shrink-0 h-[220px] sm:h-[280px] lg:h-[353px] rounded-none sm:rounded-t-[10px] sm:rounded-b-[10px] lg:rounded-l-[10px] lg:rounded-tr-none lg:rounded-br-none lg:bg-[#E8E8E8]"
+                    className="order-1 lg:order-2 classroom-image-mobile overflow-hidden ml-0 lg:ml-auto w-full lg:w-[504px] lg:flex-shrink-0 h-[220px] sm:h-[280px] lg:h-[353px] rounded-none sm:rounded-[10px] lg:rounded-[10px] lg:bg-[#E8E8E8]"
                   >
                     <img
                       ref={(el) => {
