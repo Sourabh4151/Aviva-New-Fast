@@ -13,3 +13,4 @@ __pycache__/
 # Node
 crack-ed-frontend-redesign/node_modules/
 crack-ed-frontend-redesign/dist/
+crack-ed-backend/venv/
