@@ -29,29 +29,29 @@ export default function Navbar() {
   };
 
   return (
-    <header className="fixed inset-x-0 top-0 z-[100] h-[80.44px] bg-[#971b4f] min-[1100px]:h-[100.44px] min-[1100px]:bg-white">
+    <header className="fixed inset-x-0 top-0 z-[100] h-[56px] bg-white min-[1100px]:h-[100.44px]">
       <svg
         viewBox="0 0 206.99 80.44"
         aria-hidden="true"
-        className="pointer-events-none absolute left-0 top-0 hidden h-[80.44px] w-[206.99px] min-[1100px]:block"
+        className="pointer-events-none absolute left-0 top-0 h-[44.85px] w-[115.4px] min-[1100px]:h-[80.44px] min-[1100px]:w-[206.99px]"
       >
         <path fill="#971b4f" d={HEADER_CURVE} />
       </svg>
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute left-[206px] right-0 top-0 hidden h-[36px] bg-[#971b4f] min-[1100px]:block"
+        className="pointer-events-none absolute left-[114px] right-0 top-0 h-[20px] bg-[#971b4f] min-[1100px]:left-[206px] min-[1100px]:h-[36px]"
       />
       <nav className="relative flex h-full items-center">
         <a
           href="#hero"
           onClick={handleLogoClick}
-          className="flex h-full items-center pl-4 sm:pl-6 min-[1100px]:pl-0"
+          className="flex h-full items-center"
           aria-label="Go to top"
         >
           <img
             src={axisLogo}
             alt="Axis Bank"
-            className="h-[24px] w-auto object-contain min-[1100px]:absolute min-[1100px]:left-[28px] min-[1100px]:top-[40.22px] min-[1100px]:h-[31.28px] min-[1100px]:w-[131px] min-[1100px]:-translate-y-1/2"
+            className="absolute left-[16px] top-[22.4px] h-[17.4px] w-[73px] -translate-y-1/2 object-contain min-[1100px]:left-[28px] min-[1100px]:top-[40.22px] min-[1100px]:h-[31.28px] min-[1100px]:w-[131px]"
           />
         </a>
 
@@ -70,22 +70,22 @@ export default function Navbar() {
         <button
           type="button"
           onClick={() => setMobileOpen((open) => !open)}
-          className="ml-auto flex h-full w-14 items-center justify-center text-white min-[1100px]:hidden"
+          className="absolute right-3 top-[28px] flex h-4 w-6 items-center justify-center text-[#231f20] min-[1100px]:hidden"
           aria-expanded={mobileOpen}
           aria-label={mobileOpen ? "Close menu" : "Open menu"}
         >
           {mobileOpen ? (
-            <span className="text-3xl leading-none">×</span>
+            <span className="text-[20px] leading-none">×</span>
           ) : (
-            <svg className="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden>
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 12h16M4 18h16" />
+            <svg className="h-4 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 16" aria-hidden>
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M2 2h20M2 8h20M2 14h20" />
             </svg>
           )}
         </button>
       </nav>
 
       {mobileOpen && (
-        <div className="flex flex-col gap-3 border-t border-black/10 bg-white px-6 py-4 min-[1100px]:hidden">
+        <div className="absolute left-0 right-0 top-[56px] flex flex-col gap-3 border-t border-black/10 bg-white px-6 py-4 shadow-md min-[1100px]:hidden">
           {LINKS.map((link) => (
             <a
               key={link.href}

@@ -332,7 +332,7 @@ export default function Hero() {
     status.message.includes("already in our system");
 
   return (
-    <section id="hero" className="relative bg-[#fafafa] pt-[80.44px] min-[1100px]:pt-[100.44px] lg:bg-[#231f20]">
+    <section id="hero" className="relative bg-[#fafafa] pt-[56px] min-[1100px]:pt-[100.44px] lg:bg-[#231f20]">
       <div className="hero-container relative z-0 min-h-[640px] w-full overflow-hidden lg:h-[626px] lg:min-h-0">
         <img
           src={heroImage}
