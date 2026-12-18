@@ -1,8 +1,8 @@
 import React, { useEffect, useRef, useState } from "react";
 
 const BROCHURE_SLUG = "axis-quess-fse";
-const BROCHURE_FALLBACK_HREF = "/Samriddhi%20Program.pdf";
-const BROCHURE_FALLBACK_FILENAME = "Samriddhi Program.pdf";
+const BROCHURE_FALLBACK_HREF = "/GoldPro%20Career%20Program.pdf";
+const BROCHURE_FALLBACK_FILENAME = "GoldPro Career Program.pdf";
 const BROCHURE_CATALOG_ORIGIN = (
   import.meta.env.VITE_BROCHURE_CATALOG_URL || "https://crack-ed.com"
 ).replace(/\/$/, "");

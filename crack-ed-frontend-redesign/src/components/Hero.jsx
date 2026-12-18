@@ -410,8 +410,7 @@ export default function Hero() {
                   <button
                     type="button"
                     className="download-brochure-btn"
-                    disabled
-                    aria-disabled="true"
+                    onClick={() => setShowBrochureModal(true)}
                   >
                     Download Brochure
                   </button>
