@@ -286,9 +286,8 @@ export default function ClassroomTraining() {
         <div className="mt-4 flex justify-center lg:justify-start lg:pl-10">
           <button
             type="button"
-            disabled
-            aria-disabled="true"
-            className="inline-flex cursor-not-allowed items-center gap-2.5 rounded-[10px] border border-[#97144d] bg-[#fafafa] px-6 py-4 text-[14px] font-bold text-[#97144d] opacity-50 shadow-[0px_4px_4px_rgba(0,0,0,0.15),0px_1px_1.5px_rgba(0,0,0,0.3)]"
+            onClick={() => setShowBrochureModal(true)}
+            className="inline-flex cursor-pointer items-center gap-2.5 rounded-[10px] border border-[#97144d] bg-[#fafafa] px-6 py-4 text-[14px] font-bold text-[#97144d] shadow-[0px_4px_4px_rgba(0,0,0,0.15),0px_1px_1.5px_rgba(0,0,0,0.3)] transition-colors duration-200 hover:bg-[#ffe7f1]"
           >
             Download Brochure
             <img src={downloadIcon} alt="" className="h-5 w-5" />

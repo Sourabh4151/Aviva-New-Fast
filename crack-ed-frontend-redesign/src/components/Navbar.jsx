@@ -1,10 +1,10 @@
 import React, { useState } from "react";
 import axisLogo from "../assets/figma/axis-logo.png";
 
-// Left block. The bar stays 36px thick, then a long ease drops to the base
-// so the bend stays smooth on desktop and when the same path is scaled on mobile.
+// Left block. Most of the drop is a straight 57.8° edge, with a small
+// round at each end so it still meets the bar and the base smoothly.
 const HEADER_CURVE =
-  "M0 0H232V36C196 36 204 80.44 168 80.44H0Z";
+  "M0 0H211.44V36A14 14 0 0 0 199.60 42.54L179.85 73.90A14 14 0 0 1 168 80.44H0Z";
 
 const LINKS = [
   { href: "#about", label: "About Program" },
@@ -30,15 +30,15 @@ export default function Navbar() {
   return (
     <header className="fixed inset-x-0 top-0 z-[100] h-[56px] bg-white min-[1100px]:h-[100.44px]">
       <svg
-        viewBox="0 0 232 80.44"
+        viewBox="0 0 211.44 80.44"
         aria-hidden="true"
-        className="pointer-events-none absolute left-0 top-0 h-[44.85px] w-[129.4px] min-[1100px]:h-[80.44px] min-[1100px]:w-[232px]"
+        className="pointer-events-none absolute left-0 top-0 h-[44.85px] w-[117.9px] min-[1100px]:h-[80.44px] min-[1100px]:w-[211.44px]"
       >
         <path fill="#971b4f" d={HEADER_CURVE} />
       </svg>
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute left-[128px] right-0 top-0 h-[20px] bg-[#971b4f] min-[1100px]:left-[231px] min-[1100px]:h-[36px]"
+        className="pointer-events-none absolute left-[117px] right-0 top-0 h-[20px] bg-[#971b4f] min-[1100px]:left-[210px] min-[1100px]:h-[36px]"
       />
       <nav className="relative flex h-full items-center">
         <a

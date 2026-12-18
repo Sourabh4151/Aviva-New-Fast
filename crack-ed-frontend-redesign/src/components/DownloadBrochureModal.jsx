@@ -1,8 +1,8 @@
 import React, { useEffect, useRef, useState } from "react";
 
-const BROCHURE_SLUG = "axis-elevate-vrm";
-const BROCHURE_FALLBACK_HREF = "/Elevate%20Banking%20Program.pdf";
-const BROCHURE_FALLBACK_FILENAME = "Elevate Banking Program.pdf";
+const BROCHURE_SLUG = "axis-virtual-relationship-manager";
+const BROCHURE_FALLBACK_HREF = "/Virtual%20Relationship%20Manager%20Program.pdf";
+const BROCHURE_FALLBACK_FILENAME = "Virtual Relationship Manager Program.pdf";
 const BROCHURE_CATALOG_ORIGIN = (
   import.meta.env.VITE_BROCHURE_CATALOG_URL || "https://crack-ed.com"
 ).replace(/\/$/, "");
