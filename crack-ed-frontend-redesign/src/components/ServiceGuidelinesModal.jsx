@@ -101,7 +101,7 @@ export default function ServiceGuidelinesModal({ isOpen, onClose }) {
         <button
           type="button"
           onClick={onClose}
-          className="service-guidelines-modal-close absolute right-4 top-4 sm:right-6 sm:top-6"
+          className="service-guidelines-modal-close absolute right-4 top-6 sm:right-6 sm:top-12"
           aria-label="Close"
         >
           <svg
