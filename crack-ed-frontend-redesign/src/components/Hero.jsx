@@ -332,7 +332,7 @@ export default function Hero() {
     status.message.includes("already in our system");
 
   return (
-    <section id="hero" className="relative bg-[#fafafa] pt-[80.44px] lg:bg-[#231f20]">
+    <section id="hero" className="relative bg-[#fafafa] pt-[80.44px] min-[1100px]:pt-[100.44px] lg:bg-[#231f20]">
       <div className="hero-container relative z-0 min-h-[640px] w-full overflow-hidden lg:h-[626px] lg:min-h-0">
         <img
           src={heroImage}
@@ -388,7 +388,7 @@ export default function Hero() {
 
       {/* Request a Callback form: on mobile it sits below the hero (its own space); on desktop it overlays the hero on the right. z-30 ensures it stays above the hero gradient overlay (z-10) and navbar strip (z-20). */}
       <aside
-        className="hero-form-card relative z-20 mx-4 -mt-8 flex w-auto flex-col justify-between rounded-2xl bg-[#fafafa] p-6 text-[#231f20] shadow-[0px_4px_4px_rgba(0,0,0,0.15),0px_1px_1.5px_rgba(0,0,0,0.3)] sm:mx-auto sm:w-[373px] lg:absolute lg:right-[120px] lg:top-[112px] lg:mx-0 lg:mt-0 lg:w-[373px] lg:px-8 lg:py-6"
+        className="hero-form-card relative z-20 mx-4 -mt-8 flex w-auto flex-col justify-between rounded-2xl bg-[#fafafa] p-6 text-[#231f20] shadow-[0px_4px_4px_rgba(0,0,0,0.15),0px_1px_1.5px_rgba(0,0,0,0.3)] sm:mx-auto sm:w-[373px] lg:absolute lg:right-[120px] lg:mx-0 lg:mt-0 lg:w-[373px] lg:px-8 lg:py-6"
       >
         <div>
           <h3 className="hero-form-title mb-1 text-[18px] font-semibold text-[#97144d]">Apply Now</h3>

@@ -906,6 +906,12 @@ select.hero-select::-ms-expand {
   width: 373px;
 }
 
+@media (min-width: 1100px) {
+  .hero-form-card {
+    top: 132px;
+  }
+}
+
 @media (max-width: 1024px) {
 
   /* Force left content into flow so form stacks below (override .hero-container .left-adjust) */

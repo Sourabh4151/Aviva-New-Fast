@@ -1,9 +1,11 @@
 import React, { useState } from "react";
 import axisLogo from "../assets/figma/axis-logo.png";
 
-// Single 1280×80.44 header shape: purple across the top, left side full height, curve into the white links area.
-const HEADER_PATH =
-  "M0 0H1280V36H210C202.4 38.28 198.55 42.15 195.34 47.25C192.67 51.48 188 80.44 171 80.44H0Z";
+// Left block for a 1440 header. The bar stays 36px thick until the curve,
+// whose steepest tangent is 57.8°. The flat tail is a separate bar so the
+// extra width beyond the 1280 design extends on the right without stretching the curve.
+const HEADER_CURVE =
+  "M0 0H206.99V36C198.99 36 179 80.44 171 80.44H0Z";
 
 const LINKS = [
   { href: "#about", label: "About Program" },
@@ -27,15 +29,18 @@ export default function Navbar() {
   };
 
   return (
-    <header className="fixed inset-x-0 top-0 z-[100] h-[80.44px] bg-[#971b4f] min-[1100px]:bg-white">
+    <header className="fixed inset-x-0 top-0 z-[100] h-[80.44px] bg-[#971b4f] min-[1100px]:h-[100.44px] min-[1100px]:bg-white">
       <svg
-        viewBox="0 0 1280 80.44"
-        preserveAspectRatio="none"
+        viewBox="0 0 206.99 80.44"
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 hidden h-full w-full min-[1100px]:block"
+        className="pointer-events-none absolute left-0 top-0 hidden h-[80.44px] w-[206.99px] min-[1100px]:block"
       >
-        <path fill="#971b4f" d={HEADER_PATH} />
+        <path fill="#971b4f" d={HEADER_CURVE} />
       </svg>
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute left-[206px] right-0 top-0 hidden h-[36px] bg-[#971b4f] min-[1100px]:block"
+      />
       <nav className="relative flex h-full items-center">
         <a
           href="#hero"
@@ -46,16 +51,16 @@ export default function Navbar() {
           <img
             src={axisLogo}
             alt="Axis Bank"
-            className="h-[24px] w-auto object-contain min-[1100px]:absolute min-[1100px]:left-[28px] min-[1100px]:top-1/2 min-[1100px]:h-[31.28px] min-[1100px]:w-[131px] min-[1100px]:-translate-y-1/2"
+            className="h-[24px] w-auto object-contain min-[1100px]:absolute min-[1100px]:left-[28px] min-[1100px]:top-[40.22px] min-[1100px]:h-[31.28px] min-[1100px]:w-[131px] min-[1100px]:-translate-y-1/2"
           />
         </a>
 
-        <div className="hidden h-full min-w-0 flex-1 items-center justify-end gap-6 pr-[120px] min-[1100px]:flex min-[1100px]:pt-[35px]">
+        <div className="absolute right-0 top-0 hidden h-[36px] items-center justify-end gap-6 pr-[120px] min-[1100px]:flex">
           {LINKS.map((link) => (
             <a
               key={link.href}
               href={link.href}
-              className="whitespace-nowrap text-[14px] font-normal leading-[normal] text-[rgba(34,31,32,0.8)] hover:text-[#97144d]"
+              className="whitespace-nowrap text-[14px] font-normal leading-[normal] text-[#fafafa] hover:text-white"
             >
               {link.label}
             </a>
