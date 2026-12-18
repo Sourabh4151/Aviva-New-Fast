@@ -16,7 +16,7 @@ const CAREER_STAGES = [
       "Develop strong relationships and contribute to the company's mission of bridging financial gaps.",
   },
   {
-    title: "Senior Relationship Manager",
+    title: "Assistant Branch Manager",
     description:
       "Take on leadership responsibilities, guiding a team of Relationship Managers.",
   },
@@ -24,11 +24,6 @@ const CAREER_STAGES = [
     title: "Branch Manager",
     description:
       "Oversee multiple teams across branches or regions, ensuring alignment with organizational goals.",
-  },
-  {
-    title: "Area Sales Head/Zonal Head",
-    description:
-      "Lead large-scale operations across a significant geographical area.",
   },
 ];
 
