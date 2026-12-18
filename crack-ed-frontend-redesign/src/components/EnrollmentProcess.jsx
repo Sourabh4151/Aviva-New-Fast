@@ -1,5 +1,6 @@
 import React from "react";
 import enrollmentImage from "../assets/enrollment.png";
+import ServiceGuidelinesModal from "./ServiceGuidelinesModal";
 
 const STEPS = [
   {
@@ -36,6 +37,7 @@ const STEPS = [
 
 export default function EnrollmentProcess() {
   const [hoveredStep, setHoveredStep] = React.useState(null);
+  const [showServiceGuidelines, setShowServiceGuidelines] = React.useState(false);
 
   const handleHoverChange = (stepNumber) => {
     if (typeof window !== "undefined" && window.innerWidth >= 1024) {
@@ -75,12 +77,11 @@ export default function EnrollmentProcess() {
           </p>
         </div>
 
-        {/* Bottom: Image + Steps */}
-        <div className="mt-8 sm:mt-12 flex flex-col lg:flex-row gap-6 lg:gap-8">
-          {/* Left: Image card */}
-          <div className="flex-1 flex justify-start min-w-0">
+        {/* Grid: mobile image → link → steps; desktop steps centered beside image+link column */}
+        <div className="enrollment-process-grid mt-8 sm:mt-12 grid grid-cols-1 gap-6 lg:grid-cols-2 lg:gap-x-8 lg:gap-y-3">
+          <div className="min-w-0 w-full max-w-none lg:max-w-[582px] lg:col-start-1 lg:row-start-1">
             <div
-              className="overflow-hidden bg-black w-full max-w-none lg:max-w-[582px] h-[400px] sm:h-[540px] lg:h-[555px] p-0 sm:p-0 lg:p-6 lg:rounded-[10px] enrollment-image-mobile"
+              className="overflow-hidden bg-black w-full h-[400px] sm:h-[540px] lg:h-[555px] p-0 sm:p-0 lg:p-6 lg:rounded-[10px] enrollment-image-mobile"
             >
               <img
                 src={enrollmentImage}
@@ -90,8 +91,17 @@ export default function EnrollmentProcess() {
             </div>
           </div>
 
-          {/* Right: Steps */}
-          <div className="flex-1 flex flex-col justify-center min-w-0">
+          <div className="min-w-0 lg:col-start-1 lg:row-start-2">
+            <button
+              type="button"
+              className="enrollment-service-guidelines-link enrollment-service-guidelines-link--align-image self-start"
+              onClick={() => setShowServiceGuidelines(true)}
+            >
+              *Service Guidelines &amp; Disclosure
+            </button>
+          </div>
+
+          <div className="flex min-w-0 flex-col justify-center lg:col-start-2 lg:row-start-1 lg:self-center">
             <div className="flex flex-col gap-6 sm:gap-8 max-w-full lg:max-w-[426px]">
               {STEPS.map((step) => (
                 <div
@@ -160,6 +170,10 @@ export default function EnrollmentProcess() {
         </div>
         </div>
       </div>
+      <ServiceGuidelinesModal
+        isOpen={showServiceGuidelines}
+        onClose={() => setShowServiceGuidelines(false)}
+      />
     </section>
   );
 }

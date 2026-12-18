@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;500&family=Montserrat:wght@400;500;600;700&family=Poppins:wght@400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;500;700&family=Montserrat:wght@400;500;600;700&family=Poppins:wght@400;500&display=swap');
 
 @tailwind base;
 @tailwind components;
@@ -878,7 +878,134 @@ button.download-brochure-btn:disabled:active {
   width: 100%;
 }
 
+.enrollment-service-guidelines-link {
+  font-family: 'Poppins', ui-sans-serif, system-ui, sans-serif;
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: rgba(250, 250, 250, 1);
+  text-decoration-line: underline;
+  text-decoration-style: dotted;
+  text-underline-offset: 25%;
+  text-decoration-thickness: 18%;
+  text-align: left;
+  cursor: pointer;
+  background: none;
+  border: none;
+  padding: 0;
+}
 
+.enrollment-service-guidelines-link:hover {
+  color: rgba(250, 250, 250, 0.85);
+}
+
+/* Match full-bleed image offset on small mobile; match lg image inner padding (p-6) on desktop */
+@media (max-width: 639px) {
+  .enrollment-service-guidelines-link--align-image {
+    margin-left: -1rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .enrollment-service-guidelines-link--align-image {
+    margin-left: 1.5rem;
+  }
+}
+
+.service-guidelines-modal {
+  box-sizing: border-box;
+  padding: 24px;
+  border-radius: 12px;
+  border: 1px solid rgba(250, 250, 250, 0.5);
+  background: rgba(0, 0, 0, 1);
+  scrollbar-width: thin;
+  scrollbar-color: rgba(63, 63, 63, 1) rgba(0, 15, 22, 1);
+}
+
+.service-guidelines-modal::-webkit-scrollbar {
+  width: 8px;
+}
+
+.service-guidelines-modal::-webkit-scrollbar-track {
+  background: rgba(0, 15, 22, 1);
+  border-radius: 8px;
+}
+
+.service-guidelines-modal::-webkit-scrollbar-thumb {
+  background: rgba(63, 63, 63, 1);
+  border-radius: 8px;
+  border: 2px solid rgba(0, 15, 22, 1);
+}
+
+.service-guidelines-modal::-webkit-scrollbar-thumb:hover {
+  background: rgba(88, 88, 88, 1);
+}
+
+@media (min-width: 640px) {
+  .service-guidelines-modal {
+    padding: 40px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .service-guidelines-modal {
+    padding: 60px;
+  }
+}
+
+.service-guidelines-modal-close {
+  width: 14px;
+  height: 14px;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgba(3, 149, 218, 1);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  z-index: 2;
+  flex-shrink: 0;
+}
+
+.service-guidelines-modal-close svg {
+  width: 14px;
+  height: 14px;
+  display: block;
+}
+
+.service-guidelines-modal-close:hover {
+  color: rgba(99, 198, 244, 1);
+}
+
+.service-guidelines-section-title {
+  font-family: 'Lato', ui-sans-serif, system-ui, sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: rgba(3, 149, 218, 1);
+}
+
+.service-guidelines-item-title {
+  font-family: 'Lato', ui-sans-serif, system-ui, sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: rgba(250, 250, 250, 1);
+}
+
+.service-guidelines-item-body {
+  font-family: 'Lato', ui-sans-serif, system-ui, sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 20px;
+  letter-spacing: 0%;
+  color: rgba(175, 175, 175, 1);
+}
 
 /* Get OTP button */
 .otp-btn {
