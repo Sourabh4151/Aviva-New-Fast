@@ -41,7 +41,7 @@ export default function ProgramFee() {
             <article className="flex min-w-0 flex-1 flex-col gap-3 rounded-[10px] border border-[#c7222a] bg-[#fff4d9] p-6 lg:min-h-[265px] xl:max-w-[490px]">
               <div>
                 <p className="font-['Anek_Latin',sans-serif] text-[32px] font-semibold leading-8 text-[#c7222a] xl:whitespace-nowrap">
-                  ₹99,000* +
+                  ₹99,000** +
                   <br className="lg:hidden" />
                   <span className="text-[20px] font-semibold leading-8"> Applicable Taxes & Charges</span>
                 </p>
@@ -75,7 +75,12 @@ export default function ProgramFee() {
               <h3 className="font-['Anek_Latin',sans-serif] text-[20px] font-semibold leading-6 text-[#c7222a]">
                 Reimbursement Of Fee:
               </h3>
-              <p className="font-['Anek_Latin',sans-serif] text-[40px] font-semibold leading-none text-[#c7222a]">100%</p>
+              <p className="flex items-start font-['Anek_Latin',sans-serif] text-[40px] font-semibold leading-none text-[#c7222a]">
+                100%
+                <span className="ml-1 mt-[5px] font-['Anek_Latin',sans-serif] text-[16px] font-semibold leading-none tracking-normal text-[rgba(199,34,42,1)]">
+                  *
+                </span>
+              </p>
               <p className="font-['Anek_Latin',sans-serif] text-[16px] font-normal leading-6 text-[rgba(65,64,66,0.9)]">
                 The reimbursement will be shared in the following two tranches
               </p>
@@ -85,7 +90,7 @@ export default function ProgramFee() {
         </div>
 
         <p className="font-['Anek_Latin',sans-serif] text-[14px] font-normal leading-[15px] text-[rgba(65,64,66,0.9)]">
-          *Flexible EMI and education loan assistance available. Terms and conditions apply.
+        **Flexible EMI and education loan assistance available.  * Terms and conditions apply.
         </p>
       </div>
     </section>

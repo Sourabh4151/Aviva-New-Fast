@@ -11,7 +11,7 @@ const ITEMS = [
   },
   {
     icon: ctc,
-    text: "CTC: ₹3.5 LPA + Incentives",
+    text: "CTC: ₹3.5 LPA + Incentives*",
   },
   {
     icon: earn,
@@ -19,7 +19,7 @@ const ITEMS = [
   },
   {
     icon: reimburse,
-    text: "100% Course fee Reimbursement",
+    text: "100% Course fee Reimbursement*",
   },
 ];
 

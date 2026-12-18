@@ -395,7 +395,7 @@ export default function Hero() {
                       </span>
                       <span className="hero-subtitle min-w-0">
                         Join as a Certified Health Insurance Manager and secure a CTC of{" "}
-                        <span className="whitespace-nowrap">₹3.5 LPA + Incentives.</span>
+                        <span className="whitespace-nowrap">₹3.5 LPA + Incentives*</span>
                       </span>
                     </li>
                     <li className="flex min-w-0 items-start gap-2 sm:gap-3">
