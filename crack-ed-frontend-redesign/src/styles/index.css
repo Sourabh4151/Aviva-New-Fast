@@ -948,11 +948,13 @@ button.download-brochure-btn:disabled:active {
   }
 }
 
-/* Keep the face at the same height in the hero at 100% and 90% zoom.
-   90% zoom is a wider viewport, so a fixed % would slide the crop. */
+/* Keep the foreground head below the logo, with space above the hair,
+   at 100% and at 90% zoom. The photo is 1536px wide; the hair starts
+   about 152px down, so the crop follows the scaled photo instead of a
+   fixed viewport fraction. Clamp so the 690px hero stays covered. */
 @media (min-width: 1280px) {
   .hero-photo {
-    background-position: center max(120px - 16.912vw, 690px - 56.25vw);
+    background-position: center min(0px, max(88px - 9.883vw, 690px - 56.25vw));
   }
 }
 

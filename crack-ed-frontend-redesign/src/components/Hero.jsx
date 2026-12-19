@@ -361,7 +361,7 @@ export default function Hero() {
         >
           <div className="hero-container relative max-lg:pb-6">
             {/* Heading: 586×220, gap 8. Logo+badge group is 225×114, gap 16. 32px before the brochure CTA. */}
-            <div className="hero-left-adjust absolute left-[120px] top-[248px] flex w-[586px] max-w-[calc(100%-2rem)] min-w-0 flex-col items-start gap-[32px] text-white left-adjust">
+            <div className="hero-left-adjust absolute left-[120px] top-[272px] flex w-[586px] max-w-[calc(100%-2rem)] min-w-0 flex-col items-start gap-[32px] text-white left-adjust">
               <div className="flex w-full min-w-0 flex-col items-start gap-[12px]">
               <div className="hero-frame-301 flex w-full min-w-0 flex-col items-start gap-[8px]">
                 <div className="flex flex-col items-start gap-[16px]">
