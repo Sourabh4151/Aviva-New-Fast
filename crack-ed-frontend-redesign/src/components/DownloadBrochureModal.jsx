@@ -2,7 +2,7 @@ import React, { useEffect, useRef, useState } from "react";
 
 const BROCHURE_ITEMS = [
   {
-    slug: "hero-rm-online",
+    slug: "hero-rm",
     href: encodeURI("/HHFPP (RM) online.pdf"),
     filename: "HHFPP (RM) online.pdf",
   },
