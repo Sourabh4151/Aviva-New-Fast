@@ -115,7 +115,7 @@ export default function ProgramFee() {
                     color: "rgba(250, 250, 250, 1)",
                   }}
                 >
-                  ₹65,000{" "}
+                  ₹80,000{" "}
                   <span
                     style={{
                       fontWeight: 400,
