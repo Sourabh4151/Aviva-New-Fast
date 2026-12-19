@@ -104,7 +104,7 @@ export default function ProgramFee() {
                     whiteSpace: "normal",
                   }}
                 >
-                  ₹1,50,000
+                  ₹1,20,000
                   <span
                     style={{
                       fontSize: 14,
