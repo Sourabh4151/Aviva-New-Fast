@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from "react";
 
-const BROCHURE_SLUG = "kotak-ro-gold";
+const BROCHURE_SLUG = "aditya-birla-him";
 const BROCHURE_FALLBACK_HREF = "/Kotak%20Gold%20Excellence%20Program.pdf";
 const BROCHURE_FALLBACK_FILENAME = "Kotak Gold Excellence Program.pdf";
 const BROCHURE_CATALOG_ORIGIN = (
