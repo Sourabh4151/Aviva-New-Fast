@@ -88,10 +88,10 @@ export default function TrainingJourney() {
 
   const cardStyle = (active) => ({
     backgroundColor: active ? PEACH : "#FFFFFF",
-    border: `1px solid ${active ? ORANGE : "rgba(255, 104, 31, 0.35)"}`,
+    border: "none",
     padding: 20,
     gap: 16,
-    transition: "background-color 200ms ease, border-color 200ms ease",
+    transition: "background-color 200ms ease",
   });
 
   return (

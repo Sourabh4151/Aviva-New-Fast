@@ -324,7 +324,7 @@ export default function ClassroomTraining() {
                             fontFamily: "Poppins, ui-sans-serif, system-ui, sans-serif",
                             fontWeight: 400,
                             fontSize: 14,
-                            lineHeight: "100%",
+                            lineHeight: "20px",
                             letterSpacing: 0,
                             color: "rgba(35, 31, 32, 0.8)",
                           }}

@@ -915,7 +915,7 @@ button.download-brochure-btn:disabled:active {
 .hero-form-card {
   right: 120px;
   top: 91px;
-  width: 373px;
+  width: 415px;
 }
 
 @media (max-width: 1023px) {
@@ -923,6 +923,28 @@ button.download-brochure-btn:disabled:active {
   .hero-photo {
     background-size: auto 130% !important;
     background-position: 10% 70% !important;
+  }
+}
+
+/* First hero bullet must stay on one line on desktop, clear of the 415px form. */
+@media (min-width: 1280px) {
+  .hero-left-adjust {
+    width: 588px;
+  }
+
+  .hero-subtitle {
+    font-size: 15px;
+    white-space: nowrap;
+  }
+}
+
+@media (min-width: 1320px) {
+  .hero-left-adjust {
+    width: 626px;
+  }
+
+  .hero-subtitle {
+    font-size: 16px;
   }
 }
 
@@ -1133,7 +1155,6 @@ button.download-brochure-btn:disabled:active {
 .admission-strip__track {
   display: flex;
   align-items: center;
-  gap: 10px;
   width: max-content;
   animation: admission-strip-scroll 35s linear infinite;
   will-change: transform;
@@ -1141,6 +1162,7 @@ button.download-brochure-btn:disabled:active {
 
 .admission-strip__item {
   flex-shrink: 0;
+  padding: 0 2.5rem;
   font-family: 'Lato', sans-serif;
   font-weight: 400;
   font-size: 24px;
@@ -1172,12 +1194,20 @@ button.download-brochure-btn:disabled:active {
 }
 
 @media (max-width: 768px) {
+  .admission-strip__item {
+    padding: 0 1.5rem;
+  }
+
   .admission-strip__track {
     animation-duration: 25s;
   }
 }
 
 @media (max-width: 480px) {
+  .admission-strip__item {
+    padding: 0 1rem;
+  }
+
   .admission-strip__track {
     animation-duration: 20s;
   }
