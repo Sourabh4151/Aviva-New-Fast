@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from "react";
 
-const BROCHURE_SLUG = "hero-collection-officer";
+const BROCHURE_SLUG = "hero-ccm";
 const BROCHURE_FALLBACK_HREF = "/Housing%20Finance%20Pragati%20Program.pdf";
 const BROCHURE_FALLBACK_FILENAME = "Housing Finance Pragati Program.pdf";
 const BROCHURE_CATALOG_ORIGIN = (
