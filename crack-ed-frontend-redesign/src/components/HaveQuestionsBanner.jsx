@@ -22,7 +22,7 @@ export default function HaveQuestionsBanner() {
             gap: 32,
             backgroundColor: "#FFFFFF",
             backgroundImage:
-              "linear-gradient(180deg, rgba(151, 20, 77, 0) 0%, rgba(151, 20, 77, 0.1) 100%)",
+              "linear-gradient(180deg, rgba(255, 226, 209, 1) 0%, #FFFFFF 100%)",
           }}
         >
           <div className="flex w-full flex-col items-center" style={{ gap: 9 }}>
