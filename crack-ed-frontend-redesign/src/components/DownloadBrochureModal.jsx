@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from "react";
 
-const BROCHURE_SLUG = "axis-quess-fse";
+const BROCHURE_SLUG = "freecharge-gold-re";
 const BROCHURE_FALLBACK_HREF = "/Samriddhi%20Program.pdf";
 const BROCHURE_FALLBACK_FILENAME = "Samriddhi Program.pdf";
 const BROCHURE_CATALOG_ORIGIN = (
