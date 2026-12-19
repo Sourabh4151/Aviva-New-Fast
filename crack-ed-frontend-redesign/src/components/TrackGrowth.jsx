@@ -90,6 +90,7 @@ export default function TrackGrowth() {
         >
           {ITEMS.map((item) => {
             const active = !isMobile && activeCard === item.key;
+            const showHover = isMobile || active;
             return (
               <div
                 key={item.key}
@@ -107,9 +108,9 @@ export default function TrackGrowth() {
                     transition: "background-color 200ms ease",
                   }}
                 >
-                  <div className="flex flex-col" style={{ gap: 16 }}>
+                  <div className="flex flex-col" style={{ gap: isMobile ? 10 : 16 }}>
                     <img
-                      src={active ? item.iconActive : item.icon}
+                      src={showHover ? item.iconActive : item.icon}
                       alt=""
                       width={56}
                       height={56}
@@ -122,7 +123,7 @@ export default function TrackGrowth() {
                         fontSize: 18,
                         lineHeight: "27px",
                         letterSpacing: 0,
-                        color: active ? ORANGE : TITLE_IDLE,
+                        color: showHover ? ORANGE : TITLE_IDLE,
                         textAlign: "justify",
                         transition: "color 200ms ease",
                       }}

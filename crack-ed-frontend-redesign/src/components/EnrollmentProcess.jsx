@@ -40,9 +40,20 @@ const STEPS = [
 
 export default function EnrollmentProcess() {
   const [hoveredStep, setHoveredStep] = React.useState(null);
+  const [isDesktop, setIsDesktop] = React.useState(false);
+
+  React.useEffect(() => {
+    const checkIsDesktop = () => {
+      setIsDesktop(window.innerWidth >= 1024);
+    };
+
+    checkIsDesktop();
+    window.addEventListener("resize", checkIsDesktop);
+    return () => window.removeEventListener("resize", checkIsDesktop);
+  }, []);
 
   const handleHoverChange = (stepNumber) => {
-    if (typeof window !== "undefined" && window.innerWidth >= 1024) {
+    if (isDesktop) {
       setHoveredStep(stepNumber);
     }
   };
@@ -109,7 +120,7 @@ export default function EnrollmentProcess() {
                       className="text-[18px] font-semibold leading-[27px] tracking-normal"
                       style={{
                         fontFamily: FONT,
-                        color: isHovered ? accentColor : restingColor,
+                        color: !isDesktop || isHovered ? accentColor : restingColor,
                         textAlign: "justify",
                       }}
                     >
