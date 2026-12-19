@@ -1,5 +1,4 @@
-
-name: Deploy Axis Gold RE
+name: Deploy Freecharge Gold RE
 
 on:
   push:
@@ -11,11 +10,11 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Deploy Axis Gold RE
+      - name: Deploy Freecharge Gold RE
         uses: appleboy/ssh-action@v1.2.2
         with:
           host: ${{ secrets.SERVER_HOST }}
           username: ${{ secrets.SERVER_USER }}
           key: ${{ secrets.SERVER_SSH_KEY }}
           script: |
-            /srv/deploy/deploy-axis-gold-re.sh
+            /srv/deploy/deploy-freecharge-gold-re.sh
