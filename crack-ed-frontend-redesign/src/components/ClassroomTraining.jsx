@@ -364,8 +364,7 @@ export default function ClassroomTraining() {
                     <button
                       type="button"
                       className="download-brochure-btn"
-                      disabled
-                      aria-disabled="true"
+                      onClick={() => setShowBrochureModal(true)}
                     >
                       Download Brochure
                     </button>
