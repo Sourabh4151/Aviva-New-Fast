@@ -178,7 +178,7 @@ export default function TrainingJourney() {
               </div>
 
               <div
-                className="flex flex-wrap gap-y-2 text-xs tracking-[0.16em]"
+                className="flex flex-wrap gap-x-20 gap-y-2 text-xs tracking-[0.16em]"
                 style={{ marginTop: 6 }}
               >
                 <div>
@@ -193,7 +193,6 @@ export default function TrainingJourney() {
                   >
                     DURATION
                   </div>
-                  <div style={{ marginTop: 0 }} />
                   <div
                     style={{
                       ...DURATION_VALUE,
@@ -203,7 +202,31 @@ export default function TrainingJourney() {
                         : DURATION_VALUE_COLOR_INACTIVE,
                     }}
                   >
-                    1 Month
+                    1 month
+                  </div>
+                </div>
+                <div>
+                  <div
+                    style={{
+                      ...DURATION_LABEL,
+                      textAlign: isMobile ? "left" : "justify",
+                      color: classroomVisualActive
+                        ? DURATION_LABEL_COLOR_ACTIVE
+                        : DURATION_LABEL_COLOR_INACTIVE,
+                    }}
+                  >
+                    STIPEND
+                  </div>
+                  <div
+                    style={{
+                      ...DURATION_VALUE,
+                      textAlign: isMobile ? "left" : "justify",
+                      color: classroomVisualActive
+                        ? DURATION_VALUE_COLOR_ACTIVE
+                        : DURATION_VALUE_COLOR_INACTIVE,
+                    }}
+                  >
+                    ₹5,000/-
                   </div>
                 </div>
               </div>
