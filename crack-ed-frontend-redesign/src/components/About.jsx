@@ -15,8 +15,8 @@ export default function About() {
         </div>
 
         <div
-          className="about-body flex w-full flex-col gap-4 text-justify text-[18px] font-normal leading-[32px] tracking-normal text-[rgba(35,31,32,1)]"
-          style={{ fontFamily: "Montserrat, sans-serif" }}
+          className="about-body flex w-full flex-col gap-4 text-justify text-[16px] font-normal leading-[24px] tracking-normal text-[rgba(87,87,87,1)]"
+          style={{ fontFamily: "Source Sans 3, sans-serif", fontWeight: 400 }}
         >
           <p>
             India's financial services sector plays a key role in making credit more accessible to individuals and small businesses. FreechargeBiz by Axis Bank supports these financial needs through lending solutions that help customers unlock the value of their gold assets.

@@ -42,7 +42,7 @@ export default function ProgramFee() {
             >
               * Flexible EMI and Education Loan Financing Options available
               <br />
-              * Candidates who clear initial screening are required to pay a{" "}
+              • Candidates who clear initial screening are required to pay a{" "}
               <span style={{ fontWeight: 600 }}>
                 non-refundable enrolment fee of ₹2,360
               </span>{" "}
@@ -122,29 +122,43 @@ export default function ProgramFee() {
                 </p>
 
                 <div className="flex flex-col" style={{ gap: 10 }}>
-                  {INCLUDES.map((item) => (
+                  {INCLUDES.map((item, index) => (
                     <div key={item} className="flex items-start" style={{ gap: 10 }}>
-                      <span
-                        className="flex shrink-0 items-center justify-center"
-                        style={{
-                          width: 16,
-                          height: 16,
-                          marginTop: 2,
-                          borderRadius: 100,
-                          backgroundColor: "#FF681F",
-                        }}
-                        aria-hidden="true"
-                      >
-                        <svg width="10" height="8" viewBox="0 0 10 8" fill="none">
-                          <path
-                            d="M1 4.1L3.4 6.5L9 1"
-                            stroke="#FFFFFF"
-                            strokeWidth="1.6"
-                            strokeLinecap="round"
-                            strokeLinejoin="round"
-                          />
-                        </svg>
-                      </span>
+                      {index === 1 ? (
+                        <span
+                          className="flex shrink-0 items-center justify-center"
+                          style={{
+                            width: 16,
+                            height: 16,
+                            marginTop: 2,
+                            borderRadius: 100,
+                            backgroundColor: "#FF681F",
+                          }}
+                          aria-hidden="true"
+                        />
+                      ) : (
+                        <span
+                          className="flex shrink-0 items-center justify-center"
+                          style={{
+                            width: 16,
+                            height: 16,
+                            marginTop: 2,
+                            borderRadius: 100,
+                            backgroundColor: "#FF681F",
+                          }}
+                          aria-hidden="true"
+                        >
+                          <svg width="10" height="8" viewBox="0 0 10 8" fill="none">
+                            <path
+                              d="M1 4.1L3.4 6.5L9 1"
+                              stroke="#FFFFFF"
+                              strokeWidth="1.6"
+                              strokeLinecap="round"
+                              strokeLinejoin="round"
+                            />
+                          </svg>
+                        </span>
+                      )}
                       <p
                         className="program-fee-list-text flex min-w-0 flex-1 items-center"
                         style={{

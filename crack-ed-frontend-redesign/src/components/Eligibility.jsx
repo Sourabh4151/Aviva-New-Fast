@@ -55,7 +55,7 @@ export default function Eligibility() {
                 lineHeight: "21px",
                 letterSpacing: 0,
                 color: "rgba(151, 20, 77, 1)",
-                textTransform: "uppercase",
+                textTransform: "titlecase",
                 textAlign: "justify",
               }}
             >

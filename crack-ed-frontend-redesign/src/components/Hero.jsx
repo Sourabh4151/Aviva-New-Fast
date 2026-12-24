@@ -378,8 +378,8 @@ export default function Hero() {
                   </div>
                 </div>
                 <h1
-                  className="hero-title w-full text-[40px] font-semibold leading-[100%] tracking-[0em] text-[rgba(250,250,250,1)] lg:flex lg:h-[98px] lg:flex-col lg:justify-center"
-                  style={{ fontFamily: "Montserrat, sans-serif" }}
+                  className="hero-title w-full text-[40px] font-semibold leading-[52px] tracking-[0em] text-[rgba(255,255,255,1)] lg:flex lg:h-[98px] lg:flex-col lg:justify-center"
+                  style={{ fontFamily: "Source Sans 3, sans-serif", fontWeight: 600 }}
                 >
                   <span className="lg:block">Start your career in Gold</span>{" "}
                   <span className="lg:block">Loan Banking</span>
@@ -391,8 +391,8 @@ export default function Hero() {
                       <img src={tickSvg} alt="" className="hero-tick-icon" />
                     </span>
                     <span
-                      className="hero-subtitle text-[16px] max-lg:text-[14px] font-normal leading-[1.55] tracking-[0em] max-lg:leading-[1.52] xl:whitespace-nowrap"
-                      style={{ fontFamily: "Poppins, sans-serif" }}
+                      className="hero-subtitle text-[14px] font-medium leading-[100%] tracking-[0em] xl:whitespace-nowrap text-[rgba(255,255,255,1)]"
+                      style={{ fontFamily: "Source Sans 3, sans-serif", fontWeight: 500 }}
                     >
                       Join as a Gold Loan Relationship Executive with a CTC of ₹3 LPA + Incentive
                     </span>
@@ -402,8 +402,8 @@ export default function Hero() {
                       <img src={tickSvg} alt="" className="hero-tick-icon" />
                     </span>
                     <span
-                      className="text-[16px] font-normal leading-[1.55] tracking-[0em] text-[rgba(250,250,250,1)] max-lg:leading-[1.52]"
-                      style={{ fontFamily: "Poppins, sans-serif" }}
+                      className="text-[14px] font-medium leading-[100%] tracking-[0em] text-[rgba(255,255,255,1)]"
+                      style={{ fontFamily: "Source Sans 3, sans-serif", fontWeight: 500 }}
                     >
                       One month online program
                     </span>

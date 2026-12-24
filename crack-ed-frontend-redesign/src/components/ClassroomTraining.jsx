@@ -273,11 +273,11 @@ export default function ClassroomTraining() {
                         backgroundColor: "rgba(151, 20, 77, 1)",
                         padding: "4px 16px",
                         fontFamily: "Poppins, ui-sans-serif, system-ui, sans-serif",
-                        fontWeight: 600,
+                        fontWeight: 700,
                         fontSize: 14,
                         lineHeight: "27px",
                         letterSpacing: 0,
-                        color: "rgba(255, 255, 255, 0.8)",
+                        color: "#FFFFFF",
                         textAlign: "center",
                         textTransform: "capitalize",
                       }}

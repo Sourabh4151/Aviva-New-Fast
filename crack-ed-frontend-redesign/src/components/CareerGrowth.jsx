@@ -595,7 +595,7 @@ export default function CareerGrowth() {
                   ref={alignBottomDot ? lastFeatureRef : null}
                   className="flex items-center gap-3 sm:gap-4 py-2.5 sm:py-3 pr-3 sm:pr-4"
                 >
-                  <span className="flex h-12 w-12 sm:h-14 sm:w-14 flex-shrink-0 items-center justify-center rounded-[12px] bg-[#FFF0E8]">
+                  <span className="flex h-12 w-12 sm:h-14 sm:w-14 flex-shrink-0 items-center justify-center rounded-[12px] bg-[rgba(254,240,245,1)]">
                     <img
                       src={icon}
                       alt=""

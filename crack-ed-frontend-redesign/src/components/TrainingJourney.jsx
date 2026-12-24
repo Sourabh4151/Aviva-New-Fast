@@ -11,8 +11,8 @@ const POPPINS = "Poppins, sans-serif";
 const ORANGE = "#FF681F";
 const PEACH = "#FFF0E8";
 const TEXT = "rgba(36, 36, 36, 0.8)";
-const TEXT_SOFT = "rgba(36, 36, 36, 0.6)";
-const PINK = "rgba(212, 69, 131, 1)";
+const TEXT_SOFT = "rgba(237, 17, 100, 1)";
+const PINK = "rgba(237, 17, 100, 1)";
 const LABEL = "#8A817A";
 
 const metaLabel = (active) => ({

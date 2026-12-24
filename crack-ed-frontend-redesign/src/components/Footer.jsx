@@ -19,7 +19,7 @@ export default function Footer() {
   }, []);
 
   return (
-    <footer className="bg-[#FAFAFA]">
+    <footer className="bg-[#F6F6F6]">
       <div className="mx-auto w-full max-w-[1280px] px-6 py-8 lg:px-[120px] lg:py-[48px]">
         <div className="hidden w-full border-t border-[#1E1E1E]/10 lg:block" />
         <div className="flex flex-col gap-3 pt-0 lg:flex-row lg:items-center lg:justify-between lg:pt-6">
