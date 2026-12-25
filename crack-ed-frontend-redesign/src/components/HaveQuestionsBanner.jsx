@@ -14,7 +14,7 @@ export default function HaveQuestionsBanner() {
 
   return (
     <section className="relative overflow-hidden bg-[#FAFAFA] text-[#1E1E1E]">
-      <div className="relative z-10 mx-auto px-section py-10 lg:px-[120px] lg:py-[40px]">
+      <div className="relative z-10 mx-auto px-4 px-section py-10 lg:px-[120px] lg:py-[40px]">
         <div
           className="mx-auto flex w-full max-w-[1040px] flex-col items-center rounded-[16px] text-center"
           style={{
