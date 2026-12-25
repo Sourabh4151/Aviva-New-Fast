@@ -27,7 +27,7 @@ export default function HaveQuestionsBanner() {
         >
           <div className="flex w-full flex-col items-center" style={{ gap: 9 }}>
             <p
-              className="callback-banner-title flex w-full items-center justify-center"
+              className="callback-banner-title flex w-full items-center justify-center px-4 lg:px-0"
               style={{
                 fontFamily: montserrat,
                 fontWeight: 600,
@@ -41,8 +41,9 @@ export default function HaveQuestionsBanner() {
             >
               Your banking career is waiting for you..
             </p>
+
             <p
-              className="callback-banner-subtitle flex w-full items-center justify-center"
+              className="callback-banner-subtitle flex w-full items-center justify-center px-4 lg:px-0"
               style={{
                 fontFamily: montserrat,
                 fontWeight: 400,
