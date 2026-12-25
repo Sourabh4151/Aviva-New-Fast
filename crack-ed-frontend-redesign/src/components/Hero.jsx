@@ -427,6 +427,7 @@ export default function Hero() {
 
       {/* Request a Callback form: on mobile it sits below the hero (its own space); on desktop it overlays the hero on the right. z-30 ensures it stays above the hero gradient overlay (z-10) and navbar strip (z-20). */}
       <aside
+        id="callback-form"
         className="hero-form-card max-lg:relative max-lg:mx-4 max-lg:mt-0 max-lg:max-w-[calc(100%-2rem)] lg:absolute lg:right-[120px] lg:top-[91px] lg:z-30 w-full lg:w-[415px] lg:max-w-[415px] rounded-[16px] p-[24px] flex flex-col gap-[24px] text-[#1E1E1E] shadow-[0_16px_40px_rgba(0,0,0,0.16)]"
         style={{
           backgroundColor: "rgba(250, 250, 250, 1)",

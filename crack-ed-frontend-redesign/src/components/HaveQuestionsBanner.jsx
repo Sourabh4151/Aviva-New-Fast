@@ -4,11 +4,16 @@ const montserrat =
   "Montserrat, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif";
 
 export default function HaveQuestionsBanner() {
-  const scrollToHero = () => {
+  const scrollToCallbackForm = () => {
     if (typeof document === "undefined") return;
-    const heroSection = document.getElementById("hero");
-    if (heroSection) {
-      heroSection.scrollIntoView({ behavior: "smooth", block: "start" });
+
+    const callbackForm = document.getElementById("callback-form");
+
+    if (callbackForm) {
+      callbackForm.scrollIntoView({
+        behavior: "smooth",
+        block: "center",
+      });
     }
   };
 
@@ -61,7 +66,7 @@ export default function HaveQuestionsBanner() {
 
           <button
             type="button"
-            onClick={scrollToHero}
+            onClick={scrollToCallbackForm}
             className="inline-flex cursor-pointer items-center justify-center border border-[rgba(255,104,31,1)] bg-[rgba(255,104,31,1)] transition-colors hover:border-[rgba(230,82,15,1)] hover:bg-[rgba(230,82,15,1)]"
             style={{
               boxSizing: "border-box",
