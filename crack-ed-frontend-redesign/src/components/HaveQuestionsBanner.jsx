@@ -5,16 +5,19 @@ const montserrat =
 
 export default function HaveQuestionsBanner() {
   const scrollToCallbackForm = () => {
-    if (typeof document === "undefined") return;
-
     const callbackForm = document.getElementById("callback-form");
 
-    if (callbackForm) {
-      callbackForm.scrollIntoView({
-        behavior: "smooth",
-        block: "center",
-      });
+    if (!callbackForm) {
+      console.warn("Callback form not found");
+      return;
     }
+
+    const isMobile = window.matchMedia("(max-width: 1023px)").matches;
+
+    callbackForm.scrollIntoView({
+      behavior: "smooth",
+      block: isMobile ? "start" : "center",
+    });
   };
 
   return (
