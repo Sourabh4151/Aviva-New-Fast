@@ -135,7 +135,17 @@ export default function ProgramFee() {
                             backgroundColor: "#FF681F",
                           }}
                           aria-hidden="true"
-                        />
+                        >
+                          <svg width="10" height="8" viewBox="0 0 10 8" fill="none">
+                            <path
+                              d="M1 4.1L3.4 6.5L9 1"
+                              stroke="#FFFFFF"
+                              strokeWidth="1.6"
+                              strokeLinecap="round"
+                              strokeLinejoin="round"
+                            />
+                          </svg>
+                        </span>
                       ) : (
                         <span
                           className="flex shrink-0 items-center justify-center"
