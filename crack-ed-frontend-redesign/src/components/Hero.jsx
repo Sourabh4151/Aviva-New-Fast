@@ -372,7 +372,7 @@ export default function Hero() {
                     />
                     <div
                       className="hero-badge inline-flex w-auto items-center justify-center self-start whitespace-nowrap rounded-[100px] border border-[#FF681F] bg-[#FFF0E8] px-[24px] py-[15px] text-center text-[14px] font-semibold leading-[100%] tracking-[0em] text-[#97144D]"
-                      style={{ fontFamily: "Montserrat, sans-serif" }}
+                      style={{ fontFamily: "Source Sans 3, sans-serif" }}
                     >
                       GoldPro Career Program
                     </div>
@@ -436,13 +436,13 @@ export default function Hero() {
         <div>
           <h3
             className="hero-form-title text-[18px] font-semibold leading-[28px] tracking-[0em] text-[#FF681F]"
-            style={{ fontFamily: "Montserrat, sans-serif" }}
+            style={{ fontFamily: "Source Sans 3, sans-serif" }}
           >
             Apply Now
           </h3>
           <p
             className="hero-form-subtitle mt-[2px] text-[14px] font-normal leading-[21px] text-[#6B6560]"
-            style={{ fontFamily: "Montserrat, sans-serif" }}
+            style={{ fontFamily: "Source Sans 3, sans-serif" }}
           >
             GoldPro Career Program
           </p>

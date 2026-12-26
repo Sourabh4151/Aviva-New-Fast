@@ -9,7 +9,7 @@ export default function About() {
       <div className="mx-auto flex w-full max-w-[1040px] flex-col items-start gap-4 px-section py-section lg:px-0 lg:pt-[110px] lg:pb-[110px]">
         <div
           className="about-pill inline-flex h-[35px] items-center justify-center gap-[10px] rounded-[100px] bg-[rgba(255,104,31,1)] px-[30px] py-1 text-center text-[14px] font-medium leading-[27px] tracking-normal text-white"
-          style={{ fontFamily: "Poppins, sans-serif" }}
+          style={{ fontFamily: "Source Sans 3, sans-serif" }}
         >
           About The Program
         </div>

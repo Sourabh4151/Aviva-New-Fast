@@ -7,13 +7,13 @@ import reviewIcon from "../assets/track-review.svg";
 import reviewActiveIcon from "../assets/track-review-active.svg";
 
 const FONT =
-  "Montserrat, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif";
-const POPPINS = "Poppins, sans-serif";
+  "Source Sans 3, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif";
+const POPPINS = "Source Sans 3, sans-serif";
 
 const ORANGE = "rgba(255, 104, 31, 1)";
 const PEACH = "rgba(255, 240, 232, 1)";
 const TITLE_IDLE = "rgba(36, 36, 36, 0.8)";
-const BODY = "rgba(35, 31, 32, 0.8)";
+const BODY = "#575757";
 const CARD_IDLE = "#F6F6F6";
 
 const ITEMS = [

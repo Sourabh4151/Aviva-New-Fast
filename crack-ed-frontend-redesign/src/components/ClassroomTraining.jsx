@@ -177,7 +177,7 @@ export default function ClassroomTraining() {
         <div>
           <div
             className="classroom-pill inline-flex h-[35px] items-center justify-center gap-[10px] rounded-[100px] bg-[rgba(255,104,31,1)] px-[30px] py-1 text-center text-[14px] font-medium leading-[27px] tracking-normal text-white"
-            style={{ fontFamily: "Poppins, sans-serif" }}
+            style={{ fontFamily: "Source Sans 3, sans-serif" }}
           >
             Classroom Training
           </div>
@@ -185,7 +185,7 @@ export default function ClassroomTraining() {
           <p
             className="classroom-subtitle mt-3 w-full sm:mt-4"
             style={{
-              fontFamily: "Montserrat, ui-sans-serif, system-ui, sans-serif",
+              fontFamily: "Source Sans 3, ui-sans-serif, system-ui, sans-serif",
               fontWeight: 600,
               fontSize: 24,
               lineHeight: "31.2px",
@@ -272,7 +272,7 @@ export default function ClassroomTraining() {
                         borderRadius: 100,
                         backgroundColor: "rgba(151, 20, 77, 1)",
                         padding: "4px 16px",
-                        fontFamily: "Poppins, ui-sans-serif, system-ui, sans-serif",
+                        fontFamily: "Source Sans 3, ui-sans-serif, system-ui, sans-serif",
                         fontWeight: 700,
                         fontSize: 14,
                         lineHeight: "27px",
@@ -288,7 +288,7 @@ export default function ClassroomTraining() {
                     <h3
                       className="classroom-module-heading"
                       style={{
-                        fontFamily: "Montserrat, ui-sans-serif, system-ui, sans-serif",
+                        fontFamily: "Source Sans 3, ui-sans-serif, system-ui, sans-serif",
                         fontWeight: 600,
                         fontSize: 18,
                         lineHeight: "100%",
@@ -304,13 +304,13 @@ export default function ClassroomTraining() {
                     <p
                       className="classroom-module-body mt-3"
                       style={{
-                        fontFamily: "Montserrat, ui-sans-serif, system-ui, sans-serif",
+                        fontFamily: "Source Sans 3, ui-sans-serif, system-ui, sans-serif",
                         fontWeight: 400,
                         fontSize: 16,
-                        lineHeight: "100%",
+                        lineHeight: "24px",
                         letterSpacing: 0,
                         textAlign: "justify",
-                        color: "rgba(35, 31, 32, 0.8)",
+                        color: "#575757",
                       }}
                     >
                       {module.intro}
@@ -321,12 +321,12 @@ export default function ClassroomTraining() {
                           key={point}
                           className="flex items-start gap-[10px]"
                           style={{
-                            fontFamily: "Poppins, ui-sans-serif, system-ui, sans-serif",
+                            fontFamily: "Source Sans 3, ui-sans-serif, system-ui, sans-serif",
                             fontWeight: 400,
                             fontSize: 14,
                             lineHeight: "20px",
                             letterSpacing: 0,
-                            color: "rgba(35, 31, 32, 0.8)",
+                            color: "#575757",
                           }}
                         >
                           <span

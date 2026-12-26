@@ -1,7 +1,7 @@
 import React from "react";
 
 const montserrat =
-  "Montserrat, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif";
+  "Source Sans 3, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif";
 
 export default function HaveQuestionsBanner() {
   const scrollToCallbackForm = () => {

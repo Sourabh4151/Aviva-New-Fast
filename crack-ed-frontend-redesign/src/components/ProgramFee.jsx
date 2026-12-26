@@ -1,11 +1,11 @@
 import React from "react";
 
 const montserrat =
-  "Montserrat, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif";
+  "Source Sans 3, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif";
 const poppins =
-  "Poppins, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif";
+  "Source Sans 3, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif";
 const anekLatin =
-  "'Anek Latin', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif";
+  "Source Sans 3, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif";
 
 const INCLUDES = [
   "Comprehensive training & placement support",
@@ -37,7 +37,7 @@ export default function ProgramFee() {
             </p>
 
             <p
-              className="program-fee-note w-full text-[12px] font-normal leading-[20px] tracking-normal text-[rgba(35,31,32,0.8)]"
+              className="program-fee-note w-full text-[12px] font-normal leading-[20px] tracking-normal text-[rgba(87,87,87,1)]"
               style={{ fontFamily: poppins }}
             >
               * Flexible EMI and Education Loan Financing Options available
@@ -87,18 +87,19 @@ export default function ProgramFee() {
                     fontSize: 32,
                     lineHeight: "48px",
                     letterSpacing: 0,
-                    color: "rgba(35, 31, 32, 1)",
+                    color: "rgba(36, 36, 36, 1)",
                   }}
                 >
-                  <span style={{ fontSize: 32, lineHeight: "48px", fontWeight: 600 }}>
+                  <span style={{ fontFamily: montserrat, fontSize: 32, lineHeight: "48px", fontWeight: 600 }}>
                     ₹70,000
                   </span>
                   <span
                     style={{
+                      fontFamily: montserrat,
                       fontSize: 18,
                       lineHeight: "48px",
                       fontWeight: 600,
-                      color: "rgba(35, 31, 32, 1)",
+                      color: "rgba(36, 36, 36, 1)",
                     }}
                   >
                     (Inclusive of all taxes)
@@ -177,7 +178,7 @@ export default function ProgramFee() {
                           fontSize: 14,
                           lineHeight: "100%",
                           height: 21,
-                          color: "rgba(35, 31, 32, 0.8)",
+                          color: "#575757",
                         }}
                       >
                         {item}

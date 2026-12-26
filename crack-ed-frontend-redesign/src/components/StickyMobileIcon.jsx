@@ -64,7 +64,7 @@ export default function StickyMobileIcon() {
             <div className="flex flex-col items-center gap-1">
               <p
                 style={{
-                  fontFamily: "Montserrat, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
+                  fontFamily: "Source Sans 3, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
                   fontWeight: 600,
                   fontSize: "16px",
                   lineHeight: "24px",
@@ -75,7 +75,7 @@ export default function StickyMobileIcon() {
               </p>
               <p
                 style={{
-                  fontFamily: "Poppins, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
+                  fontFamily: "Source Sans 3, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
                   fontWeight: 400,
                   fontSize: "12px",
                   lineHeight: "18px",
@@ -96,7 +96,7 @@ export default function StickyMobileIcon() {
               </svg>
               <span
                 style={{
-                  fontFamily: "Montserrat, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
+                  fontFamily: "Source Sans 3, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
                   fontWeight: 600,
                   fontSize: "14px",
                   color: "#1E1E1E",
@@ -111,7 +111,7 @@ export default function StickyMobileIcon() {
               onClick={handleCallClick}
               className="w-full cursor-pointer rounded-[10px] bg-[#FF681F] transition-colors duration-200 hover:bg-[rgba(230,82,15,1)] active:scale-[0.98]"
               style={{
-                fontFamily: "Montserrat, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
+                fontFamily: "Source Sans 3, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
                 fontWeight: 600,
                 fontSize: "14px",
                 lineHeight: "100%",

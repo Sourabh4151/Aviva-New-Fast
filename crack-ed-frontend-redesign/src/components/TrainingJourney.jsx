@@ -5,8 +5,8 @@ import card2 from "../assets/card2.svg";
 import card2hover from "../assets/card2hover.svg";
 
 const FONT =
-  "Montserrat, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif";
-const POPPINS = "Poppins, sans-serif";
+  "Source Sans 3, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif";
+const POPPINS = "Source Sans 3, sans-serif";
 
 const ORANGE = "#FF681F";
 const PEACH = "#FFF0E8";
@@ -27,14 +27,15 @@ const metaLabel = (active) => ({
   transition: "color 200ms ease",
 });
 
-const metaValue = {
+const metaValue = (active) => ({
   fontFamily: FONT,
   fontWeight: 400,
   fontSize: 14,
   lineHeight: "21px",
   letterSpacing: 0,
-  color: TEXT,
-};
+  color: active ? "#575757" : TEXT,
+  transition: "color 200ms ease",
+});
 
 const cardTitle = (active) => ({
   fontFamily: FONT,
@@ -47,25 +48,27 @@ const cardTitle = (active) => ({
   transition: "color 200ms ease",
 });
 
-const cardBody = {
+const cardBody = (active) => ({
   fontFamily: FONT,
   fontWeight: 400,
   fontSize: 14,
-  lineHeight: "21px",
+  lineHeight: "20px",
   letterSpacing: 0,
   textAlign: "justify",
-  color: TEXT,
-};
+  color: active ? "#575757" : TEXT,
+  transition: "color 200ms ease",
+});
 
-const retentionValue = {
+const retentionValue = (active) => ({
   fontFamily: FONT,
   fontWeight: 400,
   fontSize: 16,
   lineHeight: "24px",
   letterSpacing: 0,
   textAlign: "justify",
-  color: TEXT,
-};
+  color: active ? "#575757" : TEXT,
+  transition: "color 200ms ease",
+});
 
 export default function TrainingJourney() {
   const [activeCard, setActiveCard] = useState("classroom");
@@ -135,18 +138,18 @@ export default function TrainingJourney() {
             />
             <div>
               <h3 style={cardTitle(classroomActive)}>Classroom Training</h3>
-              <p style={{ ...cardBody, marginTop: isMobile ? 10 : 8 }}>
+              <p style={{ ...cardBody(classroomActive), marginTop: isMobile ? 10 : 8 }}>
                 Build strong role fundamentals through structured, instructor-led sessions focused on practical knowledge and real-world scenarios.
               </p>
             </div>
             <div className={`mt-auto grid grid-cols-2 gap-2 ${isMobile ? "" : "pt-2"}`}>
               <div>
                 <div style={metaLabel(classroomActive)}>Duration</div>
-                <div style={metaValue}>One Month</div>
+                <div style={metaValue(classroomActive)}>One Month</div>
               </div>
               <div>
                 <div style={metaLabel(classroomActive)}>Mode</div>
-                <div style={metaValue}>Online</div>
+                <div style={metaValue(classroomActive)}>Online</div>
               </div>
             </div>
             <div
@@ -168,13 +171,13 @@ export default function TrainingJourney() {
             />
             <div>
               <h3 style={cardTitle(placementActive)}>Placement</h3>
-              <p style={{ ...cardBody, marginTop: isMobile ? 10 : 8 }}>
+              <p style={{ ...cardBody(placementActive), marginTop: isMobile ? 10 : 8 }}>
                 Apply your learning on the job while handling customers, understanding their needs, recommending suitable financial solutions, and driving business outcomes.
               </p>
             </div>
             <div className={isMobile ? "mt-auto" : "mt-auto pt-2"}>
               <div style={metaLabel(placementActive)}>Retention Bonus</div>
-              <div style={retentionValue}>
+              <div style={retentionValue(placementActive)}>
                 ₹35,000 after completion of 1st and 2nd year* on the job.
               </div>
             </div>
@@ -189,7 +192,7 @@ export default function TrainingJourney() {
             fontSize: 12,
             lineHeight: isMobile ? "21px" : "18px",
             textAlign: isMobile ? "justify" : "left",
-            color: isMobile ? "rgba(35, 31, 32, 0.8)" : LABEL,
+            color: "#575757",
           }}
         >
           * Retention Bonus is subject to final confirmation and applicable terms.

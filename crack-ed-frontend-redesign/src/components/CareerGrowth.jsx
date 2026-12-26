@@ -554,7 +554,7 @@ export default function CareerGrowth() {
             <div
               ref={careerGrowthTagRef}
               className="career-growth-tag inline-flex h-[35px] items-center justify-center gap-[10px] rounded-[100px] bg-[rgba(255,104,31,1)] px-[30px] py-1 text-center text-[14px] font-medium leading-[27px] tracking-normal text-white"
-              style={{ fontFamily: "Poppins, sans-serif" }}
+              style={{ fontFamily: "Source Sans 3, sans-serif" }}
             >
               Career Growth
             </div>
@@ -562,13 +562,13 @@ export default function CareerGrowth() {
             <div className="mt-3 sm:mt-4">
               <p
                 className="career-growth-subtitle w-full text-justify text-[24px] font-semibold leading-[31.2px] tracking-normal text-[rgba(35,31,32,1)]"
-                style={{ fontFamily: "Montserrat, sans-serif" }}
+                style={{ fontFamily: "Source Sans 3, sans-serif" }}
               >
                 From your first banking role to bigger opportunities.
               </p>
               <p
-                className="career-growth-body mt-3 w-full text-justify text-[16px] font-normal leading-[24px] tracking-normal text-[rgba(35,31,32,1)] sm:mt-4"
-                style={{ fontFamily: "Montserrat, sans-serif" }}
+                className="career-growth-body mt-3 w-full text-justify text-[16px] font-normal leading-[24px] tracking-normal text-[rgba(87,87,87,1)] sm:mt-4"
+                style={{ fontFamily: "Source Sans 3, sans-serif" }}
               >
                 Designed as a strong entry point in banking with a clear path to grow in customer relationships, lending, and financial services.
               </p>
@@ -604,8 +604,8 @@ export default function CareerGrowth() {
                     />
                   </span>
                   <p
-                    className="career-growth-list-text text-[18px] font-normal leading-[100%] tracking-normal text-[rgba(35,31,32,1)]"
-                    style={{ fontFamily: "Montserrat, sans-serif" }}
+                    className="career-growth-list-text text-[18px] font-normal leading-[100%] tracking-normal text-[rgba(87,87,87,1)]"
+                    style={{ fontFamily: "Source Sans 3, sans-serif" }}
                   >
                     {text}
                   </p>

@@ -2,8 +2,8 @@ import React from "react";
 import enrollmentImage from "../assets/enrollment.png";
 
 const FONT =
-  "Montserrat, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif";
-const POPPINS = "Poppins, sans-serif";
+  "Source Sans 3, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif";
+const POPPINS = "Source Sans 3, sans-serif";
 
 const STEPS = [
   {
@@ -94,7 +94,7 @@ export default function EnrollmentProcess() {
             {STEPS.map((step) => {
               const isHovered = hoveredStep === step.number;
               const accentColor = "#FF681F";
-              const restingColor = "rgba(35, 31, 32, 0.8)";
+              const restingColor = "#575757";
               const defaultLineColor = "rgba(30, 30, 30, 0.2)";
 
               return (
@@ -129,8 +129,7 @@ export default function EnrollmentProcess() {
                     <p
                       className="text-[14px] font-normal leading-[21px] tracking-normal"
                       style={{
-                        fontFamily:
-                          "Poppins, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
+                        fontFamily: POPPINS,
                         color: restingColor,
                         textAlign: "justify",
                       }}

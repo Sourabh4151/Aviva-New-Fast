@@ -1,8 +1,8 @@
 import React from "react";
 
 const FONT =
-  "Montserrat, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif";
-const POPPINS = "Poppins, sans-serif";
+  "Source Sans 3, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif";
+const POPPINS = "Source Sans 3, sans-serif";
 
 const ORANGE = "rgba(255, 104, 31, 1)";
 
@@ -88,7 +88,7 @@ export default function Eligibility() {
                       fontSize: 14,
                       lineHeight: "21px",
                       letterSpacing: 0,
-                      color: "rgba(35, 31, 32, 0.8)",
+                      color: "#575757",
                     }}
                   >
                     {item}

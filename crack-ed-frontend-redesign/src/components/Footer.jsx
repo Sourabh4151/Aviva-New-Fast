@@ -31,7 +31,7 @@ export default function Footer() {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-[12px] font-semibold leading-[24px] tracking-normal text-[rgba(35,31,32,0.8)] transition-colors hover:opacity-70"
-                style={{ fontFamily: "Montserrat, sans-serif" }}
+                style={{ fontFamily: "Source Sans 3, sans-serif" }}
               >
                 {link.label}
               </a>
@@ -40,7 +40,7 @@ export default function Footer() {
           <div className="order-2 h-px w-full bg-[#1E1E1E]/10 lg:hidden" />
           <p
             className="order-3 text-[12px] font-semibold leading-[24px] tracking-normal text-[rgba(35,31,32,0.8)] lg:order-1"
-            style={{ fontFamily: "Montserrat, sans-serif" }}
+            style={{ fontFamily: "Source Sans 3, sans-serif" }}
           >
             © 2026 Crack-ED. All rights reserved.
           </p>
