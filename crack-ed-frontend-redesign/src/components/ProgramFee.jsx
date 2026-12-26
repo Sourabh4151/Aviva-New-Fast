@@ -124,7 +124,7 @@ export default function ProgramFee() {
                       color: "rgba(250, 250, 250, 1)",
                     }}
                   >
-                    (All taxes included)
+                    (+Applicable Taxes)
                   </span>
                 </p>
               </div>
