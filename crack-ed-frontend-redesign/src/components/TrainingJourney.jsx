@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
-import card1 from "../assets/card1.svg";
+import card1 from "../assets/card1gold.svg";
 import card1hover from "../assets/card1hover.svg";
-import card2 from "../assets/card2.svg";
+import card2 from "../assets/card2gold.svg";
 import card2hover from "../assets/card2hover.svg";
 
 const FONT =
