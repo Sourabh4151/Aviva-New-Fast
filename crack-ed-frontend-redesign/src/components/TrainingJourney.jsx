@@ -226,7 +226,7 @@ export default function TrainingJourney() {
                         : DURATION_VALUE_COLOR_INACTIVE,
                     }}
                   >
-                    ₹5,000/-
+                    ₹12,500/-
                   </div>
                 </div>
               </div>
