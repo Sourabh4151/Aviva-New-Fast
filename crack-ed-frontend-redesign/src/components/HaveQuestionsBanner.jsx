@@ -59,7 +59,7 @@ export default function HaveQuestionsBanner() {
                 lineHeight: "100%",
                 letterSpacing: 0,
                 textAlign: "center",
-                color: "rgba(36, 36, 36, 1)",
+                color: "rgba(87, 87, 87, 1)",
                 height: 20,
               }}
             >

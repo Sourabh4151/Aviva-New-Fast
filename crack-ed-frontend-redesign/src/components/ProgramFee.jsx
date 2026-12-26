@@ -116,7 +116,7 @@ export default function ProgramFee() {
                     fontSize: 14,
                     lineHeight: "100%",
                     height: 21,
-                    color: "rgba(35, 31, 32, 0.8)",
+                    color: "rgba(87, 87, 87, 1)",
                   }}
                 >
                   The program fees includes:
