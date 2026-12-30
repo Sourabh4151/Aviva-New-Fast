@@ -712,6 +712,25 @@ select.hero-select::-ms-expand {
   transform: translateY(1px);
 }
 
+/* Disabled / unavailable Pay Now button — matches Aviva disabled state */
+.program-fee-pay-btn--disabled,
+button.program-fee-pay-btn:disabled {
+  box-sizing: border-box;
+  cursor: not-allowed;
+  background: rgba(188, 188, 188, 0.2);
+  border: 1px solid rgba(250, 250, 250, 0.2);
+  box-shadow: none;
+  opacity: 1;
+}
+.program-fee-pay-btn--disabled:hover,
+.program-fee-pay-btn--disabled:active,
+button.program-fee-pay-btn:disabled:hover,
+button.program-fee-pay-btn:disabled:active {
+  opacity: 1;
+  transform: none;
+  box-shadow: none;
+}
+
 /* Register button styles */
 .register-btn {
   width: 193px;
@@ -765,6 +784,22 @@ select.hero-select::-ms-expand {
 }
 .download-brochure-btn:active {
   box-shadow: none;
+}
+
+/* Disabled / unavailable Download Brochure button — matches Aviva disabled state */
+.download-brochure-btn:disabled,
+.download-brochure-btn[aria-disabled="true"] {
+  cursor: not-allowed;
+  opacity: 0.55;
+  box-shadow: none;
+  transform: none !important;
+}
+.download-brochure-btn:disabled:hover,
+.download-brochure-btn:disabled:active,
+.download-brochure-btn[aria-disabled="true"]:hover,
+.download-brochure-btn[aria-disabled="true"]:active {
+  box-shadow: none;
+  transform: none !important;
 }
 
 
@@ -941,6 +976,20 @@ select.hero-select::-ms-expand {
   }
   .register-btn-wrap {
     margin-bottom: 2.5rem;
+  }
+}
+
+/* Hero form card – Admissions Closed state: center vertically on desktop, padded on mobile */
+@media (min-width: 1025px) {
+  .hero-form-card.hero-form-card--admissions-closed {
+    top: 50% !important;
+    transform: translateY(-50%);
+  }
+}
+
+@media (max-width: 640px) {
+  .hero-form-card.hero-form-card--admissions-closed {
+    padding: 2.5rem 2rem !important;
   }
 }
 
