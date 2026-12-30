@@ -4,6 +4,7 @@ import ctcIcon from "../assets/ctc.svg";
 import growthIcon from "../assets/growth.svg";
 import careerGrowthRight from "../assets/career_growth_right.png";
 
+
 const FEATURES = [
   {
     text: "Start your career in banking",
