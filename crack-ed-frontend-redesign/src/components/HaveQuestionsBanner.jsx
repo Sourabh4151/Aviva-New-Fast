@@ -30,6 +30,14 @@ export default function HaveQuestionsBanner() {
             Request a callback
           </button>
         </div>
+        <p className="mx-auto mt-3 max-w-[1040px] font-['Anek_Latin',sans-serif] text-[14px] font-normal leading-[20px] text-[rgba(65,64,66,0.9)]">
+          * Terms & Conditions apply. Aditya Birla Capital Limited (“ABCL”) is a
+          listed systemically important non-deposit taking Non-Banking Financial
+          Company (NBFC) and the holding company of the financial services
+          businesses. Through its subsidiaries/JVs, ABCL provides a comprehensive
+          suite of financial solutions across Loans, Investments, Insurance, and
+          Payments to serve the diverse needs of customers across their lifecycles.
+        </p>
       </div>
     </section>
   );

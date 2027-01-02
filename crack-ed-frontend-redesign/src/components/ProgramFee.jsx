@@ -90,7 +90,8 @@ export default function ProgramFee() {
         </div>
 
         <p className="font-['Anek_Latin',sans-serif] text-[14px] font-normal leading-[15px] text-[rgba(65,64,66,0.9)]">
-        **Flexible EMI and education loan assistance available.  * Terms and conditions apply.
+        **Flexible EMI and education loan assistance available.<br /> 
+* Terms and conditions apply. The reimbursed fee amount is exclusive of applicable taxes. Taxes shall not be included in the reimbursement.
         </p>
       </div>
     </section>
