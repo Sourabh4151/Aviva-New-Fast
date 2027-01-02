@@ -1,8 +1,8 @@
 import React, { useEffect, useRef, useState } from "react";
 
 const BROCHURE_SLUG = "aditya-birla-him";
-const BROCHURE_FALLBACK_HREF = "/Kotak%20Gold%20Excellence%20Program.pdf";
-const BROCHURE_FALLBACK_FILENAME = "Kotak Gold Excellence Program.pdf";
+const BROCHURE_FALLBACK_HREF = "/Aditya%20Birla%20Certified%20Health%20Insurance%20Manager.pdf";
+const BROCHURE_FALLBACK_FILENAME = "Aditya Birla Certified Health Insurance Manager.pdf";
 const BROCHURE_CATALOG_ORIGIN = (
   import.meta.env.VITE_BROCHURE_CATALOG_URL || "https://crack-ed.com"
 ).replace(/\/$/, "");
